@@ -1,0 +1,9 @@
+﻿item,RECS2020_TNurban,RECS2020_TNurban_Shelbyadj,RECS2024_TNurban,ratio_2024_vs_2020,Shelby_2024_estimate
+elec_cooking,0.8501,0.8397,0.7797,0.9172,0.7701
+microwave,0.9569,0.957,0.9688,1.0124,0.9689
+clothes_washer,0.8639,0.8678,0.8845,1.0238,0.8884
+elec_dryer,0.8526,0.8544,0.8499,0.9968,0.8517
+dishwasher_used,0.6143,0.6208,0.6821,1.1103,0.6893
+led_all_or_most,0.4781,0.4828,0.5917,1.2375,0.5975
+desktop,0.3676,0.3697,0.3568,0.9705,0.3588
+elec_water_heater,0.6721,0.6501,,,0.6501

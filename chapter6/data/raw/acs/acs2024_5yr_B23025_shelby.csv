@@ -1,0 +1,7 @@
+geo_id,table_id,column_id,label,estimate
+05000US47157,B23025,B23025001,Population 16 years and over,712195
+05000US47157,B23025,B23025002,In labor force,461090
+05000US47157,B23025,B23025004,Civilian labor force: Employed,426285
+05000US47157,B23025,B23025005,Civilian labor force: Unemployed,33086
+05000US47157,B23025,B23025006,Armed Forces,1719
+05000US47157,B23025,B23025007,Not in labor force,251105

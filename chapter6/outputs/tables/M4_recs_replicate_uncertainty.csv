@@ -1,0 +1,8 @@
+﻿item,Wh_per_person15_day,SE,RSE_pct,CI90_low,CI90_high
+grooming,1492.5,25.1,1.7,1451.3,1533.8
+cooking_appliance,501.1,6.1,1.2,491.1,511.2
+kitchen_hotwater,716.3,12.0,1.7,696.5,736.1
+dishwasher,255.3,3.0,1.2,250.4,260.2
+laundry,1197.9,12.2,1.0,1177.9,1217.9
+lighting_indoor,944.2,15.8,1.7,918.1,970.2
+total_KWH,18532.7,205.8,1.1,18194.1,18871.2

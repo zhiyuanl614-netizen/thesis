@@ -1,0 +1,502 @@
+﻿release,table_id,table_title,column_id,label,geo_id,geo_name,estimate,moe
+acs2024_5yr,B01001,Sex by Age,B01001001,Total:,04000US47,Tennessee,7066383.0,
+acs2024_5yr,B01001,Sex by Age,B01001002,Total: | Male:,04000US47,Tennessee,3467734.0,1520.0
+acs2024_5yr,B01001,Sex by Age,B01001003,Total: | Male: | Under 5 years,04000US47,Tennessee,210517.0,944.0
+acs2024_5yr,B01001,Sex by Age,B01001004,Total: | Male: | 5 to 9 years,04000US47,Tennessee,219155.0,3363.0
+acs2024_5yr,B01001,Sex by Age,B01001005,Total: | Male: | 10 to 14 years,04000US47,Tennessee,230909.0,3513.0
+acs2024_5yr,B01001,Sex by Age,B01001006,Total: | Male: | 15 to 17 years,04000US47,Tennessee,142348.0,904.0
+acs2024_5yr,B01001,Sex by Age,B01001007,Total: | Male: | 18 and 19 years,04000US47,Tennessee,87516.0,927.0
+acs2024_5yr,B01001,Sex by Age,B01001008,Total: | Male: | 20 years,04000US47,Tennessee,48717.0,1929.0
+acs2024_5yr,B01001,Sex by Age,B01001009,Total: | Male: | 21 years,04000US47,Tennessee,43939.0,1941.0
+acs2024_5yr,B01001,Sex by Age,B01001010,Total: | Male: | 22 to 24 years,04000US47,Tennessee,138545.0,2353.0
+acs2024_5yr,B01001,Sex by Age,B01001011,Total: | Male: | 25 to 29 years,04000US47,Tennessee,241525.0,876.0
+acs2024_5yr,B01001,Sex by Age,B01001012,Total: | Male: | 30 to 34 years,04000US47,Tennessee,244523.0,799.0
+acs2024_5yr,B01001,Sex by Age,B01001013,Total: | Male: | 35 to 39 years,04000US47,Tennessee,227457.0,3348.0
+acs2024_5yr,B01001,Sex by Age,B01001014,Total: | Male: | 40 to 44 years,04000US47,Tennessee,220922.0,3304.0
+acs2024_5yr,B01001,Sex by Age,B01001015,Total: | Male: | 45 to 49 years,04000US47,Tennessee,209666.0,803.0
+acs2024_5yr,B01001,Sex by Age,B01001016,Total: | Male: | 50 to 54 years,04000US47,Tennessee,222397.0,836.0
+acs2024_5yr,B01001,Sex by Age,B01001017,Total: | Male: | 55 to 59 years,04000US47,Tennessee,220026.0,2947.0
+acs2024_5yr,B01001,Sex by Age,B01001018,Total: | Male: | 60 and 61 years,04000US47,Tennessee,90129.0,2277.0
+acs2024_5yr,B01001,Sex by Age,B01001019,Total: | Male: | 62 to 64 years,04000US47,Tennessee,128756.0,2340.0
+acs2024_5yr,B01001,Sex by Age,B01001020,Total: | Male: | 65 and 66 years,04000US47,Tennessee,78155.0,2507.0
+acs2024_5yr,B01001,Sex by Age,B01001021,Total: | Male: | 67 to 69 years,04000US47,Tennessee,109310.0,2014.0
+acs2024_5yr,B01001,Sex by Age,B01001022,Total: | Male: | 70 to 74 years,04000US47,Tennessee,152299.0,2469.0
+acs2024_5yr,B01001,Sex by Age,B01001023,Total: | Male: | 75 to 79 years,04000US47,Tennessee,102412.0,1480.0
+acs2024_5yr,B01001,Sex by Age,B01001024,Total: | Male: | 80 to 84 years,04000US47,Tennessee,57899.0,1423.0
+acs2024_5yr,B01001,Sex by Age,B01001025,Total: | Male: | 85 years and over,04000US47,Tennessee,40612.0,1600.0
+acs2024_5yr,B01001,Sex by Age,B01001026,Total: | Female:,04000US47,Tennessee,3598649.0,1520.0
+acs2024_5yr,B01001,Sex by Age,B01001027,Total: | Female: | Under 5 years,04000US47,Tennessee,200407.0,949.0
+acs2024_5yr,B01001,Sex by Age,B01001028,Total: | Female: | 5 to 9 years,04000US47,Tennessee,208687.0,3280.0
+acs2024_5yr,B01001,Sex by Age,B01001029,Total: | Female: | 10 to 14 years,04000US47,Tennessee,218843.0,3156.0
+acs2024_5yr,B01001,Sex by Age,B01001030,Total: | Female: | 15 to 17 years,04000US47,Tennessee,136103.0,727.0
+acs2024_5yr,B01001,Sex by Age,B01001031,Total: | Female: | 18 and 19 years,04000US47,Tennessee,83397.0,883.0
+acs2024_5yr,B01001,Sex by Age,B01001032,Total: | Female: | 20 years,04000US47,Tennessee,46623.0,1898.0
+acs2024_5yr,B01001,Sex by Age,B01001033,Total: | Female: | 21 years,04000US47,Tennessee,45127.0,1922.0
+acs2024_5yr,B01001,Sex by Age,B01001034,Total: | Female: | 22 to 24 years,04000US47,Tennessee,135220.0,2282.0
+acs2024_5yr,B01001,Sex by Age,B01001035,Total: | Female: | 25 to 29 years,04000US47,Tennessee,242705.0,897.0
+acs2024_5yr,B01001,Sex by Age,B01001036,Total: | Female: | 30 to 34 years,04000US47,Tennessee,248645.0,820.0
+acs2024_5yr,B01001,Sex by Age,B01001037,Total: | Female: | 35 to 39 years,04000US47,Tennessee,233255.0,2994.0
+acs2024_5yr,B01001,Sex by Age,B01001038,Total: | Female: | 40 to 44 years,04000US47,Tennessee,224872.0,2954.0
+acs2024_5yr,B01001,Sex by Age,B01001039,Total: | Female: | 45 to 49 years,04000US47,Tennessee,214329.0,743.0
+acs2024_5yr,B01001,Sex by Age,B01001040,Total: | Female: | 50 to 54 years,04000US47,Tennessee,226848.0,568.0
+acs2024_5yr,B01001,Sex by Age,B01001041,Total: | Female: | 55 to 59 years,04000US47,Tennessee,230822.0,3200.0
+acs2024_5yr,B01001,Sex by Age,B01001042,Total: | Female: | 60 and 61 years,04000US47,Tennessee,95133.0,2473.0
+acs2024_5yr,B01001,Sex by Age,B01001043,Total: | Female: | 62 to 64 years,04000US47,Tennessee,142373.0,2442.0
+acs2024_5yr,B01001,Sex by Age,B01001044,Total: | Female: | 65 and 66 years,04000US47,Tennessee,86388.0,2087.0
+acs2024_5yr,B01001,Sex by Age,B01001045,Total: | Female: | 67 to 69 years,04000US47,Tennessee,125631.0,2211.0
+acs2024_5yr,B01001,Sex by Age,B01001046,Total: | Female: | 70 to 74 years,04000US47,Tennessee,177404.0,2574.0
+acs2024_5yr,B01001,Sex by Age,B01001047,Total: | Female: | 75 to 79 years,04000US47,Tennessee,122944.0,1943.0
+acs2024_5yr,B01001,Sex by Age,B01001048,Total: | Female: | 80 to 84 years,04000US47,Tennessee,79008.0,1537.0
+acs2024_5yr,B01001,Sex by Age,B01001049,Total: | Female: | 85 years and over,04000US47,Tennessee,73885.0,1811.0
+acs2024_5yr,B01001,Sex by Age,B01001001,Total:,05000US47157,"Shelby County, TN",919173.0,
+acs2024_5yr,B01001,Sex by Age,B01001002,Total: | Male:,05000US47157,"Shelby County, TN",436488.0,71.0
+acs2024_5yr,B01001,Sex by Age,B01001003,Total: | Male: | Under 5 years,05000US47157,"Shelby County, TN",31711.0,45.0
+acs2024_5yr,B01001,Sex by Age,B01001004,Total: | Male: | 5 to 9 years,05000US47157,"Shelby County, TN",33419.0,1744.0
+acs2024_5yr,B01001,Sex by Age,B01001005,Total: | Male: | 10 to 14 years,05000US47157,"Shelby County, TN",33831.0,1741.0
+acs2024_5yr,B01001,Sex by Age,B01001006,Total: | Male: | 15 to 17 years,05000US47157,"Shelby County, TN",19795.0,15.0
+acs2024_5yr,B01001,Sex by Age,B01001007,Total: | Male: | 18 and 19 years,05000US47157,"Shelby County, TN",10818.0,22.0
+acs2024_5yr,B01001,Sex by Age,B01001008,Total: | Male: | 20 years,05000US47157,"Shelby County, TN",5398.0,522.0
+acs2024_5yr,B01001,Sex by Age,B01001009,Total: | Male: | 21 years,05000US47157,"Shelby County, TN",5240.0,604.0
+acs2024_5yr,B01001,Sex by Age,B01001010,Total: | Male: | 22 to 24 years,05000US47157,"Shelby County, TN",17865.0,731.0
+acs2024_5yr,B01001,Sex by Age,B01001011,Total: | Male: | 25 to 29 years,05000US47157,"Shelby County, TN",32133.0,56.0
+acs2024_5yr,B01001,Sex by Age,B01001012,Total: | Male: | 30 to 34 years,05000US47157,"Shelby County, TN",32197.0,46.0
+acs2024_5yr,B01001,Sex by Age,B01001013,Total: | Male: | 35 to 39 years,05000US47157,"Shelby County, TN",27566.0,1473.0
+acs2024_5yr,B01001,Sex by Age,B01001014,Total: | Male: | 40 to 44 years,05000US47157,"Shelby County, TN",28379.0,1469.0
+acs2024_5yr,B01001,Sex by Age,B01001015,Total: | Male: | 45 to 49 years,05000US47157,"Shelby County, TN",24974.0,49.0
+acs2024_5yr,B01001,Sex by Age,B01001016,Total: | Male: | 50 to 54 years,05000US47157,"Shelby County, TN",25945.0,43.0
+acs2024_5yr,B01001,Sex by Age,B01001017,Total: | Male: | 55 to 59 years,05000US47157,"Shelby County, TN",24856.0,1062.0
+acs2024_5yr,B01001,Sex by Age,B01001018,Total: | Male: | 60 and 61 years,05000US47157,"Shelby County, TN",10115.0,779.0
+acs2024_5yr,B01001,Sex by Age,B01001019,Total: | Male: | 62 to 64 years,05000US47157,"Shelby County, TN",14926.0,1005.0
+acs2024_5yr,B01001,Sex by Age,B01001020,Total: | Male: | 65 and 66 years,05000US47157,"Shelby County, TN",8283.0,735.0
+acs2024_5yr,B01001,Sex by Age,B01001021,Total: | Male: | 67 to 69 years,05000US47157,"Shelby County, TN",12245.0,541.0
+acs2024_5yr,B01001,Sex by Age,B01001022,Total: | Male: | 70 to 74 years,05000US47157,"Shelby County, TN",17210.0,778.0
+acs2024_5yr,B01001,Sex by Age,B01001023,Total: | Male: | 75 to 79 years,05000US47157,"Shelby County, TN",11099.0,631.0
+acs2024_5yr,B01001,Sex by Age,B01001024,Total: | Male: | 80 to 84 years,05000US47157,"Shelby County, TN",4661.0,487.0
+acs2024_5yr,B01001,Sex by Age,B01001025,Total: | Male: | 85 years and over,05000US47157,"Shelby County, TN",3822.0,470.0
+acs2024_5yr,B01001,Sex by Age,B01001026,Total: | Female:,05000US47157,"Shelby County, TN",482685.0,71.0
+acs2024_5yr,B01001,Sex by Age,B01001027,Total: | Female: | Under 5 years,05000US47157,"Shelby County, TN",30780.0,43.0
+acs2024_5yr,B01001,Sex by Age,B01001028,Total: | Female: | 5 to 9 years,05000US47157,"Shelby County, TN",31851.0,1168.0
+acs2024_5yr,B01001,Sex by Age,B01001029,Total: | Female: | 10 to 14 years,05000US47157,"Shelby County, TN",32890.0,1167.0
+acs2024_5yr,B01001,Sex by Age,B01001030,Total: | Female: | 15 to 17 years,05000US47157,"Shelby County, TN",19525.0,15.0
+acs2024_5yr,B01001,Sex by Age,B01001031,Total: | Female: | 18 and 19 years,05000US47157,"Shelby County, TN",10496.0,172.0
+acs2024_5yr,B01001,Sex by Age,B01001032,Total: | Female: | 20 years,05000US47157,"Shelby County, TN",6042.0,688.0
+acs2024_5yr,B01001,Sex by Age,B01001033,Total: | Female: | 21 years,05000US47157,"Shelby County, TN",5966.0,720.0
+acs2024_5yr,B01001,Sex by Age,B01001034,Total: | Female: | 22 to 24 years,05000US47157,"Shelby County, TN",18099.0,833.0
+acs2024_5yr,B01001,Sex by Age,B01001035,Total: | Female: | 25 to 29 years,05000US47157,"Shelby County, TN",35111.0,
+acs2024_5yr,B01001,Sex by Age,B01001036,Total: | Female: | 30 to 34 years,05000US47157,"Shelby County, TN",35555.0,
+acs2024_5yr,B01001,Sex by Age,B01001037,Total: | Female: | 35 to 39 years,05000US47157,"Shelby County, TN",31722.0,1302.0
+acs2024_5yr,B01001,Sex by Age,B01001038,Total: | Female: | 40 to 44 years,05000US47157,"Shelby County, TN",30611.0,1302.0
+acs2024_5yr,B01001,Sex by Age,B01001039,Total: | Female: | 45 to 49 years,05000US47157,"Shelby County, TN",28194.0,
+acs2024_5yr,B01001,Sex by Age,B01001040,Total: | Female: | 50 to 54 years,05000US47157,"Shelby County, TN",29024.0,
+acs2024_5yr,B01001,Sex by Age,B01001041,Total: | Female: | 55 to 59 years,05000US47157,"Shelby County, TN",27219.0,1122.0
+acs2024_5yr,B01001,Sex by Age,B01001042,Total: | Female: | 60 and 61 years,05000US47157,"Shelby County, TN",12418.0,809.0
+acs2024_5yr,B01001,Sex by Age,B01001043,Total: | Female: | 62 to 64 years,05000US47157,"Shelby County, TN",18452.0,1120.0
+acs2024_5yr,B01001,Sex by Age,B01001044,Total: | Female: | 65 and 66 years,05000US47157,"Shelby County, TN",10833.0,701.0
+acs2024_5yr,B01001,Sex by Age,B01001045,Total: | Female: | 67 to 69 years,05000US47157,"Shelby County, TN",16250.0,640.0
+acs2024_5yr,B01001,Sex by Age,B01001046,Total: | Female: | 70 to 74 years,05000US47157,"Shelby County, TN",20490.0,763.0
+acs2024_5yr,B01001,Sex by Age,B01001047,Total: | Female: | 75 to 79 years,05000US47157,"Shelby County, TN",13348.0,708.0
+acs2024_5yr,B01001,Sex by Age,B01001048,Total: | Female: | 80 to 84 years,05000US47157,"Shelby County, TN",8244.0,595.0
+acs2024_5yr,B01001,Sex by Age,B01001049,Total: | Female: | 85 years and over,05000US47157,"Shelby County, TN",9565.0,593.0
+acs2024_5yr,B01001,Sex by Age,B01001001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",1341924.0,
+acs2024_5yr,B01001,Sex by Age,B01001002,Total: | Male:,31000US32820,"Memphis, TN-MS-AR Metro Area",641979.0,304.0
+acs2024_5yr,B01001,Sex by Age,B01001003,Total: | Male: | Under 5 years,31000US32820,"Memphis, TN-MS-AR Metro Area",44209.0,269.0
+acs2024_5yr,B01001,Sex by Age,B01001004,Total: | Male: | 5 to 9 years,31000US32820,"Memphis, TN-MS-AR Metro Area",47495.0,1892.0
+acs2024_5yr,B01001,Sex by Age,B01001005,Total: | Male: | 10 to 14 years,31000US32820,"Memphis, TN-MS-AR Metro Area",48808.0,1901.0
+acs2024_5yr,B01001,Sex by Age,B01001006,Total: | Male: | 15 to 17 years,31000US32820,"Memphis, TN-MS-AR Metro Area",29520.0,144.0
+acs2024_5yr,B01001,Sex by Age,B01001007,Total: | Male: | 18 and 19 years,31000US32820,"Memphis, TN-MS-AR Metro Area",16227.0,264.0
+acs2024_5yr,B01001,Sex by Age,B01001008,Total: | Male: | 20 years,31000US32820,"Memphis, TN-MS-AR Metro Area",8303.0,753.0
+acs2024_5yr,B01001,Sex by Age,B01001009,Total: | Male: | 21 years,31000US32820,"Memphis, TN-MS-AR Metro Area",8090.0,702.0
+acs2024_5yr,B01001,Sex by Age,B01001010,Total: | Male: | 22 to 24 years,31000US32820,"Memphis, TN-MS-AR Metro Area",25513.0,931.0
+acs2024_5yr,B01001,Sex by Age,B01001011,Total: | Male: | 25 to 29 years,31000US32820,"Memphis, TN-MS-AR Metro Area",45195.0,275.0
+acs2024_5yr,B01001,Sex by Age,B01001012,Total: | Male: | 30 to 34 years,31000US32820,"Memphis, TN-MS-AR Metro Area",45471.0,297.0
+acs2024_5yr,B01001,Sex by Age,B01001013,Total: | Male: | 35 to 39 years,31000US32820,"Memphis, TN-MS-AR Metro Area",41051.0,1562.0
+acs2024_5yr,B01001,Sex by Age,B01001014,Total: | Male: | 40 to 44 years,31000US32820,"Memphis, TN-MS-AR Metro Area",40879.0,1603.0
+acs2024_5yr,B01001,Sex by Age,B01001015,Total: | Male: | 45 to 49 years,31000US32820,"Memphis, TN-MS-AR Metro Area",37570.0,239.0
+acs2024_5yr,B01001,Sex by Age,B01001016,Total: | Male: | 50 to 54 years,31000US32820,"Memphis, TN-MS-AR Metro Area",39631.0,181.0
+acs2024_5yr,B01001,Sex by Age,B01001017,Total: | Male: | 55 to 59 years,31000US32820,"Memphis, TN-MS-AR Metro Area",38627.0,1260.0
+acs2024_5yr,B01001,Sex by Age,B01001018,Total: | Male: | 60 and 61 years,31000US32820,"Memphis, TN-MS-AR Metro Area",15341.0,884.0
+acs2024_5yr,B01001,Sex by Age,B01001019,Total: | Male: | 62 to 64 years,31000US32820,"Memphis, TN-MS-AR Metro Area",22929.0,1209.0
+acs2024_5yr,B01001,Sex by Age,B01001020,Total: | Male: | 65 and 66 years,31000US32820,"Memphis, TN-MS-AR Metro Area",12985.0,979.0
+acs2024_5yr,B01001,Sex by Age,B01001021,Total: | Male: | 67 to 69 years,31000US32820,"Memphis, TN-MS-AR Metro Area",18006.0,808.0
+acs2024_5yr,B01001,Sex by Age,B01001022,Total: | Male: | 70 to 74 years,31000US32820,"Memphis, TN-MS-AR Metro Area",25841.0,1073.0
+acs2024_5yr,B01001,Sex by Age,B01001023,Total: | Male: | 75 to 79 years,31000US32820,"Memphis, TN-MS-AR Metro Area",16870.0,745.0
+acs2024_5yr,B01001,Sex by Age,B01001024,Total: | Male: | 80 to 84 years,31000US32820,"Memphis, TN-MS-AR Metro Area",7862.0,600.0
+acs2024_5yr,B01001,Sex by Age,B01001025,Total: | Male: | 85 years and over,31000US32820,"Memphis, TN-MS-AR Metro Area",5556.0,535.0
+acs2024_5yr,B01001,Sex by Age,B01001026,Total: | Female:,31000US32820,"Memphis, TN-MS-AR Metro Area",699945.0,304.0
+acs2024_5yr,B01001,Sex by Age,B01001027,Total: | Female: | Under 5 years,31000US32820,"Memphis, TN-MS-AR Metro Area",42740.0,257.0
+acs2024_5yr,B01001,Sex by Age,B01001028,Total: | Female: | 5 to 9 years,31000US32820,"Memphis, TN-MS-AR Metro Area",45858.0,1286.0
+acs2024_5yr,B01001,Sex by Age,B01001029,Total: | Female: | 10 to 14 years,31000US32820,"Memphis, TN-MS-AR Metro Area",46996.0,1290.0
+acs2024_5yr,B01001,Sex by Age,B01001030,Total: | Female: | 15 to 17 years,31000US32820,"Memphis, TN-MS-AR Metro Area",28666.0,153.0
+acs2024_5yr,B01001,Sex by Age,B01001031,Total: | Female: | 18 and 19 years,31000US32820,"Memphis, TN-MS-AR Metro Area",15777.0,315.0
+acs2024_5yr,B01001,Sex by Age,B01001032,Total: | Female: | 20 years,31000US32820,"Memphis, TN-MS-AR Metro Area",7769.0,712.0
+acs2024_5yr,B01001,Sex by Age,B01001033,Total: | Female: | 21 years,31000US32820,"Memphis, TN-MS-AR Metro Area",9073.0,907.0
+acs2024_5yr,B01001,Sex by Age,B01001034,Total: | Female: | 22 to 24 years,31000US32820,"Memphis, TN-MS-AR Metro Area",25727.0,948.0
+acs2024_5yr,B01001,Sex by Age,B01001035,Total: | Female: | 25 to 29 years,31000US32820,"Memphis, TN-MS-AR Metro Area",48348.0,243.0
+acs2024_5yr,B01001,Sex by Age,B01001036,Total: | Female: | 30 to 34 years,31000US32820,"Memphis, TN-MS-AR Metro Area",49728.0,182.0
+acs2024_5yr,B01001,Sex by Age,B01001037,Total: | Female: | 35 to 39 years,31000US32820,"Memphis, TN-MS-AR Metro Area",46284.0,1538.0
+acs2024_5yr,B01001,Sex by Age,B01001038,Total: | Female: | 40 to 44 years,31000US32820,"Memphis, TN-MS-AR Metro Area",45260.0,1509.0
+acs2024_5yr,B01001,Sex by Age,B01001039,Total: | Female: | 45 to 49 years,31000US32820,"Memphis, TN-MS-AR Metro Area",42173.0,219.0
+acs2024_5yr,B01001,Sex by Age,B01001040,Total: | Female: | 50 to 54 years,31000US32820,"Memphis, TN-MS-AR Metro Area",43488.0,152.0
+acs2024_5yr,B01001,Sex by Age,B01001041,Total: | Female: | 55 to 59 years,31000US32820,"Memphis, TN-MS-AR Metro Area",40388.0,1346.0
+acs2024_5yr,B01001,Sex by Age,B01001042,Total: | Female: | 60 and 61 years,31000US32820,"Memphis, TN-MS-AR Metro Area",18207.0,1006.0
+acs2024_5yr,B01001,Sex by Age,B01001043,Total: | Female: | 62 to 64 years,31000US32820,"Memphis, TN-MS-AR Metro Area",27820.0,1343.0
+acs2024_5yr,B01001,Sex by Age,B01001044,Total: | Female: | 65 and 66 years,31000US32820,"Memphis, TN-MS-AR Metro Area",15770.0,920.0
+acs2024_5yr,B01001,Sex by Age,B01001045,Total: | Female: | 67 to 69 years,31000US32820,"Memphis, TN-MS-AR Metro Area",23227.0,866.0
+acs2024_5yr,B01001,Sex by Age,B01001046,Total: | Female: | 70 to 74 years,31000US32820,"Memphis, TN-MS-AR Metro Area",30772.0,1018.0
+acs2024_5yr,B01001,Sex by Age,B01001047,Total: | Female: | 75 to 79 years,31000US32820,"Memphis, TN-MS-AR Metro Area",20670.0,788.0
+acs2024_5yr,B01001,Sex by Age,B01001048,Total: | Female: | 80 to 84 years,31000US32820,"Memphis, TN-MS-AR Metro Area",12130.0,669.0
+acs2024_5yr,B01001,Sex by Age,B01001049,Total: | Female: | 85 years and over,31000US32820,"Memphis, TN-MS-AR Metro Area",13074.0,699.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021001,Total:,04000US47,Tennessee,5353720.0,589.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021002,Total: | Lives alone,04000US47,Tennessee,831861.0,6900.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021003,Total: | Householder living with spouse or spouse of householder,04000US47,Tennessee,2639605.0,17542.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021004,Total: | Householder living with unmarried partner or unmarried partner of householder,04000US47,Tennessee,369084.0,7288.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021005,Total: | Child of householder,04000US47,Tennessee,569032.0,7329.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021006,Total: | Other relatives,04000US47,Tennessee,705383.0,10548.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021007,Total: | Other nonrelatives,04000US47,Tennessee,238755.0,6311.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021008,Total: | 18 to 34 years:,04000US47,Tennessee,1530112.0,1599.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021009,Total: | 18 to 34 years: | Lives alone,04000US47,Tennessee,153532.0,3701.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021010,Total: | 18 to 34 years: | Householder living with spouse or spouse of householder,04000US47,Tennessee,433428.0,7323.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021011,Total: | 18 to 34 years: | Householder living with unmarried partner or unmarried partner of householder,04000US47,Tennessee,174887.0,5002.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021012,Total: | 18 to 34 years: | Child of householder,04000US47,Tennessee,430909.0,5412.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021013,Total: | 18 to 34 years: | Other relatives,04000US47,Tennessee,201233.0,4786.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021014,Total: | 18 to 34 years: | Other nonrelatives,04000US47,Tennessee,136123.0,4421.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021015,Total: | 35 to 64 years:,04000US47,Tennessee,2649842.0,2071.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021016,Total: | 35 to 64 years: | Lives alone,04000US47,Tennessee,343042.0,5130.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021017,Total: | 35 to 64 years: | Householder living with spouse or spouse of householder,04000US47,Tennessee,1575552.0,12998.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021018,Total: | 35 to 64 years: | Householder living with unmarried partner or unmarried partner of householder,04000US47,Tennessee,170684.0,4941.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021019,Total: | 35 to 64 years: | Child of householder,04000US47,Tennessee,134373.0,3866.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021020,Total: | 35 to 64 years: | Other relatives,04000US47,Tennessee,344973.0,6538.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021021,Total: | 35 to 64 years: | Other nonrelatives,04000US47,Tennessee,81218.0,3494.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021022,Total: | 65 years and over:,04000US47,Tennessee,1173766.0,1241.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021023,Total: | 65 years and over: | Lives alone,04000US47,Tennessee,335287.0,5008.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021024,Total: | 65 years and over: | Householder living with spouse or spouse of householder,04000US47,Tennessee,630625.0,5020.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021025,Total: | 65 years and over: | Householder living with unmarried partner or unmarried partner of householder,04000US47,Tennessee,23513.0,1415.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021026,Total: | 65 years and over: | Child of householder,04000US47,Tennessee,3750.0,524.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021027,Total: | 65 years and over: | Other relatives,04000US47,Tennessee,159177.0,3018.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021028,Total: | 65 years and over: | Other nonrelatives,04000US47,Tennessee,21414.0,1484.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021001,Total:,05000US47157,"Shelby County, TN",671235.0,239.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021002,Total: | Lives alone,05000US47157,"Shelby County, TN",124335.0,2444.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021003,Total: | Householder living with spouse or spouse of householder,05000US47157,"Shelby County, TN",254064.0,5694.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021004,Total: | Householder living with unmarried partner or unmarried partner of householder,05000US47157,"Shelby County, TN",44267.0,2965.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021005,Total: | Child of householder,05000US47157,"Shelby County, TN",92816.0,2975.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021006,Total: | Other relatives,05000US47157,"Shelby County, TN",128744.0,4365.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021007,Total: | Other nonrelatives,05000US47157,"Shelby County, TN",27009.0,2171.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021008,Total: | 18 to 34 years:,05000US47157,"Shelby County, TN",209027.0,325.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021009,Total: | 18 to 34 years: | Lives alone,05000US47157,"Shelby County, TN",26768.0,1531.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021010,Total: | 18 to 34 years: | Householder living with spouse or spouse of householder,05000US47157,"Shelby County, TN",36983.0,1912.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021011,Total: | 18 to 34 years: | Householder living with unmarried partner or unmarried partner of householder,05000US47157,"Shelby County, TN",21436.0,2130.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021012,Total: | 18 to 34 years: | Child of householder,05000US47157,"Shelby County, TN",71187.0,2547.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021013,Total: | 18 to 34 years: | Other relatives,05000US47157,"Shelby County, TN",38986.0,2225.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021014,Total: | 18 to 34 years: | Other nonrelatives,05000US47157,"Shelby County, TN",13667.0,1350.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021015,Total: | 35 to 64 years:,05000US47157,"Shelby County, TN",329947.0,341.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021016,Total: | 35 to 64 years: | Lives alone,05000US47157,"Shelby County, TN",54095.0,1998.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021017,Total: | 35 to 64 years: | Householder living with spouse or spouse of householder,05000US47157,"Shelby County, TN",160156.0,4116.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021018,Total: | 35 to 64 years: | Householder living with unmarried partner or unmarried partner of householder,05000US47157,"Shelby County, TN",20319.0,1852.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021019,Total: | 35 to 64 years: | Child of householder,05000US47157,"Shelby County, TN",21096.0,1434.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021020,Total: | 35 to 64 years: | Other relatives,05000US47157,"Shelby County, TN",64945.0,2777.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021021,Total: | 35 to 64 years: | Other nonrelatives,05000US47157,"Shelby County, TN",9336.0,1141.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021022,Total: | 65 years and over:,05000US47157,"Shelby County, TN",132261.0,215.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021023,Total: | 65 years and over: | Lives alone,05000US47157,"Shelby County, TN",43472.0,1489.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021024,Total: | 65 years and over: | Householder living with spouse or spouse of householder,05000US47157,"Shelby County, TN",56925.0,1754.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021025,Total: | 65 years and over: | Householder living with unmarried partner or unmarried partner of householder,05000US47157,"Shelby County, TN",2512.0,396.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021026,Total: | 65 years and over: | Child of householder,05000US47157,"Shelby County, TN",533.0,172.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021027,Total: | 65 years and over: | Other relatives,05000US47157,"Shelby County, TN",24813.0,1189.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021028,Total: | 65 years and over: | Other nonrelatives,05000US47157,"Shelby County, TN",4006.0,844.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",987764.0,292.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021002,Total: | Lives alone,31000US32820,"Memphis, TN-MS-AR Metro Area",164673.0,2862.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021003,Total: | Householder living with spouse or spouse of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",412805.0,6952.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021004,Total: | Householder living with unmarried partner or unmarried partner of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",60367.0,3212.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021005,Total: | Child of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",135453.0,3423.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021006,Total: | Other relatives,31000US32820,"Memphis, TN-MS-AR Metro Area",179338.0,4986.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021007,Total: | Other nonrelatives,31000US32820,"Memphis, TN-MS-AR Metro Area",35128.0,2525.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021008,Total: | 18 to 34 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",296580.0,493.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021009,Total: | 18 to 34 years: | Lives alone,31000US32820,"Memphis, TN-MS-AR Metro Area",31080.0,1578.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021010,Total: | 18 to 34 years: | Householder living with spouse or spouse of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",61582.0,2189.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021011,Total: | 18 to 34 years: | Householder living with unmarried partner or unmarried partner of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",28747.0,2423.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021012,Total: | 18 to 34 years: | Child of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",104154.0,2801.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021013,Total: | 18 to 34 years: | Other relatives,31000US32820,"Memphis, TN-MS-AR Metro Area",53791.0,2440.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021014,Total: | 18 to 34 years: | Other nonrelatives,31000US32820,"Memphis, TN-MS-AR Metro Area",17226.0,1588.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021015,Total: | 35 to 64 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",493664.0,531.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021016,Total: | 35 to 64 years: | Lives alone,31000US32820,"Memphis, TN-MS-AR Metro Area",73886.0,2438.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021017,Total: | 35 to 64 years: | Householder living with spouse or spouse of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",258325.0,5342.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021018,Total: | 35 to 64 years: | Householder living with unmarried partner or unmarried partner of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",28216.0,1988.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021019,Total: | 35 to 64 years: | Child of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",30516.0,1755.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021020,Total: | 35 to 64 years: | Other relatives,31000US32820,"Memphis, TN-MS-AR Metro Area",89898.0,3216.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021021,Total: | 35 to 64 years: | Other nonrelatives,31000US32820,"Memphis, TN-MS-AR Metro Area",12823.0,1351.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021022,Total: | 65 years and over:,31000US32820,"Memphis, TN-MS-AR Metro Area",197520.0,336.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021023,Total: | 65 years and over: | Lives alone,31000US32820,"Memphis, TN-MS-AR Metro Area",59707.0,1754.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021024,Total: | 65 years and over: | Householder living with spouse or spouse of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",92898.0,2020.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021025,Total: | 65 years and over: | Householder living with unmarried partner or unmarried partner of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",3404.0,465.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021026,Total: | 65 years and over: | Child of householder,31000US32820,"Memphis, TN-MS-AR Metro Area",783.0,211.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021027,Total: | 65 years and over: | Other relatives,31000US32820,"Memphis, TN-MS-AR Metro Area",35649.0,1364.0
+acs2024_5yr,B09021,Living Arrangements of Adults 18 Years and Over by Age,B09021028,Total: | 65 years and over: | Other nonrelatives,31000US32820,"Memphis, TN-MS-AR Metro Area",5079.0,852.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016001,Total:,04000US47,Tennessee,2824277.0,6378.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016002,Total: | Family households:,04000US47,Tennessee,1813072.0,7884.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016003,Total: | Family households: | 2-person household,04000US47,Tennessee,843187.0,5360.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016004,Total: | Family households: | 3-person household,04000US47,Tennessee,414357.0,6377.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016005,Total: | Family households: | 4-person household,04000US47,Tennessee,324463.0,5427.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016006,Total: | Family households: | 5-person household,04000US47,Tennessee,145018.0,3080.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016007,Total: | Family households: | 6-person household,04000US47,Tennessee,52940.0,1864.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016008,Total: | Family households: | 7-or-more person household,04000US47,Tennessee,33107.0,1420.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016009,Total: | Nonfamily households:,04000US47,Tennessee,1011205.0,7265.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016010,Total: | Nonfamily households: | 1-person household,04000US47,Tennessee,832106.0,6903.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016011,Total: | Nonfamily households: | 2-person household,04000US47,Tennessee,149887.0,3486.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016012,Total: | Nonfamily households: | 3-person household,04000US47,Tennessee,19320.0,1072.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016013,Total: | Nonfamily households: | 4-person household,04000US47,Tennessee,6342.0,751.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016014,Total: | Nonfamily households: | 5-person household,04000US47,Tennessee,1972.0,358.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016015,Total: | Nonfamily households: | 6-person household,04000US47,Tennessee,999.0,326.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016016,Total: | Nonfamily households: | 7-or-more person household,04000US47,Tennessee,579.0,233.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016001,Total:,05000US47157,"Shelby County, TN",362741.0,1701.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016002,Total: | Family households:,05000US47157,"Shelby County, TN",218952.0,2748.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016003,Total: | Family households: | 2-person household,05000US47157,"Shelby County, TN",95095.0,2391.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016004,Total: | Family households: | 3-person household,05000US47157,"Shelby County, TN",53171.0,1881.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016005,Total: | Family households: | 4-person household,05000US47157,"Shelby County, TN",39747.0,1681.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016006,Total: | Family households: | 5-person household,05000US47157,"Shelby County, TN",18312.0,1371.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016007,Total: | Family households: | 6-person household,05000US47157,"Shelby County, TN",6973.0,811.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016008,Total: | Family households: | 7-or-more person household,05000US47157,"Shelby County, TN",5654.0,824.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016009,Total: | Nonfamily households:,05000US47157,"Shelby County, TN",143789.0,2578.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016010,Total: | Nonfamily households: | 1-person household,05000US47157,"Shelby County, TN",124335.0,2444.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016011,Total: | Nonfamily households: | 2-person household,05000US47157,"Shelby County, TN",16790.0,1286.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016012,Total: | Nonfamily households: | 3-person household,05000US47157,"Shelby County, TN",1915.0,421.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016013,Total: | Nonfamily households: | 4-person household,05000US47157,"Shelby County, TN",441.0,188.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016014,Total: | Nonfamily households: | 5-person household,05000US47157,"Shelby County, TN",243.0,127.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016015,Total: | Nonfamily households: | 6-person household,05000US47157,"Shelby County, TN",34.0,38.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016016,Total: | Nonfamily households: | 7-or-more person household,05000US47157,"Shelby County, TN",31.0,33.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",522879.0,1921.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016002,Total: | Family households:,31000US32820,"Memphis, TN-MS-AR Metro Area",333215.0,3252.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016003,Total: | Family households: | 2-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",143641.0,2857.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016004,Total: | Family households: | 3-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",82043.0,2303.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016005,Total: | Family households: | 4-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",59510.0,2152.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016006,Total: | Family households: | 5-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",29141.0,1439.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016007,Total: | Family households: | 6-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",10908.0,999.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016008,Total: | Family households: | 7-or-more person household,31000US32820,"Memphis, TN-MS-AR Metro Area",7972.0,959.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016009,Total: | Nonfamily households:,31000US32820,"Memphis, TN-MS-AR Metro Area",189664.0,2965.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016010,Total: | Nonfamily households: | 1-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",164673.0,2862.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016011,Total: | Nonfamily households: | 2-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",21483.0,1346.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016012,Total: | Nonfamily households: | 3-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",2517.0,472.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016013,Total: | Nonfamily households: | 4-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",666.0,239.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016014,Total: | Nonfamily households: | 5-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",243.0,127.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016015,Total: | Nonfamily households: | 6-person household,31000US32820,"Memphis, TN-MS-AR Metro Area",46.0,40.0
+acs2024_5yr,B11016,Household Type by Household Size,B11016016,Total: | Nonfamily households: | 7-or-more person household,31000US32820,"Memphis, TN-MS-AR Metro Area",36.0,35.0
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010000.5,Average household size --,04000US47,Tennessee,,
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010001,Average household size -- | Total:,04000US47,Tennessee,2.45,0.01
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010002,Average household size -- | Total: | Owner occupied,04000US47,Tennessee,2.53,0.01
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010003,Average household size -- | Total: | Renter occupied,04000US47,Tennessee,2.29,0.01
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010000.5,Average household size --,05000US47157,"Shelby County, TN",,
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010001,Average household size -- | Total:,05000US47157,"Shelby County, TN",2.49,0.01
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010002,Average household size -- | Total: | Owner occupied,05000US47157,"Shelby County, TN",2.57,0.03
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010003,Average household size -- | Total: | Renter occupied,05000US47157,"Shelby County, TN",2.4,0.03
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010000.5,Average household size --,31000US32820,"Memphis, TN-MS-AR Metro Area",,
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010001,Average household size -- | Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",2.53,0.01
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010002,Average household size -- | Total: | Owner occupied,31000US32820,"Memphis, TN-MS-AR Metro Area",2.59,0.02
+acs2024_5yr,B25010,Average Household Size of Occupied Housing Units by Tenure,B25010003,Average household size -- | Total: | Renter occupied,31000US32820,"Memphis, TN-MS-AR Metro Area",2.43,0.03
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101001,Total:,04000US47,Tennessee,6970655.0,1325.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101002,Total: | Male:,04000US47,Tennessee,3400177.0,2098.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101003,Total: | Male: | Under 5 years:,04000US47,Tennessee,210501.0,945.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101004,Total: | Male: | Under 5 years: | With a disability,04000US47,Tennessee,1614.0,404.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101005,Total: | Male: | Under 5 years: | No disability,04000US47,Tennessee,208887.0,1045.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101006,Total: | Male: | 5 to 17 years:,04000US47,Tennessee,590806.0,1068.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101007,Total: | Male: | 5 to 17 years: | With a disability,04000US47,Tennessee,46083.0,1963.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101008,Total: | Male: | 5 to 17 years: | No disability,04000US47,Tennessee,544723.0,2154.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101009,Total: | Male: | 18 to 34 years:,04000US47,Tennessee,777673.0,1550.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101010,Total: | Male: | 18 to 34 years: | With a disability,04000US47,Tennessee,66643.0,2616.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101011,Total: | Male: | 18 to 34 years: | No disability,04000US47,Tennessee,711030.0,2632.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101012,Total: | Male: | 35 to 64 years:,04000US47,Tennessee,1290281.0,1686.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101013,Total: | Male: | 35 to 64 years: | With a disability,04000US47,Tennessee,192934.0,2989.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101014,Total: | Male: | 35 to 64 years: | No disability,04000US47,Tennessee,1097347.0,3440.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101015,Total: | Male: | 65 to 74 years:,04000US47,Tennessee,335417.0,778.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101016,Total: | Male: | 65 to 74 years: | With a disability,04000US47,Tennessee,98971.0,2099.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101017,Total: | Male: | 65 to 74 years: | No disability,04000US47,Tennessee,236446.0,2118.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101018,Total: | Male: | 75 years and over:,04000US47,Tennessee,195499.0,741.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101019,Total: | Male: | 75 years and over: | With a disability,04000US47,Tennessee,96727.0,1777.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101020,Total: | Male: | 75 years and over: | No disability,04000US47,Tennessee,98772.0,1717.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101021,Total: | Female:,04000US47,Tennessee,3570478.0,1779.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101022,Total: | Female: | Under 5 years:,04000US47,Tennessee,200386.0,957.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101023,Total: | Female: | Under 5 years: | With a disability,04000US47,Tennessee,1734.0,426.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101024,Total: | Female: | Under 5 years: | No disability,04000US47,Tennessee,198652.0,1078.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101025,Total: | Female: | 5 to 17 years:,04000US47,Tennessee,563182.0,1088.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101026,Total: | Female: | 5 to 17 years: | With a disability,04000US47,Tennessee,30827.0,1770.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101027,Total: | Female: | 5 to 17 years: | No disability,04000US47,Tennessee,532355.0,2122.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101028,Total: | Female: | 18 to 34 years:,04000US47,Tennessee,796829.0,1192.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101029,Total: | Female: | 18 to 34 years: | With a disability,04000US47,Tennessee,67214.0,2472.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101030,Total: | Female: | 18 to 34 years: | No disability,04000US47,Tennessee,729615.0,2735.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101031,Total: | Female: | 35 to 64 years:,04000US47,Tennessee,1361318.0,1394.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101032,Total: | Female: | 35 to 64 years: | With a disability,04000US47,Tennessee,207053.0,3828.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101033,Total: | Female: | 35 to 64 years: | No disability,04000US47,Tennessee,1154265.0,3756.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101034,Total: | Female: | 65 to 74 years:,04000US47,Tennessee,385595.0,916.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101035,Total: | Female: | 65 to 74 years: | With a disability,04000US47,Tennessee,100824.0,2526.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101036,Total: | Female: | 65 to 74 years: | No disability,04000US47,Tennessee,284771.0,2547.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101037,Total: | Female: | 75 years and over:,04000US47,Tennessee,263168.0,700.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101038,Total: | Female: | 75 years and over: | With a disability,04000US47,Tennessee,130625.0,2038.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101039,Total: | Female: | 75 years and over: | No disability,04000US47,Tennessee,132543.0,1986.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101001,Total:,05000US47157,"Shelby County, TN",907880.0,473.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101002,Total: | Male:,05000US47157,"Shelby County, TN",428349.0,436.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101003,Total: | Male: | Under 5 years:,05000US47157,"Shelby County, TN",31711.0,45.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101004,Total: | Male: | Under 5 years: | With a disability,05000US47157,"Shelby County, TN",444.0,204.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101005,Total: | Male: | Under 5 years: | No disability,05000US47157,"Shelby County, TN",31267.0,214.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101006,Total: | Male: | 5 to 17 years:,05000US47157,"Shelby County, TN",86637.0,112.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101007,Total: | Male: | 5 to 17 years: | With a disability,05000US47157,"Shelby County, TN",5691.0,712.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101008,Total: | Male: | 5 to 17 years: | No disability,05000US47157,"Shelby County, TN",80946.0,748.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101009,Total: | Male: | 18 to 34 years:,05000US47157,"Shelby County, TN",100787.0,379.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101010,Total: | Male: | 18 to 34 years: | With a disability,05000US47157,"Shelby County, TN",8665.0,1078.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101011,Total: | Male: | 18 to 34 years: | No disability,05000US47157,"Shelby County, TN",92122.0,1224.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101012,Total: | Male: | 35 to 64 years:,05000US47157,"Shelby County, TN",153092.0,439.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101013,Total: | Male: | 35 to 64 years: | With a disability,05000US47157,"Shelby County, TN",20477.0,1434.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101014,Total: | Male: | 35 to 64 years: | No disability,05000US47157,"Shelby County, TN",132615.0,1394.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101015,Total: | Male: | 65 to 74 years:,05000US47157,"Shelby County, TN",37144.0,142.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101016,Total: | Male: | 65 to 74 years: | With a disability,05000US47157,"Shelby County, TN",9583.0,614.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101017,Total: | Male: | 65 to 74 years: | No disability,05000US47157,"Shelby County, TN",27561.0,629.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101018,Total: | Male: | 75 years and over:,05000US47157,"Shelby County, TN",18978.0,144.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101019,Total: | Male: | 75 years and over: | With a disability,05000US47157,"Shelby County, TN",8619.0,543.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101020,Total: | Male: | 75 years and over: | No disability,05000US47157,"Shelby County, TN",10359.0,562.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101021,Total: | Female:,05000US47157,"Shelby County, TN",479531.0,412.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101022,Total: | Female: | Under 5 years:,05000US47157,"Shelby County, TN",30768.0,55.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101023,Total: | Female: | Under 5 years: | With a disability,05000US47157,"Shelby County, TN",300.0,229.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101024,Total: | Female: | Under 5 years: | No disability,05000US47157,"Shelby County, TN",30468.0,235.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101025,Total: | Female: | 5 to 17 years:,05000US47157,"Shelby County, TN",84208.0,72.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101026,Total: | Female: | 5 to 17 years: | With a disability,05000US47157,"Shelby County, TN",4305.0,717.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101027,Total: | Female: | 5 to 17 years: | No disability,05000US47157,"Shelby County, TN",79903.0,715.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101028,Total: | Female: | 18 to 34 years:,05000US47157,"Shelby County, TN",110797.0,224.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101029,Total: | Female: | 18 to 34 years: | With a disability,05000US47157,"Shelby County, TN",8095.0,1001.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101030,Total: | Female: | 18 to 34 years: | No disability,05000US47157,"Shelby County, TN",102702.0,1015.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101031,Total: | Female: | 35 to 64 years:,05000US47157,"Shelby County, TN",177063.0,261.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101032,Total: | Female: | 35 to 64 years: | With a disability,05000US47157,"Shelby County, TN",24252.0,1434.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101033,Total: | Female: | 35 to 64 years: | No disability,05000US47157,"Shelby County, TN",152811.0,1432.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101034,Total: | Female: | 65 to 74 years:,05000US47157,"Shelby County, TN",46988.0,137.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101035,Total: | Female: | 65 to 74 years: | With a disability,05000US47157,"Shelby County, TN",11210.0,881.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101036,Total: | Female: | 65 to 74 years: | No disability,05000US47157,"Shelby County, TN",35778.0,881.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101037,Total: | Female: | 75 years and over:,05000US47157,"Shelby County, TN",29707.0,186.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101038,Total: | Female: | 75 years and over: | With a disability,05000US47157,"Shelby County, TN",14206.0,709.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101039,Total: | Female: | 75 years and over: | No disability,05000US47157,"Shelby County, TN",15501.0,693.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",1326045.0,516.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101002,Total: | Male:,31000US32820,"Memphis, TN-MS-AR Metro Area",630826.0,580.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101003,Total: | Male: | Under 5 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",44209.0,269.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101004,Total: | Male: | Under 5 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",598.0,283.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101005,Total: | Male: | Under 5 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",43611.0,373.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101006,Total: | Male: | 5 to 17 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",125280.0,250.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101007,Total: | Male: | 5 to 17 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",9743.0,860.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101008,Total: | Male: | 5 to 17 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",115537.0,955.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101009,Total: | Male: | 18 to 34 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",144797.0,481.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101010,Total: | Male: | 18 to 34 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",12605.0,1247.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101011,Total: | Male: | 18 to 34 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",132192.0,1291.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101012,Total: | Male: | 35 to 64 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",231128.0,529.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101013,Total: | Male: | 35 to 64 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",33209.0,1792.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101014,Total: | Male: | 35 to 64 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",197919.0,1833.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101015,Total: | Male: | 65 to 74 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",56062.0,255.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101016,Total: | Male: | 65 to 74 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",15546.0,775.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101017,Total: | Male: | 65 to 74 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",40516.0,813.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101018,Total: | Male: | 75 years and over:,31000US32820,"Memphis, TN-MS-AR Metro Area",29350.0,202.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101019,Total: | Male: | 75 years and over: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",14118.0,640.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101020,Total: | Male: | 75 years and over: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",15232.0,650.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101021,Total: | Female:,31000US32820,"Memphis, TN-MS-AR Metro Area",695219.0,574.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101022,Total: | Female: | Under 5 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",42712.0,265.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101023,Total: | Female: | Under 5 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",356.0,247.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101024,Total: | Female: | Under 5 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",42356.0,313.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101025,Total: | Female: | 5 to 17 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",121361.0,231.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101026,Total: | Female: | 5 to 17 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",6115.0,759.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101027,Total: | Female: | 5 to 17 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",115246.0,816.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101028,Total: | Female: | 18 to 34 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",155719.0,340.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101029,Total: | Female: | 18 to 34 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",12342.0,1148.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101030,Total: | Female: | 18 to 34 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",143377.0,1220.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101031,Total: | Female: | 35 to 64 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",262712.0,376.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101032,Total: | Female: | 35 to 64 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",38542.0,1905.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101033,Total: | Female: | 35 to 64 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",224170.0,1883.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101034,Total: | Female: | 65 to 74 years:,31000US32820,"Memphis, TN-MS-AR Metro Area",69071.0,249.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101035,Total: | Female: | 65 to 74 years: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",17840.0,942.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101036,Total: | Female: | 65 to 74 years: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",51231.0,957.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101037,Total: | Female: | 75 years and over:,31000US32820,"Memphis, TN-MS-AR Metro Area",43644.0,297.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101038,Total: | Female: | 75 years and over: | With a disability,31000US32820,"Memphis, TN-MS-AR Metro Area",20899.0,894.0
+acs2024_5yr,B18101,Sex by Age by Disability Status,B18101039,Total: | Female: | 75 years and over: | No disability,31000US32820,"Memphis, TN-MS-AR Metro Area",22745.0,865.0
+acs2024_5yr,B25040,House Heating Fuel,B25040001,Total:,04000US47,Tennessee,2824277.0,6378.0
+acs2024_5yr,B25040,House Heating Fuel,B25040002,Total: | Utility gas,04000US47,Tennessee,862188.0,7739.0
+acs2024_5yr,B25040,House Heating Fuel,B25040003,"Total: | Bottled or tank gas (propane, butane, etc.)",04000US47,Tennessee,101220.0,2402.0
+acs2024_5yr,B25040,House Heating Fuel,B25040004,Total: | Electricity,04000US47,Tennessee,1799979.0,7742.0
+acs2024_5yr,B25040,House Heating Fuel,B25040005,"Total: | Fuel oil, kerosene, etc.",04000US47,Tennessee,7756.0,777.0
+acs2024_5yr,B25040,House Heating Fuel,B25040006,Total: | Coal or coke,04000US47,Tennessee,400.0,177.0
+acs2024_5yr,B25040,House Heating Fuel,B25040007,Total: | Wood,04000US47,Tennessee,32321.0,1333.0
+acs2024_5yr,B25040,House Heating Fuel,B25040008,Total: | Solar energy,04000US47,Tennessee,988.0,285.0
+acs2024_5yr,B25040,House Heating Fuel,B25040009,Total: | Other fuel,04000US47,Tennessee,4333.0,567.0
+acs2024_5yr,B25040,House Heating Fuel,B25040010,Total: | No fuel used,04000US47,Tennessee,15092.0,926.0
+acs2024_5yr,B25040,House Heating Fuel,B25040001,Total:,05000US47157,"Shelby County, TN",362741.0,1701.0
+acs2024_5yr,B25040,House Heating Fuel,B25040002,Total: | Utility gas,05000US47157,"Shelby County, TN",164673.0,2822.0
+acs2024_5yr,B25040,House Heating Fuel,B25040003,"Total: | Bottled or tank gas (propane, butane, etc.)",05000US47157,"Shelby County, TN",4132.0,594.0
+acs2024_5yr,B25040,House Heating Fuel,B25040004,Total: | Electricity,05000US47157,"Shelby County, TN",190954.0,2977.0
+acs2024_5yr,B25040,House Heating Fuel,B25040005,"Total: | Fuel oil, kerosene, etc.",05000US47157,"Shelby County, TN",278.0,150.0
+acs2024_5yr,B25040,House Heating Fuel,B25040006,Total: | Coal or coke,05000US47157,"Shelby County, TN",9.0,15.0
+acs2024_5yr,B25040,House Heating Fuel,B25040007,Total: | Wood,05000US47157,"Shelby County, TN",365.0,176.0
+acs2024_5yr,B25040,House Heating Fuel,B25040008,Total: | Solar energy,05000US47157,"Shelby County, TN",170.0,119.0
+acs2024_5yr,B25040,House Heating Fuel,B25040009,Total: | Other fuel,05000US47157,"Shelby County, TN",575.0,241.0
+acs2024_5yr,B25040,House Heating Fuel,B25040010,Total: | No fuel used,05000US47157,"Shelby County, TN",1585.0,288.0
+acs2024_5yr,B25040,House Heating Fuel,B25040001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",522879.0,1921.0
+acs2024_5yr,B25040,House Heating Fuel,B25040002,Total: | Utility gas,31000US32820,"Memphis, TN-MS-AR Metro Area",241211.0,3547.0
+acs2024_5yr,B25040,House Heating Fuel,B25040003,"Total: | Bottled or tank gas (propane, butane, etc.)",31000US32820,"Memphis, TN-MS-AR Metro Area",18490.0,1130.0
+acs2024_5yr,B25040,House Heating Fuel,B25040004,Total: | Electricity,31000US32820,"Memphis, TN-MS-AR Metro Area",257311.0,3707.0
+acs2024_5yr,B25040,House Heating Fuel,B25040005,"Total: | Fuel oil, kerosene, etc.",31000US32820,"Memphis, TN-MS-AR Metro Area",385.0,171.0
+acs2024_5yr,B25040,House Heating Fuel,B25040006,Total: | Coal or coke,31000US32820,"Memphis, TN-MS-AR Metro Area",17.0,20.0
+acs2024_5yr,B25040,House Heating Fuel,B25040007,Total: | Wood,31000US32820,"Memphis, TN-MS-AR Metro Area",1827.0,431.0
+acs2024_5yr,B25040,House Heating Fuel,B25040008,Total: | Solar energy,31000US32820,"Memphis, TN-MS-AR Metro Area",327.0,191.0
+acs2024_5yr,B25040,House Heating Fuel,B25040009,Total: | Other fuel,31000US32820,"Memphis, TN-MS-AR Metro Area",762.0,250.0
+acs2024_5yr,B25040,House Heating Fuel,B25040010,Total: | No fuel used,31000US32820,"Memphis, TN-MS-AR Metro Area",2549.0,411.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117001,Total:,04000US47,Tennessee,2824277.0,6378.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117002,Total: | Owner occupied:,04000US47,Tennessee,1890569.0,10295.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117003,Total: | Owner occupied: | Utility gas,04000US47,Tennessee,689927.0,6571.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117004,"Total: | Owner occupied: | Bottled or tank gas (propane, butane, etc.)",04000US47,Tennessee,84572.0,2111.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117005,Total: | Owner occupied: | Electricity,04000US47,Tennessee,1072710.0,7786.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117006,"Total: | Owner occupied: | Fuel oil, kerosene, etc.",04000US47,Tennessee,5546.0,675.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117007,Total: | Owner occupied: | Coal or coke,04000US47,Tennessee,282.0,171.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117008,Total: | Owner occupied: | Wood,04000US47,Tennessee,26966.0,1267.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117009,Total: | Owner occupied: | Solar energy,04000US47,Tennessee,695.0,228.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117010,Total: | Owner occupied: | Other fuel,04000US47,Tennessee,2801.0,427.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117011,Total: | Owner occupied: | No fuel used,04000US47,Tennessee,7070.0,655.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117012,Total: | Renter occupied:,04000US47,Tennessee,933708.0,7883.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117013,Total: | Renter occupied: | Utility gas,04000US47,Tennessee,172261.0,3901.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117014,"Total: | Renter occupied: | Bottled or tank gas (propane, butane, etc.)",04000US47,Tennessee,16648.0,1200.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117015,Total: | Renter occupied: | Electricity,04000US47,Tennessee,727269.0,7963.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117016,"Total: | Renter occupied: | Fuel oil, kerosene, etc.",04000US47,Tennessee,2210.0,386.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117017,Total: | Renter occupied: | Coal or coke,04000US47,Tennessee,118.0,81.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117018,Total: | Renter occupied: | Wood,04000US47,Tennessee,5355.0,556.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117019,Total: | Renter occupied: | Solar energy,04000US47,Tennessee,293.0,206.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117020,Total: | Renter occupied: | Other fuel,04000US47,Tennessee,1532.0,353.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117021,Total: | Renter occupied: | No fuel used,04000US47,Tennessee,8022.0,717.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117001,Total:,05000US47157,"Shelby County, TN",362741.0,1701.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117002,Total: | Owner occupied:,05000US47157,"Shelby County, TN",196379.0,2651.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117003,Total: | Owner occupied: | Utility gas,05000US47157,"Shelby County, TN",114689.0,2360.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117004,"Total: | Owner occupied: | Bottled or tank gas (propane, butane, etc.)",05000US47157,"Shelby County, TN",2426.0,405.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117005,Total: | Owner occupied: | Electricity,05000US47157,"Shelby County, TN",78128.0,2136.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117006,"Total: | Owner occupied: | Fuel oil, kerosene, etc.",05000US47157,"Shelby County, TN",137.0,82.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117007,Total: | Owner occupied: | Coal or coke,05000US47157,"Shelby County, TN",0.0,33.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117008,Total: | Owner occupied: | Wood,05000US47157,"Shelby County, TN",245.0,150.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117009,Total: | Owner occupied: | Solar energy,05000US47157,"Shelby County, TN",101.0,79.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117010,Total: | Owner occupied: | Other fuel,05000US47157,"Shelby County, TN",268.0,154.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117011,Total: | Owner occupied: | No fuel used,05000US47157,"Shelby County, TN",385.0,142.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117012,Total: | Renter occupied:,05000US47157,"Shelby County, TN",166362.0,2818.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117013,Total: | Renter occupied: | Utility gas,05000US47157,"Shelby County, TN",49984.0,2070.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117014,"Total: | Renter occupied: | Bottled or tank gas (propane, butane, etc.)",05000US47157,"Shelby County, TN",1706.0,411.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117015,Total: | Renter occupied: | Electricity,05000US47157,"Shelby County, TN",112826.0,2981.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117016,"Total: | Renter occupied: | Fuel oil, kerosene, etc.",05000US47157,"Shelby County, TN",141.0,139.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117017,Total: | Renter occupied: | Coal or coke,05000US47157,"Shelby County, TN",9.0,15.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117018,Total: | Renter occupied: | Wood,05000US47157,"Shelby County, TN",120.0,105.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117019,Total: | Renter occupied: | Solar energy,05000US47157,"Shelby County, TN",69.0,92.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117020,Total: | Renter occupied: | Other fuel,05000US47157,"Shelby County, TN",307.0,164.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117021,Total: | Renter occupied: | No fuel used,05000US47157,"Shelby County, TN",1200.0,256.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117001,Total:,31000US32820,"Memphis, TN-MS-AR Metro Area",522879.0,1921.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117002,Total: | Owner occupied:,31000US32820,"Memphis, TN-MS-AR Metro Area",316353.0,3324.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117003,Total: | Owner occupied: | Utility gas,31000US32820,"Memphis, TN-MS-AR Metro Area",177549.0,3181.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117004,"Total: | Owner occupied: | Bottled or tank gas (propane, butane, etc.)",31000US32820,"Memphis, TN-MS-AR Metro Area",14897.0,957.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117005,Total: | Owner occupied: | Electricity,31000US32820,"Memphis, TN-MS-AR Metro Area",120547.0,2599.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117006,"Total: | Owner occupied: | Fuel oil, kerosene, etc.",31000US32820,"Memphis, TN-MS-AR Metro Area",244.0,108.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117007,Total: | Owner occupied: | Coal or coke,31000US32820,"Memphis, TN-MS-AR Metro Area",0.0,31.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117008,Total: | Owner occupied: | Wood,31000US32820,"Memphis, TN-MS-AR Metro Area",1570.0,391.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117009,Total: | Owner occupied: | Solar energy,31000US32820,"Memphis, TN-MS-AR Metro Area",114.0,83.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117010,Total: | Owner occupied: | Other fuel,31000US32820,"Memphis, TN-MS-AR Metro Area",398.0,177.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117011,Total: | Owner occupied: | No fuel used,31000US32820,"Memphis, TN-MS-AR Metro Area",1034.0,320.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117012,Total: | Renter occupied:,31000US32820,"Memphis, TN-MS-AR Metro Area",206526.0,3151.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117013,Total: | Renter occupied: | Utility gas,31000US32820,"Memphis, TN-MS-AR Metro Area",63662.0,2409.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117014,"Total: | Renter occupied: | Bottled or tank gas (propane, butane, etc.)",31000US32820,"Memphis, TN-MS-AR Metro Area",3593.0,545.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117015,Total: | Renter occupied: | Electricity,31000US32820,"Memphis, TN-MS-AR Metro Area",136764.0,3124.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117016,"Total: | Renter occupied: | Fuel oil, kerosene, etc.",31000US32820,"Memphis, TN-MS-AR Metro Area",141.0,139.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117017,Total: | Renter occupied: | Coal or coke,31000US32820,"Memphis, TN-MS-AR Metro Area",17.0,20.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117018,Total: | Renter occupied: | Wood,31000US32820,"Memphis, TN-MS-AR Metro Area",257.0,187.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117019,Total: | Renter occupied: | Solar energy,31000US32820,"Memphis, TN-MS-AR Metro Area",213.0,174.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117020,Total: | Renter occupied: | Other fuel,31000US32820,"Memphis, TN-MS-AR Metro Area",364.0,160.0
+acs2024_5yr,B25117,Tenure by House Heating Fuel,B25117021,Total: | Renter occupied: | No fuel used,31000US32820,"Memphis, TN-MS-AR Metro Area",1515.0,278.0

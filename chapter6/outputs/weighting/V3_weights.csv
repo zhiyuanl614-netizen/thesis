@@ -1,0 +1,6 @@
+﻿,personal_care,cooking,housework_appliances,leisure_elec,work_study,other_light_elec
+W0 Equal weights (main),1.0,1.0,1.0,1.0,1.0,1.0
+W1 Time value x electricity dependence,0.25,0.48999999999999994,0.27999999999999997,0.45,0.8,0.15
+W2 Basic-needs priority,1.0,1.0,0.3,0.4,1.0,0.3
+W3 Daylight-conditioned lighting,1.0,1.0,1.0,1.0,1.0,dark
+W4 Screen and work only,0.0,0.0,0.0,1.0,1.0,0.0

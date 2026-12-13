@@ -1,0 +1,41 @@
+﻿file,url,note,size_bytes,retrieved_utc
+data/raw/acs/acs2024_5yr_B01001.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；性别×年龄（权重校准主边际；15+ 放大人口）,8522,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B09021.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B09021&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；18 岁以上成人居住安排（独居比例，可选校准边际）,5693,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B11016.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B11016&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；户类型×户规模,3215,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B25010.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25010&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；平均户规模,1058,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B18101.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B18101&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；性别×年龄×残障（脆弱人群核对）,7009,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B25040.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25040&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；住房采暖燃料（燃气化程度）,2144,2026-11-30 06:13
+data/raw/acs/acs2024_5yr_B25117.json,"https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25117&geo_ids=05000US47157,31000US32820,04000US47",ACS 2020–2024 5-year via Census Reporter API；产权×采暖燃料,3939,2026-11-30 06:13
+.cache/recs2024_public_v1.csv,https://www.eia.gov/consumption/residential/data/2024/csv/recs2024_public_v1.csv,RECS 2024 初步住房特征微观数据 v1（无热水/采暖变量；分用途能耗表 2027 春发布）（全国完整文件，仅缓存）,24685540,2026-11-30 06:13
+data/raw/recs/recs2024_eastsouthcentral_extract.csv,https://www.eia.gov/consumption/residential/data/2024/csv/recs2024_public_v1.csv,"由全国文件筛选 state_postal ∈ ['TN', 'MS', 'AL', 'KY']，保留全部列",1973941,2026-11-30 06:13
+.cache/recs2020_public_v7.csv,https://www.eia.gov/consumption/residential/data/2020/csv/recs2020_public_v7.csv,RECS 2020 微观数据 v7（含 FUELH2O 热水燃料、UGASHERE 燃气可得性、分用途 kWh）（全国完整文件，仅缓存）,56044261,2026-11-30 06:13
+data/raw/recs/recs2020_eastsouthcentral_extract.csv,https://www.eia.gov/consumption/residential/data/2020/csv/recs2020_public_v7.csv,"由全国文件筛选 state_postal ∈ ['TN', 'MS', 'AL', 'KY']，保留全部列",4156722,2026-11-30 06:13
+data/raw/mlgw/mlgw_2026_utility_bill_comparisons.pdf,https://www.mlgw.com/images/content/files/pdf_rates/RateSurvey/26ratesurveywebsite.pdf,"【文件已按用户要求删除，校准值见 config/parameters.csv】MLGW 2026 Utility Bill Comparisons；p.15 为 2025 年用户数与售电量，p.17 为户均年用电 13,699 kWh",4463917,2026-11-30 06:13（本地文件已移除，可运行 00_download_data.py 重新下载）
+data/raw/acs/acs2024_5yr_B23025_shelby.csv,https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B23025&geo_ids=05000US47157,ACS 2020–2024 5-year；16+ 就业状况（M4 敏感性：增加就业边际）,0,2026-11-30
+data/raw/eaglei/eaglei_shelby_2022.csv,https://ndownloader.figshare.com/files/42547897,EAGLE-I 2022 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1573141,2026-11-30 06:49
+data/raw/eaglei/eaglei_shelby_2023.csv,https://ndownloader.figshare.com/files/44574907,EAGLE-I 2023 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1547699,2026-11-30 06:49
+data/raw/eaglei/mcc_shelby.csv,https://ndownloader.figshare.com/files/42547708,EAGLE-I MCC：各县电力用户总数（模型估计，2022 口径），仅 Shelby,35,2026-11-30 06:49
+data/raw/eia930/eia930_tva_demand_2022_Jul_Dec.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv,EIA-930 小时平衡数据，仅 TVA 平衡区（需求 MW，当地时间 = 小时末）,446546,2026-11-30 06:49
+data/raw/eia930/eia930_tva_demand_2024_Jan_Jun.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jan_Jun.csv,EIA-930 小时平衡数据，仅 TVA 平衡区（需求 MW，当地时间 = 小时末）,441978,2026-11-30 06:49
+data/raw/eia930/eia930_tva_demand_2024_Jul_Dec.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jul_Dec.csv,EIA-930 小时平衡数据，仅 TVA 平衡区（需求 MW，当地时间 = 小时末）,447816,2026-11-30 06:49
+data/raw/eia930/eia930_tva_demand_2025_Jan_Jun.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv,EIA-930 小时平衡数据，仅 TVA 平衡区（需求 MW，当地时间 = 小时末）,440361,2026-11-30 06:49
+data/raw/eia930/eia930_tva_demand_2025_Jul_Dec.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv,EIA-930 小时平衡数据，仅 TVA 平衡区（需求 MW，当地时间 = 小时末）,447076,2026-11-30 06:49
+data/raw/simulation/Shelby_County.xlsx,https://github.com/zhiyuanl614-netizen/Section5_time-use/blob/main/Shelby_County.xlsx,前序章节仿真输出：Shelby 冷却水短缺 PR/SPD/DPD 三策略 18000 秒逐秒未供电功率、机组出力、水池状态（只读）,1658111,2026-12-01
+data/raw/nws/vtec_TNC157.json,https://mesonet.agron.iastate.edu/json/vtec_events_byugc.php?ugc=TNC157&sdate=2014-01-01&edate=2026-01-01,NWS VTEC 预警/警报历史（IEM 存档），Shelby 县（雷暴/龙卷/洪水）,413789,2026-12-01 02:54
+data/raw/nws/vtec_TNZ088.json,https://mesonet.agron.iastate.edu/json/vtec_events_byugc.php?ugc=TNZ088&sdate=2014-01-01&edate=2026-01-01,NWS VTEC 预警/警报历史（IEM 存档），Shelby 预报区 TNZ088（冬季/高温/大风）,261292,2026-12-01 02:54
+data/raw/eaglei/coverage_history.csv,https://ndownloader.figshare.com/files/42547714,EAGLE-I coverage_history.csv,11965,2026-12-01 02:53
+data/raw/eaglei/DQI.csv,https://ndownloader.figshare.com/files/42547705,EAGLE-I DQI.csv,4338,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2014.csv,https://ndownloader.figshare.com/files/42547717,EAGLE-I 2014 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,212204,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2015.csv,https://ndownloader.figshare.com/files/42547822,EAGLE-I 2015 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1393172,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2016.csv,https://ndownloader.figshare.com/files/42547825,EAGLE-I 2016 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1420516,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2017.csv,https://ndownloader.figshare.com/files/42547828,EAGLE-I 2017 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1445215,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2018.csv,https://ndownloader.figshare.com/files/42547879,EAGLE-I 2018 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1359427,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2019.csv,https://ndownloader.figshare.com/files/42547885,EAGLE-I 2019 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1133951,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2020.csv,https://ndownloader.figshare.com/files/42547894,EAGLE-I 2020 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1462851,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2021.csv,https://ndownloader.figshare.com/files/42547891,EAGLE-I 2021 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1492403,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2024.csv,https://ndownloader.figshare.com/files/53581661,EAGLE-I 2024 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1774109,2026-12-01 02:53
+data/raw/eaglei/eaglei_shelby_2025.csv,https://ndownloader.figshare.com/files/62164877,EAGLE-I 2025 全国 15 分钟停电用户数（UTC），流式过滤仅保留 Shelby FIPS 47157；只记录非零值,1581954,2026-12-01 02:53
+data/raw/atus_national/atus_south_resp_2021_2025.csv,https://www.bls.gov/tus/datafiles/atusresp-YYYY.zip + atusrost-YYYY + atuscps-YYYY (2021–2025),ATUS 单年受访者文件合并（年龄/性别取自 roster 第 1 行，地区取自 CPS），仅保留南部普查区 GEREG=3；行为来源稳健性检验用,1030148,2026-12-01 07:54
+data/raw/atus_national/atus_south_act_2021_2025.csv,https://www.bls.gov/tus/datafiles/atusact-YYYY.zip (2021–2025),ATUS 单年活动文件，仅南部普查区受访者；字段 TUCASEID/TUACTIVITY_N/TEWHERE/TUACTDUR24/TRCODE,7814987,2026-12-01 07:54
+data/raw/geo/states_conus_20m.geojson,https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_20m.zip,Census 2023 州界 1:20M（本土 48 州 + DC），pyshp 转 GeoJSON，坐标保留 4 位小数；原 zip 已删除；用于图 2,239402,2026-12-02 07:47
+data/raw/geo/counties_TN_MS_AR_20m.geojson,https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip,Census 2023 县界 1:20M（TN/MS/AR 三州，含 Memphis MSA 9 县），pyshp 转 GeoJSON；原 zip 已删除；用于图 2,116791,2026-12-02 07:47

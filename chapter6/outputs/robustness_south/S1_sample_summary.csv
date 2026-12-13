@@ -1,0 +1,5 @@
+﻿variant,n,n_eff,rake_iter,g_min,g_max
+MSA_baseline,176,71.9,,,
+Memphis_CBSA,176,76.0,9.0,0.67,1.52
+East_South_Central,2739,1341.8,8.0,0.71,1.47
+South,14854,7357.5,8.0,0.75,1.42

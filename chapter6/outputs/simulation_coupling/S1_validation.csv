@@ -1,0 +1,4 @@
+﻿strategy,label,warning_s,action_s,action_type,ENS_table_MWh,ENS_raw_MWh,peak_MW_table,ENS_recalc_MWh,ENS_after_tiny_filter_MWh,ENS_matches_table,peak_unserved_MW,peak_time_s,system_load_MW_min,system_load_MW_max,peak_f,deficit_first_s,deficit_last_s,deficit_duration_s,lead_time_warning_to_deficit_s,water_level_at_action_m
+PR,PR 被动响应,11261,12900,backpressure_protection,62.266926619,62.266926619,319.0000031,62.266927,62.266927,True,319.0,12900,1434.0,1434.0,0.2225,12900,14459,1560,1639,0.998
+SPD,SPD 主动策略（计划停机）,11261,12796,scheduled_shutdown,0.811486151,0.811486151,25.790792651,0.811486,0.811476,True,25.791,12796,1434.0,1434.0,0.018,12762,13120,359,1501,1.104
+DPD,DPD 主动策略（动态调度）,11261,14363,scheduled_shutdown,0.103592372,0.103592372,4.143306986,0.103592,0.103583,True,4.143,14363,1434.0,1434.0,0.0029,14322,14500,179,3061,1.0

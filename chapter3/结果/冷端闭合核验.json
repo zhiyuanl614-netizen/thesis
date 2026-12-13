@@ -1,0 +1,31 @@
+{
+  "reference": {
+    "P_rated_MW": 80.0,
+    "q_design_m3s": 2.5232,
+    "Qcond_design_MWth": 120.08421052631581,
+    "design_range_K": 11.419912889516318,
+    "design_NTU": 1.1176440182699214,
+    "UA_design_MW_per_K": 15.246539610499328,
+    "W_design_MW_per_K": 10.515335072000001,
+    "G_design_MW_per_K": 8.048586571218832,
+    "Cc_MJ_per_K": 724.372791409695
+  },
+  "passive": {
+    "event_s": 15376,
+    "mechanism": "backpressure_protection",
+    "max_step_cond_energy_residual_MJ": 5.090303178967304e-12,
+    "min_volume_m3": 255.50701045733612,
+    "capability_violation_steps": 0,
+    "max_power_shortfall_MW": 0.0
+  },
+  "zero_flow_test": {
+    "W": 0.0,
+    "G": 0.0,
+    "Tsat_old_C": 40.0,
+    "Tsat_new_C": 40.13805046405096,
+    "heat_input_MW": 100.0,
+    "removed_MW": 0.0,
+    "residual_MJ": -3.552713678800501e-13,
+    "expected_Tsat_C": 40.13805046405096
+  }
+}
