@@ -15,10 +15,11 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 R=Path(__file__).resolve().parents[1];D=R/'data/参考文献'
 T=R.parent/'限学术型硕博研究生使用-资环学科群论文word模板.docx'
-OUT=Path(os.environ.get('CHAPTER3_TEMPLATE_OUTPUT',str(R/'手稿/第3章 城市水-电信息物理系统级联机理模型构建与仿真分析.docx')))
+OUT=Path(os.environ.get('CHAPTER3_TEMPLATE_OUTPUT',str(R/'手稿/第3章 城市水—电信息物理系统级联故障建模与仿真分析.docx')))
 source=load_content_document();doc=Document(T)
 BIB=json.loads((D/'作者年份制书目.json').read_text());BYID={x['id']:x for x in BIB}
-chapter='城市水-电信息物理系统级联机理模型构建与仿真分析'
+chapter='城市水—电信息物理系统级联故障建模与仿真分析'
+thesis_title=os.environ.get('THESIS_TITLE', '城市水-电信息物理系统机理模型构建与韧性优化研究')
 NS={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main','m':'http://schemas.openxmlformats.org/officeDocument/2006/math'}
 # Preserve only the template's main-text page setup and style/numbering definitions.
 section_template=deepcopy(doc.sections[5]._sectPr)
@@ -79,6 +80,8 @@ def body_p(p):
  reset_p(p);p.paragraph_format.first_line_indent=Pt(24)
  p.paragraph_format.space_before=Pt(0);p.paragraph_format.space_after=Pt(0)
  p.paragraph_format.line_spacing=1.25;p.paragraph_format.widow_control=True
+ p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
+ p._p.get_or_add_pPr().find(qn('w:ind')).set(qn('w:firstLineChars'),'200')
  for r in p.runs:fonts(r,12,False)
 
 for name in ['图表英文题注','图表说明','参考文献条目','公式段落']:
@@ -325,7 +328,7 @@ for item in BIB:
  for r in p.runs:fonts(r,12,False)
  bookmark=OxmlElement('w:bookmarkStart');bookmark.set(qn('w:id'),str(1000+item['id']));bookmark.set(qn('w:name'),f"BIB_{item['id']:03d}")
  end=OxmlElement('w:bookmarkEnd');end.set(qn('w:id'),str(1000+item['id']));p._p.insert(1,bookmark);p._p.append(end)
-# Chapter and reference headers; full-thesis title is unavailable, so no title is invented.
+# Odd headers identify the chapter or bibliography; even headers use the current thesis title.
 for i,s in enumerate(doc.sections):
  s.different_first_page_header_footer=False
  for attr in ['header','even_page_header','footer','even_page_footer']:
@@ -334,7 +337,7 @@ for i,s in enumerate(doc.sections):
   p=block.add_paragraph();p.style=doc.styles['Header' if 'header' in attr else 'Footer']
   p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.left_indent=Pt(0);p.paragraph_format.right_indent=Pt(0)
   if 'header' in attr:
-   p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.add_run(('第3章　'+chapter) if i==0 else '参考文献')
+   p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.add_run(thesis_title if attr=='even_page_header' else (('第3章　'+chapter) if i==0 else '参考文献'))
   else:
    p.alignment=WD_ALIGN_PARAGRAPH.LEFT if attr.startswith('even') else WD_ALIGN_PARAGRAPH.RIGHT;field(p,' PAGE ',1)
   for r in p.runs:fonts(r,9,False)
