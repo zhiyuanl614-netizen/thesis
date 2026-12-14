@@ -281,7 +281,7 @@ for ti,table in enumerate(doc.tables,1):
  # Visual line breaks change presentation only, never data or wording.
  breaks={}
  if ti==3:breaks={(0,1):'时刻或时长\n(s)',(0,2):'时刻或时长\n(min)'}
- if ti==5:breaks={(0,1):'物理参照时刻\n(s)',(0,2):'呈现时刻\n(s)',(0,3):'间隔\n(s)'}
+ if ti==5:breaks={(0,1):'物理参照时刻\n(s)',(0,2):'呈现时刻\n(s)',(0,3):'时刻差\n(s)'}
  if ti==6:breaks={(0,2):'边界时刻\n(s)',(0,3):'跳机时刻\n(s)',(0,4):'本工况\n边界→跳机 (s)'}
  if ti==7:breaks={(0,1):'降至零时长\n(s)',(0,3):'终止前或窗口内\n最低水量 (m³)'}
  for ri,row in enumerate(table.rows):
