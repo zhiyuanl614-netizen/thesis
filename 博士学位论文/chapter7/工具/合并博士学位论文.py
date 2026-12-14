@@ -86,8 +86,9 @@ def canonical_id(s):
 
 
 def load_chapters():
-    docs=[]
-    for i in range(1,8):
+    docs={}
+    # Preserve existing chapter-specific citation keys before merging Chapter 1's standalone bibliography.
+    for i in (2,3,4,5,6,7,1):
         doc=Document(mainfile(i)); ps=doc.paragraphs; marker=next((k for k,p in enumerate(ps) if re.fullmatch(r'(?:本章)?参考文献(?:（本章暂列）)?',p.text.strip())),None)
         if marker is not None:
             loc={}
@@ -101,7 +102,7 @@ def load_chapters():
                 if len(parts)>1:
                     title=re.split(r'\[[A-Z]+(?:/[A-Z]+)?\]',parts[1],maxsplit=1)[0]
                     title_key=re.sub(r'[^\w]','',unicodedata.normalize('NFKC',title).casefold())
-                    if len(title_key)>23:
+                    if len(title_key)>23 or (len(title_key)>=12 and re.search(r'[㐀-鿿]',title_key)):
                         # Match exact normalized titles, including entries without DOIs.
                         signature=(title_key,author_year(s)[0].casefold())
                         key=indexed_titles.setdefault(signature,key)
@@ -115,7 +116,7 @@ def load_chapters():
             for e in list(doc.element.body)[list(doc.element.body).index(anchor):]:
                 if e.tag!=qn('w:sectPr'):e.getparent().remove(e)
         for x in doc.element.body.xpath('.//w:pPr/w:sectPr'):x.getparent().remove(x)
-        docs.append(doc)
+        docs[i]=doc
     # Detect collisions in the mechanically derived author-year map for human verification.
     labels={}
     for key,s in entries.items():labels.setdefault(author_year(s),[]).append(key)
@@ -127,7 +128,7 @@ def load_chapters():
             if len(keys)>1 and not suffix:suffix=next(available)
             aliases[k]=f'{author}, {year}{suffix}'
         if len(keys)>1:refnotes.append(f'{author}，{year}：{len(keys)} 条同标注文献，需与原作者—年份引文核对后统一后缀。')
-    return docs
+    return [docs[i] for i in range(1,8)]
 
 CITE=re.compile(r'\[\s*\d+(?:\s*[,，;；–—-]\s*\d+)*\s*\]')
 def convert(doc,idx):
