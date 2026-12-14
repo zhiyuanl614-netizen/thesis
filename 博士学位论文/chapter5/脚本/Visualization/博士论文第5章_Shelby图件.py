@@ -4,7 +4,7 @@ import numpy as np, matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
-R=Path('/home/user/EW_Research');O=R/'图片';z=json.load(lzma.open(R/'结果/Shelby_County_DCOPF/shelby_county_selected_run.json.xz','rt'));A=z['active'];sel=json.load(open(R/'结果/Shelby_County_DCOPF_Pareto/selection_results.json'));tr=A['passive']['trajectory'];plt.rcParams.update({'font.family':'Noto Sans CJK SC','font.size':10,'axes.unicode_minus':False,'axes.spines.top':False,'axes.spines.right':False,'savefig.facecolor':'white'});blue='#315c78';green='#37786d';gold='#ca9846';red='#b35047'
+R=Path(__file__).resolve().parents[2];O=R/'图片';z=json.load(lzma.open(R/'结果/Shelby_County_DCOPF/shelby_county_selected_run.json.xz','rt'));A=z['active'];sel=json.load(open(R/'结果/Shelby_County_DCOPF_Pareto/selection_results.json'));tr=A['passive']['trajectory'];plt.rcParams.update({'font.family':'Noto Sans CJK SC','font.size':10,'axes.unicode_minus':False,'axes.spines.top':False,'axes.spines.right':False,'savefig.facecolor':'white'});blue='#315c78';green='#37786d';gold='#ca9846';red='#b35047'
 def save(i):plt.savefig(O/f'博士论文_图5-{i}.png',dpi=300,bbox_inches='tight');plt.close()
 nodes=list(csv.DictReader(open(R/'data/Shelby/Power Network Node Shelby Data.csv')));links=list(csv.DictReader(open(R/'data/Shelby/Power Network Link Shelby Data.csv')));pos={int(x['Nodenum']):(float(x['X_Lon']),float(x['Y_Lat'])) for x in nodes};fig,ax=plt.subplots(figsize=(7,5));seen=set()
 for l in links:

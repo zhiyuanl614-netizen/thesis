@@ -35,7 +35,7 @@ assert info['config']['presentation'] == 'synchronous'
 assert all(info['checks'].values())
 
 doc = Document()
-template = Document(R.parent / '限学术型硕博研究生使用-资环学科群论文word模板.docx')
+template = Document(R.parent / 'chapter1/规范与框架' / '限学术型硕博研究生使用-资环学科群论文word模板.docx')
 source_section = template.sections[5]
 for section in doc.sections:
     for attr in ['page_width', 'page_height', 'top_margin', 'bottom_margin', 'left_margin', 'right_margin']:

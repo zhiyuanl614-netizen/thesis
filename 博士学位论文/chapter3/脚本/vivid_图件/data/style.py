@@ -4,6 +4,7 @@
 绿=恢复/反馈、紫=电网侧、青=信息层。中文 Noto Sans CJK SC。
 """
 import os
+from pathlib import Path
 os.environ.setdefault('MPLCONFIGDIR', '/tmp/mplcache')
 import matplotlib
 matplotlib.use('Agg')
@@ -19,7 +20,7 @@ C = dict(
 )
 SEQ6 = ['#3B6EA5', '#C8963E', '#2E7D8C', '#5B4E8C', '#B52C29', '#203758']
 
-ROOT = '/home/user/thesis/chapter3'
+ROOT = str(Path(__file__).resolve().parents[3])
 OUT = os.path.join(ROOT, '图片', 'vivid_图件')
 
 
