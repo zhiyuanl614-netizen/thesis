@@ -65,11 +65,25 @@ def author_year(s):
     who=chunks[0] if chunks[0].startswith('U.S.') else surname(chunks[0]);many=len(chunks)>=3 or bool(re.search(r'\bet al\b|\b等\b',lhs))
     if many:who+= ' 等' if chinese else ' et al.'
     elif len(chunks)==2:who+= ('和' if chinese else ' & ')+surname(chunks[1])
-    # Exclude access/link years when possible; preserve original metadata in the bibliography.
-    cleaned=re.split(r'https?://|\bDOI\b',s,1,flags=re.I)[0]
-    cleaned=re.sub(r'\[\d{4}(?:-\d{2}){0,2}\]','',cleaned)
-    years=re.findall(r'(?<!\d)(?:19|20)\d{2}(?!\d)',cleaned)
-    return who,years[-1] if years else '年份待核'
+    match=publication_year(s)
+    return who,match[1] if match else '年份待核'
+
+# Only match publication-year syntax, before URLs and identifiers.
+YEAR=re.compile(r'(?<=[\s(])((?:19|20)\d{2})([a-z]?)(?=\s*[,;.:）)]|\s*年(?:[。.]|$)|$)',re.I)
+def publication_year(s):
+    prefix=re.split(r'https?://|\bDOI\b|Report No\.|Scientific Investigations Report',s,flags=re.I,maxsplit=1)[0]
+    matches=[m for m in YEAR.finditer(prefix) if not re.match(r'\.\d',prefix[m.end():])]
+    if not matches and prefix!=s:
+        prefix=re.split(r'https?://|\bDOI\b',s,flags=re.I,maxsplit=1)[0]
+        matches=[m for m in YEAR.finditer(prefix) if not re.match(r'\.\d',prefix[m.end():])]
+    return matches[-1] if matches else None
+
+# Identify the same USGS report even when one source omits the DOI.
+def canonical_id(s):
+    if re.search(r'(?:2013[–-]5188|10\.3133/sir20135188)',s,re.I):return 'doi:10.3133/sir20135188'
+    if 'The water-energy nexus: challenges and opportunities' in s and re.match(r'Bauer D',s):return 'report:doe-water-energy-nexus-2014'
+    return refid(s)
+
 
 def load_chapters():
     docs=[]
@@ -82,7 +96,7 @@ def load_chapters():
                 if not s or s.startswith('注：'):continue
                 m=re.match(r'^\[(\d+)\]\s*(.*)',s)
                 if m:s=m[2]
-                key=refid(s)
+                key=canonical_id(s)
                 parts=re.split(r'(?<!U\.S)\. ',s,maxsplit=2)
                 if len(parts)>1:
                     title=re.split(r'\[[A-Z]+(?:/[A-Z]+)?\]',parts[1],maxsplit=1)[0]
@@ -91,7 +105,10 @@ def load_chapters():
                         # Match exact normalized titles, including entries without DOIs.
                         signature=(title_key,author_year(s)[0].casefold())
                         key=indexed_titles.setdefault(signature,key)
-                entries.setdefault(key,s)
+                prior=entries.setdefault(key,s)
+                doi=re.search(r'10\.\d{4,9}/[^\s<>]+',s,re.I)
+                if doi and not re.search(r'10\.\d{4,9}/',prior):
+                    entries[key]=prior.rstrip()+' DOI: '+doi[0].rstrip('.,;。')+'.'
                 if m:loc[int(m[1])]=key
             numeric[i]=loc
             anchor=ps[marker]._p
@@ -103,8 +120,12 @@ def load_chapters():
     labels={}
     for key,s in entries.items():labels.setdefault(author_year(s),[]).append(key)
     for (author,year),keys in labels.items():
-        for j,k in enumerate(keys):
-            aliases[k]=f'{author}, {year}'+(chr(97+j) if len(keys)>1 else '')
+        used={m[2] for k in keys if (m:=publication_year(entries[k])) and m[2]}
+        available=iter(c for c in 'abcdefghijklmnopqrstuvwxyz' if c not in used)
+        for k in keys:
+            m=publication_year(entries[k]); suffix=m[2] if m else ''
+            if len(keys)>1 and not suffix:suffix=next(available)
+            aliases[k]=f'{author}, {year}{suffix}'
         if len(keys)>1:refnotes.append(f'{author}，{year}：{len(keys)} 条同标注文献，需与原作者—年份引文核对后统一后缀。')
     return docs
 
@@ -221,11 +242,12 @@ def front(doc):
         return p
     line('',before=30,after=24).add_run().add_picture(BytesIO(image),width=Cm(10.45))
     line('博士学位论文',26,after=38,bold=True)
-    line(TITLE,20,after=54,bold=True)
+
+    p=line(TITLE,15,after=54,bold=True);p.paragraph_format.line_spacing=1;typography(p.runs[0],'黑体',15,True)
     for text in ('作者姓名：〔待填写〕','指导教师：〔姓名、职称及单位待填写〕','学位类别：〔待确认〕','学科专业：〔待填写〕','培养单位：〔待填写〕'):
         line(text,14,after=12)
     line('提交年月：〔待填写〕',14,before=45)
-    line(EN,18,before=54,after=36,new=True,bold=True)
+    p=line(EN,15,before=54,after=36,new=True,bold=True);p.paragraph_format.line_spacing=1
     for text in ('A dissertation submitted to','University of Chinese Academy of Sciences','in partial fulfillment of the requirements','for the degree of Doctor of [Degree category]','in [Discipline]'):
         line(text,14,after=5)
     for text in ('By [Author]','Supervisor: [Name and title]','[Institute]','[Month and year]'):
@@ -235,14 +257,24 @@ def front(doc):
     found=[next(x for x in texts if x.startswith(label)) for label in ('本人郑重声明','本人完全了解','涉密及延迟公开')]
     centered(doc,'研究生学位论文原创性声明');doc.add_paragraph(found[0]);doc.add_paragraph('作者签名：　　　　　　　　日期：')
     centered(doc,'学位论文使用授权声明');doc.add_paragraph(found[1]);doc.add_paragraph(found[2]);doc.add_paragraph('作者签名：　　　　　　　　导师签名：');doc.add_paragraph('日　　期：　　　　　　　　日　　期：')
-    section(doc,'摘要','upperRoman',1,True);centered(doc,'摘　要');doc.add_paragraph('〔中英文摘要均待作者定稿；第2章图谱实证与质量评估未完成，不在摘要预写结果。〕')
-    doc.add_paragraph('本文以湿冷机组外部补水中断为切入点，构建从冷端状态、机组保护退出到网侧缺供的级联模型，比较预警驱动的主动调度策略，并在 Shelby County 区域算例中将缺供轨迹与居民活动用电相耦合。算例结果表明，主动调度可减少供电损失，但未供电量的降幅不能直接替代受影响人数的降幅。上述发现是给定模型、参数及缺供分配条件下的仿真与情景估计。')
-    doc.add_paragraph('关键词：水—电耦合，级联建模，早期预警，主动韧性，居民活动')
-    section(doc,'Abstract','upperRoman',odd=True);centered(doc,'Abstract');doc.add_paragraph('[Draft abstract; final text subject to author review.]')
-    doc.add_paragraph('This thesis models how a makeup-water interruption at a wet-cooled unit propagates through cooling-system states and generator protection to unserved power. It evaluates warning-driven dispatch in benchmark and regional test cases and couples the Shelby County deficit trajectories with residential activity data. The scenarios show that reductions in energy not served do not necessarily translate into proportional reductions in the number of residents whose activities are interrupted.')
-    doc.add_paragraph('Key Words: Water–electricity coupling, Cascade modeling, Early warning, Proactive resilience, Residential activities')
+    abstracts=(ROOT/'chapter7/工具/中英文摘要.md').read_text(encoding='utf-8')
+    chinese,english=abstracts.removeprefix('# 中文摘要').split('# Abstract',1)
+    for head,text,start,words in [('摘要',chinese,1,'水—电耦合，级联建模，早期预警，主动韧性，居民活动'),('Abstract',english,None,'Water–Electricity Coupling, Cascade Modeling, Early Warning, Proactive Resilience, Residential Activities')]:
+        en=head=='Abstract'
+        section(doc,head,'upperRoman',start,True);centered(doc,'Abstract' if en else '摘　要')
+        for paragraph in text.strip().split('\n\n'):
+            p=doc.add_paragraph();f=p.paragraph_format;f.first_line_indent=Pt(24);f.line_spacing=1.25;f.space_after=Pt(0);f.space_before=Pt(0);p.alignment=A.JUSTIFY;typography(p.add_run(paragraph),'宋体',12)
+        p=doc.add_paragraph();p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_before=Pt(12)
+        typography(p.add_run('Key Words: ' if en else '关键词：'),'宋体',12,True);typography(p.add_run(words),'宋体',12)
     section(doc,'目录','upperRoman',odd=True);centered(doc,'目　录');field(doc.add_paragraph(),r'TOC \o "1-3" \h \z','〔待排版〕')
     section(doc,'图表目录','upperRoman',odd=True);centered(doc,'图目录');field(doc.add_paragraph(),r'TOC \f F \h','〔待排版〕');centered(doc,'表目录');field(doc.add_paragraph(),r'TOC \f T \h','〔待排版〕')
+
+    section(doc,'符号说明','upperRoman',odd=True);centered(doc,'符号与缩略词说明')
+    items=[('ENS','未供电量（MWh）'),('AAT','可用调整时间：预计到达可用水边界前的时间'),('PRS（第6章简称 PR）','被动响应策略'),('SPD','预警后一次求解的主动调度策略'),('DPD','预警后滚动重优化的主动调度策略'),('DC-OPF','直流最优潮流'),('CoC','冷却循环水浓缩倍率'),('γ（第6章）','系统缺供分配到居民负荷的情景参数，不表示备用容量'),('Tloss（第6章）','被打断活动时长（人·h）'),('Hint（第6章）','居家用电活动被打断的人数估计'),('D（第6章）','人均被打断活动时长（min/人）')]
+    for term,meaning in items:
+        p=doc.add_paragraph();p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_after=Pt(4)
+        typography(p.add_run(term+'　'),'宋体',12,True);typography(p.add_run(meaning),'宋体',12)
+    doc.add_paragraph('各章专用变量及其单位以公式附近的定义为准；第6章详细符号见附表A-10。')
 
 
 def populate_toc(doc):
@@ -310,9 +342,9 @@ def build():
     section(doc,'参考文献','decimal',odd=True);p=doc.add_heading('参考文献',1);p.alignment=A.CENTER
     for key,text in sorted(entries.items(),key=lambda kv:(not bool(re.match(r'[\u3400-\u9fff]',kv[1])),unicodedata.normalize('NFKC',kv[1]).casefold())):
         label=aliases[key].rsplit(', ',1)[-1]
-        if re.fullmatch(r'\d{4}[a-z]',label):
-            m=list(re.finditer(r'(?<!\d)'+label[:4]+r'(?!\d)',text));
-            if m:text=text[:m[-1].start()]+label+text[m[-1].end():]
+        m=publication_year(text)
+        if m and re.fullmatch(r'\d{4}[a-z]?',label):
+            text=text[:m.start()]+label+text[m.end():]
         p=doc.add_paragraph();f=p.paragraph_format;f.left_indent=Pt(24);f.first_line_indent=Pt(-24);f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0);typography(p.add_run(text),'宋体',12)
     packs=[(3,ROOT/'chapter3/手稿/第三章_补充材料.docx'),(4,next((ROOT/'chapter4/手稿').glob('补充材料*.docx'))),(6,ROOT/'chapter6/report/Chapter6_Appendix_CN.docx')]
     for j,(i,path) in enumerate(packs,1):
@@ -327,7 +359,7 @@ def build():
     populate_toc(doc)
     comp.save(OUT)
     log=ROOT/'chapter7/工具/合稿核对记录.md'
-    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、完整摘要、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；同作者同年、中文姓氏排序、不同版本及原引文对应须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
+    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；同作者同年、中文姓氏排序、不同版本及原引文对应须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
     print(OUT,len(entries),'reference entries')
 
 if __name__=='__main__':build()
