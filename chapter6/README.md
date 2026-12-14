@@ -1,5 +1,7 @@
 # Shelby County 人类活动行为耗电测算（v2）
 
+> **当前学位论文稿**：上游缺供轨迹取自第5章 Shelby County 主案例。正文和附录以 γ 表示居民负荷分配系数（计算脚本及历史输出仍保留原变量名，数值设定未改）。新版图6-2由 `scripts/16_chapter6_framework.py` 生成，可用 `THESIS_CJK_FONT` 指定本机中文字体；此前图件与历史脚本保留用于溯源。
+
 **研究目标**：算出 Shelby County（TN，FIPS 47157）居民各类活动的**分钟级行为耗电曲线**（区分工作日 / 周末），并与前序仿真的**发电机组故障功率缺损 ΔP(t)**（分钟级）耦合，量化电力故障对人类活动的影响。
 
 **最终成果：学位论文第6章（中文）`report/Chapter6_CN.docx` 及附录 `report/Chapter6_Appendix_CN.docx`**（M11z 起由英文期刊稿 Manuscript_EN.docx / Supplementary_Material.docx 改写并更名）。研究主线：冷却水短缺导致发电机组故障（被动响应 PR）→ 居民活动被中断（6.2–6.4 节）；早期预警策略（SPD、DPD，第5章）在 6.5 节作居民层面再评估；历史停电事件仅作参照。联合仿真为论文第4章。
