@@ -3,6 +3,9 @@ Requires python-docx and docxcompose. Does not run or edit research data.
 """
 from pathlib import Path
 from copy import deepcopy
+from io import BytesIO
+from docx.enum.style import WD_STYLE_TYPE
+from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
 import re,unicodedata
 from docx import Document
 from docxcompose.composer import Composer
@@ -30,8 +33,8 @@ def element(tag,**attrs):
     for k,v in attrs.items():x.set(qn('w:'+k),str(v))
     return x
 
-def field(p,code,placeholder=None):
-    x=p.add_run()._r;x.append(element('fldChar',fldCharType='begin'))
+def field(p,code,placeholder=None,dirty=False):
+    x=p.add_run()._r;x.append(element('fldChar',fldCharType='begin',**({'dirty':'true'} if dirty else {})))
     t=element('instrText');t.set(qn('xml:space'),'preserve');t.text=' '+code+' ';p.add_run()._r.append(t)
     p.add_run()._r.append(element('fldChar',fldCharType='separate'))
     if placeholder:p.add_run(placeholder)
@@ -200,18 +203,34 @@ def section(doc,label=None,num=None,start=None,odd=False):
         if 'header' in n and label:
             p.alignment=A.CENTER; typography(p.add_run((EN if label=='Abstract' else TITLE) if n.startswith('even') else label),'宋体',9)
         elif 'footer' in n and num:
-            p.alignment=A.CENTER if num=='upperRoman' else (A.LEFT if n.startswith('even') else A.RIGHT);field(p,'PAGE','1')
+            p.alignment=A.CENTER if num=='upperRoman' else (A.LEFT if n.startswith('even') else A.RIGHT);field(p,'PAGE',dirty=True)
     return s
 
 def centered(doc,text,size=14):
     p=doc.add_paragraph();p.alignment=A.CENTER;p.paragraph_format.first_line_indent=Pt(0);typography(p.add_run(text),'黑体',size,True);return p
 
 def front(doc):
-    centered(doc,'中国科学院大学',22);centered(doc,'博士学位论文',22);centered(doc,TITLE,18)
-    for text in ('作者姓名：〔待填写〕','指导教师：〔姓名、职称及单位待填写〕','学位类别：〔待确认〕','学科专业：〔待填写〕','培养单位：〔待填写〕','提交年月：〔待填写〕'):centered(doc,text,12)
-    doc.add_page_break();centered(doc,EN,18);centered(doc,'A dissertation submitted to the University of Chinese Academy of Sciences',14)
-    for text in ('Author: [To be supplied]','Supervisor: [To be supplied]','Discipline and degree: [To be confirmed]','Institute: [To be supplied]','Submission date: [To be supplied]'):centered(doc,text,12)
-    doc.add_page_break()
+    template=Document(TEMPLATE)
+    logo=template.paragraphs[2]._p.xpath('.//a:blip')[0]
+    image=template.part.related_parts[logo.get(qn('r:embed'))].blob
+    def line(text,size=14,before=0,after=0,new=False,bold=False):
+        p=doc.add_paragraph();p.alignment=A.CENTER
+        f=p.paragraph_format;f.first_line_indent=Pt(0);f.space_before=Pt(before);f.space_after=Pt(after);f.line_spacing=1.25
+        f.keep_with_next=False;f.page_break_before=new
+        typography(p.add_run(text),'宋体',size,bold)
+        return p
+    line('',before=30,after=24).add_run().add_picture(BytesIO(image),width=Cm(10.45))
+    line('博士学位论文',26,after=38,bold=True)
+    line(TITLE,20,after=54,bold=True)
+    for text in ('作者姓名：〔待填写〕','指导教师：〔姓名、职称及单位待填写〕','学位类别：〔待确认〕','学科专业：〔待填写〕','培养单位：〔待填写〕'):
+        line(text,14,after=12)
+    line('提交年月：〔待填写〕',14,before=45)
+    line(EN,18,before=54,after=36,new=True,bold=True)
+    for text in ('A dissertation submitted to','University of Chinese Academy of Sciences','in partial fulfillment of the requirements','for the degree of Doctor of [Degree category]','in [Discipline]'):
+        line(text,14,after=5)
+    for text in ('By [Author]','Supervisor: [Name and title]','[Institute]','[Month and year]'):
+        line(text,14,before=20)
+    line('中国科学院大学',14,new=True,bold=True)
     texts=[p.text for p in Document(TEMPLATE).paragraphs]
     found=[next(x for x in texts if x.startswith(label)) for label in ('本人郑重声明','本人完全了解','涉密及延迟公开')]
     centered(doc,'研究生学位论文原创性声明');doc.add_paragraph(found[0]);doc.add_paragraph('作者签名：　　　　　　　　日期：')
@@ -222,8 +241,48 @@ def front(doc):
     section(doc,'Abstract','upperRoman',odd=True);centered(doc,'Abstract');doc.add_paragraph('[Draft abstract; final text subject to author review.]')
     doc.add_paragraph('This thesis models how a makeup-water interruption at a wet-cooled unit propagates through cooling-system states and generator protection to unserved power. It evaluates warning-driven dispatch in benchmark and regional test cases and couples the Shelby County deficit trajectories with residential activity data. The scenarios show that reductions in energy not served do not necessarily translate into proportional reductions in the number of residents whose activities are interrupted.')
     doc.add_paragraph('Key Words: Water–electricity coupling, Cascade modeling, Early warning, Proactive resilience, Residential activities')
-    section(doc,'目录','upperRoman',odd=True);centered(doc,'目　录');field(doc.add_paragraph(),r'TOC \o "1-3" \h \z','〔在 Word 中更新目录域〕')
-    section(doc,'图表目录','upperRoman',odd=True);centered(doc,'图目录');field(doc.add_paragraph(),r'TOC \f F \h','〔在 Word 中更新图目录域〕');centered(doc,'表目录');field(doc.add_paragraph(),r'TOC \f T \h','〔在 Word 中更新表目录域〕')
+    section(doc,'目录','upperRoman',odd=True);centered(doc,'目　录');field(doc.add_paragraph(),r'TOC \o "1-3" \h \z','〔待排版〕')
+    section(doc,'图表目录','upperRoman',odd=True);centered(doc,'图目录');field(doc.add_paragraph(),r'TOC \f F \h','〔待排版〕');centered(doc,'表目录');field(doc.add_paragraph(),r'TOC \f T \h','〔待排版〕')
+
+
+def populate_toc(doc):
+    """Cache navigable entries with unresolved page references, never fake pagination."""
+    toc={k:[] for k in 'CFT'}
+    fields=[]
+    for p in doc.paragraphs:
+        instructions=p._p.xpath('.//w:instrText')
+        if any((x.text or '').strip().startswith('TOC ') for x in instructions):
+            fields.append(p);continue
+        level=re.fullmatch(r'Heading ([123])',p.style.name)
+        if level and p.text.strip():toc['C'].append((p,p.text.strip(),int(level[1])))
+        for item in instructions:
+            m=re.fullmatch(r'TC "(.*)" \\f ([FT])',(item.text or '').strip())
+            if m:toc[m[2]].append((p,m[1],1))
+    existing=[int(e.get(qn('w:id'))) for e in doc.element.xpath('.//w:bookmarkStart')]
+    number=max(existing,default=0)+1
+    for target,entries in zip(fields,toc.values(),strict=True):
+        start,sep,end=target._p.xpath('./w:r/w:fldChar')
+        start.set(qn('w:dirty'),'true')
+        for run in target.runs:
+            if run.text=='〔待排版〕':run._r.getparent().remove(run._r)
+        last=end.getparent();target._p.remove(last)
+        tail=target
+        for index,(source,text,level) in enumerate(entries):
+            name=f'ThesisEntry{number}'
+            source._p.insert(1 if source._p.pPr is not None else 0,element('bookmarkStart',id=number,name=name))
+            source._p.append(element('bookmarkEnd',id=number));number+=1
+            if index:
+                entry=doc.add_paragraph();tail._p.addnext(entry._p);tail=entry
+            else:entry=target
+            style=f'TOC {level}'
+            if style not in doc.styles:doc.styles.add_style(style,WD_STYLE_TYPE.PARAGRAPH)
+            entry.style=style
+            f=entry.paragraph_format;f.first_line_indent=Pt(0);f.left_indent=Pt(14*(level-1));f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0)
+            f.tab_stops.clear_all();f.tab_stops.add_tab_stop(Cm(14.5),WD_TAB_ALIGNMENT.RIGHT,WD_TAB_LEADER.DOTS)
+            link=element('hyperlink',anchor=name);entry._p.append(link)
+            run=entry.add_run(text);typography(run,'宋体',11);link.append(run._r)
+            entry.add_run('\t');field(entry,f'PAGEREF {name} \\h','—',dirty=True)
+        tail._p.append(last)
 
 
 def build():
@@ -265,9 +324,10 @@ def build():
     for label,txt in [('致谢','〔由作者据实撰写。〕'),('作者简历及攻读学位期间发表的学术论文与其他相关学术成果','〔由作者据实填写；正式提交前核对。〕')]:
         section(doc,label,'decimal',odd=True);p=doc.add_heading(label,1);p.alignment=A.CENTER;doc.add_paragraph(txt)
     doc.core_properties.title=TITLE;doc.core_properties.author='';doc.core_properties.subject='博士学位论文整合审阅稿'
+    populate_toc(doc)
     comp.save(OUT)
     log=ROOT/'chapter7/工具/合稿核对记录.md'
-    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、完整摘要、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；同作者同年、中文姓氏排序、不同版本及原引文对应须逐项人工核验。\n- Word 打开后更新全部目录、交叉引用和页码，并检查奇偶页、自动题注、图表跨页及缺失字体。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
+    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、完整摘要、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；同作者同年、中文姓氏排序、不同版本及原引文对应须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
     print(OUT,len(entries),'reference entries')
 
 if __name__=='__main__':build()
