@@ -161,3 +161,7 @@ cd scripts && python3 15_paper_figures_cn.py   # 中文图（复用 11 的绘图
 
 > **说明**：脚本 03–09 运行时还会在各 outputs 子目录生成中文诊断图（*_fig*.png）；`05 --demo` 会生成 demo2 模板算例与 `config/simulation_input_template.csv`；
 > 中文图表首次运行时会在 `.cache/` 自动提取字体。以上均为过程产物，论文不使用，已于清理时删除，重跑后可按需删除。
+
+### 居民分配顺序敏感性（第6章 6.3.3、6.5.3）
+
+运行 `python scripts/17_allocation_sensitivity.py`，复用已归档的分钟缺供、校准日志和 288 个等权预警钟点。结果为 `outputs/uncertainty/U5_allocation_sensitivity.csv`。程序检查固定顺序的结果与 C2 一致；独立逐分钟重分配固定每分钟居民受影响比例，只改变居民在分钟间的重合，不代表馈线轮停。CSV 中 ENS 为微小数值过滤后的系统口径，分配方案不改变 ENS。
