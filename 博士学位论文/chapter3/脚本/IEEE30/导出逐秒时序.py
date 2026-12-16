@@ -56,7 +56,7 @@ def main():
         ('时域', f'{int(t_full[0])}–{int(t_full[-1])} s（1 s 步长）'),
         ('跳机时刻', f"{passive['trip_s']} s（{tr['stop_reason']}）"),
         ('受影响机组', f"bus 2，额定 {run['case_setup']['p_rated_mw']:.0f} MW，初始出力 {tr['p_mw'][0]:.3f} MW"),
-        ('水池', f"面积 {run['case_setup']['basin_area_m2']:.0f} m²，正常/保护水位 {run['case_setup']['normal_level_m']:.1f}/{run['case_setup']['trip_level_m']:.1f} m"),
+        ('水池', f"面积 {run['case_setup']['basin_area_m2']:.0f} m²，正常水位/低水位边界 {run['case_setup']['normal_level_m']:.1f}/{run['case_setup']['trip_level_m']:.1f} m"),
         ('范围', '仅被动机理响应；不含预警与主动调度策略'),
         ('来源', '结果/IEEE30_DCOPF/ieee30_selected_run.json.xz（恢复主结果.py 可解出原始 JSON）'),
     ]

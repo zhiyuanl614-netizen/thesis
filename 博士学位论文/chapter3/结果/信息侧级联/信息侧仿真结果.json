@@ -1,5 +1,5 @@
 {
- "reference": "第三章 3.5 节信息侧级联传播机理仿真（同步呈现假设）；输入为被动回放主结果，不重跑物理仿真",
+ "reference": "第三章 3.5 节被动信息观测与事件呈现回放（同步呈现假设）；输入为被动回放主结果，不重跑物理仿真",
  "config": {
   "presentation": "synchronous",
   "alarm_rules": [
@@ -48,7 +48,7 @@
   "ens_match_main": true,
   "alarm_grounding": true,
   "sync_invariant": true,
-  "blind_zone_positive": true
+  "A1_between_onset_and_boundary": true
  },
  "physical_events": {
   "t_onset_s": 0.0,
@@ -103,7 +103,7 @@
    "physical_s": 0.0,
    "info_s": 12184.5,
    "info_channel": "无直接遥测，经水位低预告警 A1 间接感知",
-   "info_lag_s": 12184.5
+   "onset_to_A1_interval_s": 12184.5
   },
   {
    "event": "低水位边界穿越（1.0 m）",
@@ -142,14 +142,14 @@
   }
  ],
  "metrics": {
-  "blind_span_s": 12184.5,
-  "blind_ratio_of_grace": 0.8,
+  "onset_to_A1_interval_s": 12184.5,
+  "onset_to_A1_share_of_boundary_interval": 0.8,
   "A1_lead_to_boundary_s": 3046.2,
   "A1_lead_to_boundary_min": 50.8,
   "A3_lead_to_trip_s": 23.4,
   "situational_coverage_kappa": 0.857,
-  "ens_true_mwh": 18.886359583333295,
-  "ens_presented_mwh": 18.886359583333295,
+  "ens_true_mwh": 18.88635958333328,
+  "ens_presented_mwh": 18.88635958333328,
   "ens_underestimated_mwh": 0.0,
   "ens_overestimated_mwh": 0.0,
   "max_display_error": 0.0,

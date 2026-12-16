@@ -1051,7 +1051,7 @@ def report(r):
     out = []; w = out.append
     w('=' * 72); w('IEEE30 冷却水补水中断 —— 冷端运行机理被动响应'); w('=' * 72)
     w(f"受影响机组               : bus 2，额定 {s['p_rated_mw']:.1f} MWe，初始出力 {s['initial_p_mw']:.3f} MW")
-    w(f"集水池                   : 面积 {s['basin_area_m2']:.1f} m²，正常/保护水位 {s['normal_level_m']:.2f}/{s['trip_level_m']:.2f} m")
+    w(f"集水池                   : 面积 {s['basin_area_m2']:.1f} m²，正常水位/低水位边界 {s['normal_level_m']:.2f}/{s['trip_level_m']:.2f} m")
     w(f"故障前背压               : {s['initial_pb_kpa']:.4f} kPa（保护定值 15 kPa）")
     w('')
     w('【事件时间线】')

@@ -106,7 +106,7 @@ def main():
     events = [
         {'event': '外来补水中断（扰动源头）', 'physical_s': t_onset,
          'info_s': round(t_A1, 1), 'info_channel': '无直接遥测，经水位低预告警 A1 间接感知',
-         'info_lag_s': round(t_A1 - t_onset, 1)},
+         'onset_to_A1_interval_s': round(t_A1 - t_onset, 1)},
         {'event': '低水位边界穿越（1.0 m）', 'physical_s': round(t_boundary, 1),
          'info_s': alarm['A2']['alarm_time_s'], 'info_channel': '越限告警 A2（即时触发）',
          'info_lag_s': 0.0},
@@ -129,8 +129,8 @@ def main():
     ens_true = sum(shed) / 3600.0
 
     metrics = {
-        'blind_span_s': round(t_A1, 1),             # 信息盲区：扰动源头至首次下游告警
-        'blind_ratio_of_grace': round(t_A1 / t_boundary, 3),
+        'onset_to_A1_interval_s': round(t_A1 - t_onset, 1),  # 跨事件间隔，不是通道滞后
+        'onset_to_A1_share_of_boundary_interval': round((t_A1 - t_onset) / (t_boundary - t_onset), 3),
         'A1_lead_to_boundary_s': round(t_boundary - t_A1, 1),
         'A1_lead_to_boundary_min': round((t_boundary - t_A1) / 60, 1),
         'A3_lead_to_trip_s': round(trip_s - t_A3, 1),
@@ -151,11 +151,11 @@ def main():
         'ens_match_main': abs(ens_true - ens_ref) < 1e-6,
         'alarm_grounding': all(a['physical_crossing_s'] is not None for a in alarms),
         'sync_invariant': all(e['info_lag_s'] == 0.0 for e in events[1:]),
-        'blind_zone_positive': t_A1 > 0 and t_A1 < t_boundary,
+        'A1_between_onset_and_boundary': t_onset < t_A1 < t_boundary,
     }
 
     payload = {
-        'reference': '第三章 3.5 节信息侧级联传播机理仿真（同步呈现假设）；输入为被动回放主结果，不重跑物理仿真',
+        'reference': '第三章 3.5 节被动信息观测与事件呈现回放（同步呈现假设）；输入为被动回放主结果，不重跑物理仿真',
         'config': CFG,
         'checks': checks,
         'physical_events': {
@@ -192,8 +192,10 @@ def main():
               f"告警{a['alarm_time_s']}s 滞后{a['info_lag_s']}s")
     print('\n===== 事件对照 =====')
     for e in events:
+        offset = (f"补水中断至 A1 间隔 {e['onset_to_A1_interval_s']} s"
+                  if 'onset_to_A1_interval_s' in e else f"同一事件呈现滞后 {e['info_lag_s']} s")
         print(f"{e['event']}: 物理 {e['physical_s']}s → 信息 {e['info_s']}s "
-              f"(滞后 {e['info_lag_s']}s, {e['info_channel']})")
+              f"({offset}, {e['info_channel']})")
     print('\n===== 指标 =====')
     for k, v in metrics.items():
         print(f'{k}: {v}')

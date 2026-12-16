@@ -72,6 +72,13 @@ def strip(cy, values, time, lo, hi, color):
     d.rectangle((L+first, y, L+last, y+BAND_HEIGHT), outline=tint(color, .30), width=3)
     return vmin, vmax
 
+def check_scale(bounds, low, high):
+    """Fail rather than silently reusing stale printed endpoints after a data change."""
+    for value, label in zip(bounds, (low, high)):
+        assert (abs(value) < 5e-4 if label == '≈ 0' else
+                f'{value:.{len(label.partition(".")[2])}f}' == label), (value, label)
+
+
 def scale(cy, color, low, high):
     # A 100-pixel-high swatch stays comparable to the 105-pixel text, rather than
     # a hairline. Endpoint labels have their own baseline below the swatch.
@@ -116,7 +123,7 @@ for cy, name, unit, values, times, color, low, high in [
     (940, '循环流量分数', 'x / 无量纲', x[:-1], t[:-1]/60, BLUE, '≈ 0', '1.000'),
 ]:
     variable(cy, name, unit)
-    strip(cy, values, times, 0, trip/60, color)
+    check_scale(strip(cy, values, times, 0, trip/60, color), low, high)
     scale(cy, color, low, high)
 row_rule(750)
 for val, color in [(bound/60, GRAY), (trip/60, RED)]:
@@ -137,7 +144,7 @@ for cy, name, unit, values, times, color, low, high in [
 ]:
     mask = times >= -30
     variable(cy, name, unit)
-    strip(cy, values[mask], times[mask], -30, lag, color)
+    check_scale(strip(cy, values[mask], times[mask], -30, lag, color), low, high)
     scale(cy, color, low, high)
     row_rule(cy+190)
 

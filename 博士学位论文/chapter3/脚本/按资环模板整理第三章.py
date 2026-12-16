@@ -15,10 +15,10 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 R=Path(__file__).resolve().parents[1];D=R/'data/参考文献'
 T=R.parent/'chapter1/规范与框架'/'限学术型硕博研究生使用-资环学科群论文word模板.docx'
-OUT=Path(os.environ.get('CHAPTER3_TEMPLATE_OUTPUT',str(R/'手稿/第3章 城市水—电信息物理系统级联故障建模与仿真分析.docx')))
+OUT=Path(os.environ.get('CHAPTER3_TEMPLATE_OUTPUT',str(R/'手稿/第3章 城市水—电信息物理系统级联模型构建与仿真分析.docx')))
 source=load_content_document();doc=Document(T)
 BIB=json.loads((D/'作者年份制书目.json').read_text());BYID={x['id']:x for x in BIB}
-chapter='城市水—电信息物理系统级联故障建模与仿真分析'
+chapter='城市水—电信息物理系统级联模型构建与仿真分析'
 thesis_title=os.environ.get('THESIS_TITLE', '城市水-电信息物理系统机理模型构建与韧性优化研究')
 NS={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main','m':'http://schemas.openxmlformats.org/officeDocument/2006/math'}
 # Preserve only the template's main-text page setup and style/numbering definitions.

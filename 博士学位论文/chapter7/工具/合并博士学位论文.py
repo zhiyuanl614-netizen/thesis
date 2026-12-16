@@ -1,5 +1,5 @@
 """Assemble the seven source chapters using the UCAS resource/environment template.
-Requires python-docx and docxcompose. Does not run or edit research data.
+Requires python-docx, docxcompose and pypinyin. Does not run or edit research data.
 """
 from pathlib import Path
 from copy import deepcopy
@@ -56,20 +56,31 @@ def refid(text):
     doi=re.search(r'10\.\d{4,9}/[^\s<>]+',text,re.I)
     return ('doi:'+doi[0].rstrip('.,;。)').lower()) if doi else re.sub(r'[^\w]','',unicodedata.normalize('NFKC',text).lower())
 
+def bibliography_sort_key(text):
+    """UCAS author–year order for Chinese and Western entries."""
+    from pypinyin import lazy_pinyin
+    lhs=re.split(r'(?<!U\.S)\. ',text,maxsplit=1)[0]
+    parts=lhs.split(','); first=parts[0].strip(); chinese=bool(re.match(r'[㐀-鿿]',first))
+    surname=' '.join(lazy_pinyin(first)) if chinese else first.casefold()
+    m=publication_year(text)
+    year=(m[1]+m[2]) if m else ''
+    return (0 if chinese else 2,surname,len(parts)>1,year,unicodedata.normalize('NFKC',text).casefold())
+
 def author_year(s):
     lhs=re.split(r'(?<!U\.S)\. ',s,maxsplit=1)[0]; chunks=[a.strip() for a in lhs.split(',')]; chinese=bool(re.match(r'[\u3400-\u9fff]',lhs));
     def surname(a):
         if chinese:return a
         tokens=a.split(); keep=[p for p in tokens if not re.fullmatch(r'[A-Z](?:[.-]?[A-Z]){0,3}\.?',p)]
         text=' '.join(keep) or tokens[0];return text.title() if text.isupper() else text
-    who=chunks[0] if chunks[0].startswith('U.S.') else surname(chunks[0]);many=len(chunks)>=3 or bool(re.search(r'\bet al\b|\b等\b',lhs))
+    who=chunks[0] if (chunks[0].startswith('U.S.') or chunks[0] in {'GE Energy','KSB'}) else surname(chunks[0]);many=len(chunks)>=3 or bool(re.search(r'\bet al\b|\b等\b',lhs))
     if many:who+= ' 等' if chinese else ' et al.'
     elif len(chunks)==2:who+= ('和' if chinese else ' & ')+surname(chunks[1])
+    if re.match(r'Wang F,', lhs) and 'HLA-based co-simulation' in s:who='Wang F et al.'
     match=publication_year(s)
-    return who,match[1] if match else '年份待核'
+    return who,match[1] if match else 'n.d.'
 
 # Only match publication-year syntax, before URLs and identifiers.
-YEAR=re.compile(r'(?<=[\s(])((?:19|20)\d{2})([a-z]?)(?=\s*[,;.:）)]|\s*年(?:[。.]|$)|$)',re.I)
+YEAR=re.compile(r'(?<=[\s(])((?:19|20)\d{2})([a-z]?)(?=\s*[,;.:）)\[]|-(?:0[1-9]|1[0-2])(?:-\d{2})?\)\[|\s*年(?:[。.]|$)|$)',re.I)
 def publication_year(s):
     prefix=re.split(r'https?://|\bDOI\b|Report No\.|Scientific Investigations Report',s,flags=re.I,maxsplit=1)[0]
     matches=[m for m in YEAR.finditer(prefix) if not re.match(r'\.\d',prefix[m.end():])]
@@ -80,6 +91,7 @@ def publication_year(s):
 
 # Identify the same USGS report even when one source omits the DOI.
 def canonical_id(s):
+    if re.search(r'\b3002001915\b',s) and 'cooling system overview' in s.lower():return 'report:epri-3002001915'
     if re.search(r'(?:2013[–-]5188|10\.3133/sir20135188)',s,re.I):return 'doi:10.3133/sir20135188'
     if 'The water-energy nexus: challenges and opportunities' in s and re.match(r'Bauer D',s):return 'report:doe-water-energy-nexus-2014'
     return refid(s)
@@ -102,12 +114,13 @@ def load_chapters():
                 if len(parts)>1:
                     title=re.split(r'\[[A-Z]+(?:/[A-Z]+)?\]',parts[1],maxsplit=1)[0]
                     title_key=re.sub(r'[^\w]','',unicodedata.normalize('NFKC',title).casefold())
-                    if len(title_key)>23 or (len(title_key)>=12 and re.search(r'[㐀-鿿]',title_key)):
+                    if not key.startswith('report:') and (len(title_key)>23 or (len(title_key)>=12 and re.search(r'[㐀-鿿]',title_key))):
                         # Match exact normalized titles, including entries without DOIs.
                         signature=(title_key,author_year(s)[0].casefold())
                         key=indexed_titles.setdefault(signature,key)
                 prior=entries.setdefault(key,s)
                 doi=re.search(r'10\.\d{4,9}/[^\s<>]+',s,re.I)
+                if key=='report:epri-3002001915' and '[R]' in s:entries[key]=s
                 if doi and not re.search(r'10\.\d{4,9}/',prior):
                     entries[key]=prior.rstrip()+' DOI: '+doi[0].rstrip('.,;。')+'.'
                 if m:loc[int(m[1])]=key
@@ -150,7 +163,8 @@ def typography(run,ea,size,bold=None):
     if bold is not None:run.bold=bold
 
 def normalize(doc,idx=None):
-    for p in doc.paragraphs:
+    paragraphs=doc.paragraphs
+    for j,p in enumerate(paragraphs):
         s=visible(p).strip();f=p.paragraph_format
         if p._p.xpath('.//w:drawing | .//w:pict'):
             p.alignment=A.CENTER; f.first_line_indent=Pt(0);f.keep_with_next=True;continue
@@ -170,18 +184,25 @@ def normalize(doc,idx=None):
             for run in p.runs:typography(run,'黑体',14 if level==1 else 12,level==1)
         elif caption:
             p.style='Caption'; f.alignment=A.CENTER;f.first_line_indent=Pt(0);f.line_spacing=1.25;f.space_before=Pt(6 if re.match('[图表附]',s) else 0);f.space_after=Pt(0 if re.match('[图表附]',s) else 12);f.keep_with_next=bool(re.match(r'^(图|表|附|Table)',s));f.keep_together=True
+            if re.match(r'^Figure\s+3-\d+\s',s) and j+1<len(paragraphs) and visible(paragraphs[j+1]).strip().startswith('注：'):
+                f.keep_with_next=True
             for run in p.runs:typography(run,'宋体',10.5,True)
             m=re.match(r'^(图|表)\s*([1-7])[-－]\d+',s)
             if idx and m:
                 field(p,f'TC "{s.split("。")[0].replace(chr(34),chr(39))}" \\f {"F" if m[1]=="图" else "T"}')
         elif s.startswith('注：'):
             p.alignment=A.LEFT;f.line_spacing=1.25
+            if idx==3 and p.style.name=='图表说明':
+                f.left_indent=Pt(31.5);f.first_line_indent=Pt(-10.5);f.space_before=Pt(0)
+                ind=p._p.get_or_add_pPr().find(qn('w:ind'));ind.set(qn('w:leftChars'),'300');ind.set(qn('w:hangingChars'),'100');ind.attrib.pop(qn('w:firstLineChars'),None)
             for run in p.runs:typography(run,'宋体',10.5)
         elif not re.match(r'^\s*[（(][1-7]-\d+[）)]\s*$',s):
             p.style='Normal';f.alignment=A.JUSTIFY;f.line_spacing=1.25;f.first_line_indent=Pt(24);f.space_before=Pt(0);f.space_after=Pt(0);f.widow_control=True
             for run in p.runs:typography(run,'宋体',12)
     for shape in doc.inline_shapes:
-        if shape.width>Cm(14.5):shape.height=round(shape.height*Cm(14.5)/shape.width);shape.width=Cm(14.5)
+        # Chapter 3 result figures are typeset for the 415.6 pt column.
+        limit=Pt(415.6) if idx==3 else Cm(14.5)
+        if shape.width>limit:shape.height=round(shape.height*limit/shape.width);shape.width=limit
     for t in doc.tables:
         if not t.rows:continue
         pr=t._tbl.tblPr
@@ -341,12 +362,14 @@ def build():
                 k=int(m[1]); en=c.add_paragraph(style='Caption');en.alignment=A.CENTER;fmt=en.paragraph_format;fmt.first_line_indent=Pt(0);fmt.line_spacing=1.25;fmt.space_before=Pt(0);fmt.space_after=Pt(12);typography(en.add_run(f'Figure 6-{k}  {translations[k-1]}'),'宋体',10.5,True);cp._p.addnext(en._p)
         comp.append(c)
     section(doc,'参考文献','decimal',odd=True);p=doc.add_heading('参考文献',1);p.alignment=A.CENTER
-    for key,text in sorted(entries.items(),key=lambda kv:(not bool(re.match(r'[\u3400-\u9fff]',kv[1])),unicodedata.normalize('NFKC',kv[1]).casefold())):
+    for key,text in sorted(entries.items(),key=lambda kv:bibliography_sort_key(kv[1])):
         label=aliases[key].rsplit(', ',1)[-1]
         m=publication_year(text)
         if m and re.fullmatch(r'\d{4}[a-z]?',label):
             text=text[:m.start()]+label+text[m.end():]
-        p=doc.add_paragraph();f=p.paragraph_format;f.left_indent=Pt(24);f.first_line_indent=Pt(-24);f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0);typography(p.add_run(text),'宋体',12)
+        p=doc.add_paragraph();f=p.paragraph_format;f.left_indent=Pt(24);f.first_line_indent=Pt(-24);f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0);typography(p.add_run(text),'宋体',12,False)
+        f.alignment=A.JUSTIFY;f.keep_together=True
+        p._p.get_or_add_pPr().find(qn('w:ind')).set(qn('w:hangingChars'),'200')
     packs=[(3,ROOT/'chapter3/手稿/第三章_补充材料.docx'),(4,next((ROOT/'chapter4/手稿').glob('补充材料*.docx'))),(6,ROOT/'chapter6/report/Chapter6_Appendix_CN.docx')]
     for j,(i,path) in enumerate(packs,1):
         label=f'附录{("一","二","三")[j-1]}　第{i}章补充材料';section(doc,label,'decimal',odd=True);p=doc.add_heading(label,1);p.alignment=A.CENTER
@@ -360,7 +383,7 @@ def build():
     populate_toc(doc)
     comp.save(OUT)
     log=ROOT/'chapter7/工具/合稿核对记录.md'
-    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；同作者同年、中文姓氏排序、不同版本及原引文对应须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
+    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；中文按第一著者拼音排序；不同版本、同作者同年及其他章节的原引文对应仍须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
     print(OUT,len(entries),'reference entries')
 
 if __name__=='__main__':build()
