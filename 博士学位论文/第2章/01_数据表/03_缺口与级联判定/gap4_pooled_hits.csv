@@ -1,0 +1,9 @@
+﻿chain,edge_no,head,tail,direction,corpus,source_l2,relation,target_l2,unique_doc_count
+CHAIN-1,5,turb,grid,FWD,journal,FAC::thermoelectric generating units,SUPPLIES_OR_AFFECTS,SYS::laotian-thai power grid,1
+CHAIN-2,6,boost,tank,FWD,journal,FAC::booster pump,SUPPLIES_OR_AFFECTS,FAC::water tower,1
+CHAIN-2,9,sub,boost,FWD,journal,FAC::110 kv substation,SUPPLIES_OR_AFFECTS,FAC::booster pump station,1
+CHAIN-2,13,src,scada,REV,journal,FAC::SCADA,SUPPLIES_OR_AFFECTS,FAC::reservoir,1
+CHAIN-2,13,src,scada,IMPACT,journal,SYS::supervisory control and data acquisition (scada) system,AFFECTS_FACILITY,FAC::reservoir,1
+CHAIN-2,15,plc,scada,IMPACT,grey,FAC::plcs,CAUSES_FAILURE_MODE,SYS::SCADA,1
+CHAIN-2,18,scada,plc,IMPACT,grey,FAC::plcs,CAUSES_FAILURE_MODE,SYS::SCADA,1
+CHAIN-2,20,boost,scada,IMPACT,grey,SYS::scada,AFFECTS_FACILITY,FAC::boosters,1

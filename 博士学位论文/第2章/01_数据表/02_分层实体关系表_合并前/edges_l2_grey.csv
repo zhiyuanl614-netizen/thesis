@@ -1,0 +1,966 @@
+﻿source_l2,relation,target_l2,direction,cross_domain,unique_doc_count,support_rows,manual_dir_verified
+DIS::hurricanes irene and sandy,AFFECTS_FACILITY,FAC::wastewater pumping station,INTRA_SECTOR,False,1,1,False
+FAC::wastewater pumping station,LOCATED_IN_REGION,FAC::south monmouth regional sewerage authority,INTRA_SECTOR,False,1,1,False
+FAC::primary repeater sites,LOCATED_IN_REGION,FAC::service authority's advanced water reclamation facility,INTRA_SECTOR,True,1,1,False
+FAC::antennas,LOCATED_IN_REGION,FAC::water towers,INTRA_SECTOR,True,1,1,False
+FAC::service authority department operations center,SUPPLIES_OR_AFFECTS,FAC::prince william county emergency operations center,INTRA_SECTOR,False,1,1,False
+FAC::service authority department operations center,SUPPLIES_OR_AFFECTS,FAC::service authority's advanced water reclamation facility,INTRA_SECTOR,True,1,1,False
+FAC::prince william county emergency operations center,SUPPLIES_OR_AFFECTS,FAC::service authority's advanced water reclamation facility,INTRA_SECTOR,True,1,1,False
+DIS::earthquake,AFFECTS_FACILITY,FAC::natural gas pipes,INTRA_SECTOR,False,1,1,False
+DIS::earthquake,AFFECTS_FACILITY,FAC::natural gas lines,INTRA_SECTOR,False,1,1,False
+FAC::gasoline powered generators,SUPPLIES_OR_AFFECTS,FAC::lift and pump station,POWER_TO_WATER,True,1,1,False
+FAC::natural gas generators,SUPPLIES_OR_AFFECTS,FAC::lift and pump station,POWER_TO_WATER,True,1,1,False
+FAC::diesel generators,SUPPLIES_OR_AFFECTS,FAC::lift and pump station,POWER_TO_WATER,True,1,1,False
+FAC::wastewater treatment plant,MODELS_FACILITY,FAC::sequencing batch reactor (sbr) activated sludge plant,INTRA_SECTOR,False,1,1,False
+FAC::sequencing batch reactor (sbr) activated sludge plant,HAS_SOURCE_NODE,FAC::influent pump station,INTRA_SECTOR,False,1,1,False
+FAC::sequencing batch reactor (sbr) activated sludge plant,HAS_SOURCE_NODE,FAC::aeration basin,INTRA_SECTOR,False,1,1,False
+FAC::sequencing batch reactor (sbr) activated sludge plant,HAS_SOURCE_NODE,FAC::digester,INTRA_SECTOR,False,1,1,False
+FAC::san gabriel valley water company (sgvwc),MODELS_FACILITY,FAC::dual-turbine array of pump-as-turbine powerhouse,INTRA_SECTOR,False,1,1,False
+FAC::sandhill,LOCATED_IN_REGION,FAC::san gabriel valley water company (sgvwc),INTRA_SECTOR,False,1,1,False
+FAC::hoover dam,AFFECTS_FACILITY,FAC::dual-turbine array of pump-as-turbine powerhouse,INTRA_SECTOR,False,1,1,False
+FAC::wastewater treatment (wwtp) plant,AFFECTS_FACILITY,SYS::dissolved oxygen control system,INTRA_SECTOR,False,1,1,False
+FAC::wastewater treatment (wwtp) plant,AFFECTS_FACILITY,FAC::aeration blowers,INTRA_SECTOR,False,1,1,False
+FAC::wastewater treatment (wwtp) plant,AFFECTS_FACILITY,FAC::variable frequency drives (vfds),INTRA_SECTOR,False,1,1,False
+FAC::pumping station,AFFECTS_FACILITY,FAC::variable frequency drives (vfds),INTRA_SECTOR,False,1,1,False
+FAC::pumping station,AFFECTS_FACILITY,FAC::pump,INTRA_SECTOR,False,1,1,False
+FAC::wastewater treatment (wwtp) plant,AFFECTS_FACILITY,FAC::blower,INTRA_SECTOR,False,1,1,False
+FAC::phase ii solar array,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::500 kva battery,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+SYS::microgrid,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::30 mw microgrid,SUPPLIES_OR_AFFECTS,FAC::northeast water purification plant (newpp),POWER_TO_WATER,True,1,1,False
+FAC::30 mw microgrid,HAS_SOURCE_NODE,FAC::natural gas generators,INTRA_SECTOR,False,1,1,False
+FAC::cleanfields renewable energy demonstration park,SUPPLIES_OR_AFFECTS,FAC::p.o. hoffer water treatment facility,POWER_TO_WATER,True,1,1,False
+FAC::cleanfields renewable energy demonstration park,SUPPLIES_OR_AFFECTS,FAC::cross creek water reclamation facility,POWER_TO_WATER,True,1,1,False
+FAC::cross creek water reclamation facility,SUPPLIES_OR_AFFECTS,FAC::cleanfields renewable energy demonstration park,WATER_TO_POWER,True,1,1,False
+FAC::municipal sewage treatment plant,HAS_SOURCE_NODE,FAC::anaerobic digesters,INTRA_SECTOR,False,1,1,False
+FAC::anaerobic digesters,SUPPLIES_OR_AFFECTS,FAC::sewage treatment facilities,INTRA_SECTOR,False,1,1,False
+FAC::anaerobic digesters,SUPPLIES_OR_AFFECTS,"FAC::industrial, commercial, and institutional facilities",WATER_TO_POWER,True,1,1,False
+FAC::albany county sewage district's (acsd) north plant,HAS_SOURCE_NODE,FAC::multiple-hearth incineration,INTRA_SECTOR,False,1,1,False
+FAC::incinerators,SUPPLIES_OR_AFFECTS,FAC::whp system,WATER_TO_POWER,True,1,1,False
+FAC::35 million gallons per day (mgd) wastewater treatment plant,HAS_SOURCE_NODE,FAC::incinerators,INTRA_SECTOR,False,1,1,False
+FAC::whp system,SUPPLIES_OR_AFFECTS,FAC::albany county sewage district's (acsd) north plant,POWER_TO_WATER,True,1,1,False
+"FAC::openloop, water-source heat pump",SUPPLIES_OR_AFFECTS,"FAC::drinking water plant, stockbridge, massachusetts",INTRA_SECTOR,False,1,1,False
+"FAC::openloop, water-source heat pump",SUPPLIES_OR_AFFECTS,FAC::plant filters,INTRA_SECTOR,False,1,1,False
+FAC::electric resistance heating system,SUPPLIES_OR_AFFECTS,"FAC::drinking water plant, stockbridge, massachusetts",POWER_TO_WATER,True,1,1,False
+"FAC::drinking water plant, stockbridge, massachusetts",SUPPLIES_OR_AFFECTS,FAC::hydropower resource,WATER_TO_POWER,True,1,1,False
+"FAC::drinking water plant, stockbridge, massachusetts",SUPPLIES_OR_AFFECTS,FAC::energy storage (such as batteries),WATER_TO_POWER,True,1,1,False
+"FAC::drinking water plant, stockbridge, massachusetts",SUPPLIES_OR_AFFECTS,SYS::microgrid,WATER_TO_POWER,True,1,1,False
+FAC::704-kw solar system,SUPPLIES_OR_AFFECTS,"FAC::wastewater treatment center, becker, minnesota",POWER_TO_WATER,True,1,1,False
+"FAC::1,900 solar panels",SUPPLIES_OR_AFFECTS,"FAC::wastewater treatment center, becker, minnesota",POWER_TO_WATER,True,1,1,False
+FAC::bergen county utilities authority (bcua),MODELS_FACILITY,FAC::2.8 mw reciprocating engine chp system,INTRA_SECTOR,False,1,1,False
+FAC::2.8 mw reciprocating engine chp system,HAS_SOURCE_NODE,FAC::two biogas fueled reciprocating engine generator sets,INTRA_SECTOR,False,1,1,False
+FAC::2.8 mw reciprocating engine chp system,SUPPLIES_OR_AFFECTS,FAC::bergen county utilities authority (bcua),POWER_TO_WATER,True,1,1,False
+FAC::2.8 mw reciprocating engine chp system,SUPPLIES_OR_AFFECTS,SYS::public service electric and gas co. (pse&g) electrical distribution system,INTRA_SECTOR,False,1,1,False
+FAC::bergen county utilities authority (bcua),SUPPLIES_OR_AFFECTS,FAC::2.8 mw reciprocating engine chp system,WATER_TO_POWER,True,1,1,False
+FAC::bergen county utilities authority (bcua),SUPPLIES_OR_AFFECTS,FAC::independent backup power system,INTRA_SECTOR,False,1,1,False
+DIS::superstorm sandy,TRIGGERED_BY,DIS::momentary controlled blackout,UNKNOWN,False,1,1,False
+DIS::superstorm sandy,AFFECTS_FACILITY,SYS::public service electric and gas co. (pse&g) electrical distribution system,UNKNOWN,False,1,1,False
+FAC::bergen county utilities authority (bcua),SUPPLIES_OR_AFFECTS,SYS::public service electric and gas co. (pse&g) electrical distribution system,WATER_TO_POWER,True,1,1,False
+FAC::jersey atlantic windfarm,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::500-kw of solar onsite,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::one mw battery energy storage,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::one mw battery energy storage,USES_MODEL_APP,SYS::frequency regulation market,INTRA_SECTOR,False,1,1,False
+FAC::combined heat and power (chp) fuel source digestion facilities,SUPPLIES_OR_AFFECTS,FAC::52 mgd treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::combined heat and power (chp) fuel source digestion facilities,SUPPLIES_OR_AFFECTS,FAC::off-site pumping station,POWER_TO_WATER,True,1,1,False
+FAC::waste management core® facility,SUPPLIES_OR_AFFECTS,FAC::combined heat and power (chp) fuel source digestion facilities,WATER_TO_POWER,True,1,1,False
+FAC::cogeneration engines,SUPPLIES_OR_AFFECTS,FAC::52 mgd treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::backup diesel generators,SUPPLIES_OR_AFFECTS,FAC::off-site pumping station,POWER_TO_WATER,True,1,1,False
+SYS::microgrid,SUPPLIES_OR_AFFECTS,FAC::inland empire utilities agency,POWER_TO_WATER,True,1,1,False
+FAC::five mw of solar facilities,SUPPLIES_OR_AFFECTS,FAC::inland empire utilities agency,POWER_TO_WATER,True,1,1,False
+FAC::one mw wind turbine,SUPPLIES_OR_AFFECTS,FAC::inland empire utilities agency,POWER_TO_WATER,True,1,1,False
+FAC::four mw of battery energy storage,SUPPLIES_OR_AFFECTS,FAC::inland empire utilities agency,POWER_TO_WATER,True,1,1,False
+FAC::inland empire utilities agency,USES_MODEL_APP,SYS::microgrid,INTRA_SECTOR,True,1,1,False
+SYS::microgrid,HAS_SOURCE_NODE,FAC::five mw of solar facilities,INTRA_SECTOR,False,1,1,False
+SYS::microgrid,HAS_SOURCE_NODE,FAC::one mw wind turbine,INTRA_SECTOR,False,1,1,False
+SYS::microgrid,HAS_SOURCE_NODE,FAC::four mw of battery energy storage,INTRA_SECTOR,False,1,1,False
+FAC::inland empire utilities agency,SUPPLIES_OR_AFFECTS,FAC::generators,INTRA_SECTOR,False,1,1,False
+FAC::electric utility,SUPPLIES_OR_AFFECTS,SYS::water or wastewater system,POWER_TO_WATER,True,1,1,False
+FAC::electric utility,SUPPLIES_OR_AFFECTS,FAC::treatment facility,POWER_TO_WATER,True,1,1,False
+FAC::electric utility,SUPPLIES_OR_AFFECTS,FAC::individual pumping station,POWER_TO_WATER,True,1,1,False
+FAC::distribution feeders,SUPPLIES_OR_AFFECTS,FAC::treatment facility,POWER_TO_WATER,True,1,1,False
+FAC::distribution feeders,SUPPLIES_OR_AFFECTS,FAC::individual pumping station,POWER_TO_WATER,True,1,1,False
+FAC::substations,SUPPLIES_OR_AFFECTS,FAC::treatment facility,POWER_TO_WATER,True,1,1,False
+FAC::substations,SUPPLIES_OR_AFFECTS,FAC::individual pumping station,POWER_TO_WATER,True,1,1,False
+SYS::electric grid infrastructure,SUPPLIES_OR_AFFECTS,SYS::water or wastewater system,POWER_TO_WATER,True,1,1,False
+SYS::electric grid infrastructure,SUPPLIES_OR_AFFECTS,FAC::treatment facility,POWER_TO_WATER,True,1,1,False
+SYS::electric grid infrastructure,SUPPLIES_OR_AFFECTS,FAC::individual pumping station,POWER_TO_WATER,True,1,1,False
+FAC::wet cooling tower,AFFECTS_FACILITY,FAC::splash fill,INTRA_SECTOR,False,1,1,False
+FAC::wet cooling tower,AFFECTS_FACILITY,FAC::film fill,INTRA_SECTOR,False,1,1,False
+FAC::natural draft cooling towers,DERIVED_FROM,FAC::wet cooling tower,INTRA_SECTOR,False,1,1,False
+FAC::mechanical draft,DERIVED_FROM,FAC::wet cooling tower,INTRA_SECTOR,False,1,1,False
+SYS::consequence-driven cyber-informed engineering (cce),IMPLEMENTS_MODEL,SYS::cyber-informed engineering (cie) framework,INTRA_SECTOR,False,1,1,False
+FAC::steam power plant,MODELS_FACILITY,FAC::boiler,INTRA_SECTOR,False,1,1,False
+FAC::steam power plant,MODELS_FACILITY,FAC::turbine,INTRA_SECTOR,False,1,1,False
+FAC::steam power plant,MODELS_FACILITY,FAC::steam condenser,INTRA_SECTOR,False,1,1,False
+FAC::steam power plant,MODELS_FACILITY,FAC::pump,INTRA_SECTOR,False,1,1,False
+FAC::coal-fired power plant,MODELS_FACILITY,FAC::boiler,INTRA_SECTOR,False,1,1,False
+FAC::nuclear plant,MODELS_FACILITY,FAC::boiler,INTRA_SECTOR,False,1,1,False
+FAC::水冷却的泵房,SUPPLIES_OR_AFFECTS,SYS::冷却水供水系统,INTRA_SECTOR,False,1,1,False
+FAC::大型重要泵房,SUPPLIES_OR_AFFECTS,SYS::冷却水供应系统,INTRA_SECTOR,False,1,1,False
+SYS::冷却水供应系统,SUPPLIES_OR_AFFECTS,SYS::闭式循环系统,INTRA_SECTOR,False,1,1,False
+SYS::单管 (渠) 输水系统,SUPPLIES_OR_AFFECTS,FAC::事故调蓄水池,INTRA_SECTOR,False,1,1,False
+SYS::单管 (渠) 输水系统,SUPPLIES_OR_AFFECTS,FAC::调蓄池,INTRA_SECTOR,False,1,1,False
+FAC::调蓄池,SUPPLIES_OR_AFFECTS,FAC::补充消毒的设施,INTRA_SECTOR,False,1,1,False
+DIS::fukushima daiichi nuclear disaster,TRIGGERED_BY,DIS::the great east japan earthquake,INTRA_SECTOR,False,1,1,False
+DIS::fukushima daiichi nuclear disaster,TRIGGERED_BY,DIS::massive tsunami,INTRA_SECTOR,False,1,1,False
+DIS::hydrogen gas ... large explosions,TRIGGERED_BY,DIS::fukushima daiichi nuclear disaster,INTRA_SECTOR,False,1,1,False
+DIS::large-scale radiation leakage,TRIGGERED_BY,DIS::hydrogen gas ... large explosions,INTRA_SECTOR,False,1,1,False
+DIS::system ... hang,TRIGGERED_BY,DIS::ping sweep,CO_LOCATED,False,1,1,False
+DIS::nasa fire,TRIGGERED_BY,DIS::vulnerability scanner incidents,CO_LOCATED,False,1,1,False
+SYS::microgrid,SUPPLIES_OR_AFFECTS,FAC::ramey water pump station,POWER_TO_WATER,True,1,1,False
+SYS::microgrid,SUPPLIES_OR_AFFECTS,FAC::fischer wastewater lift station,POWER_TO_WATER,True,1,1,False
+FAC::500-kw battery energy storage system,SUPPLIES_OR_AFFECTS,FAC::ramey water pump station,POWER_TO_WATER,True,1,1,False
+FAC::500-kw battery energy storage system,SUPPLIES_OR_AFFECTS,FAC::fischer wastewater lift station,POWER_TO_WATER,True,1,1,False
+FAC::diesel generator,SUPPLIES_OR_AFFECTS,FAC::ramey water pump station,POWER_TO_WATER,True,1,1,False
+FAC::diesel generator,SUPPLIES_OR_AFFECTS,FAC::fischer wastewater lift station,POWER_TO_WATER,True,1,1,False
+SYS::microgrid,LOCATED_IN_REGION,FAC::wastewater treatment plant,INTRA_SECTOR,True,1,1,False
+SYS::ukrainian power grid,CAUSES_FAILURE_MODE,FAC::regional substations,INTRA_SECTOR,False,1,1,False
+SYS::ukrainian power grid,AFFECTS_FACILITY,FAC::windows-based hmi,INTRA_SECTOR,True,1,1,False
+SYS::ukrainian power grid,AFFECTS_FACILITY,FAC::serial-to-ethernet devices,INTRA_SECTOR,True,1,1,False
+SYS::ukrainian power grid,AFFECTS_FACILITY,FAC::substation outside of kyiv,INTRA_SECTOR,False,1,1,False
+FAC::petrochemical facility,AFFECTS_FACILITY,SYS::industrial sis,INTRA_SECTOR,False,1,1,False
+SYS::industrial sis,CAUSES_FAILURE_MODE,FAC::triple-redundant processors,INTRA_SECTOR,True,1,1,False
+FAC::colonial pipeline,AFFECTS_FACILITY,SYS::legacy vpn profile,INTRA_SECTOR,True,1,1,False
+FAC::san juan river,SUPPLIES_OR_AFFECTS,FAC::san juan generating station,WATER_TO_POWER,True,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::process wastewater ponds,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::cooling towers,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::ash system,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::fgds,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::boiler make-up,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::brine concentrators,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::evaporation ponds,INTRA_SECTOR,False,1,1,False
+FAC::san juan generating station,SUPPLIES_OR_AFFECTS,FAC::limestone prep,INTRA_SECTOR,False,1,1,False
+FAC::泵房,CAUSES_FAILURE_MODE,FAC::前池,INTRA_SECTOR,False,1,1,False
+FAC::泵房,CAUSES_FAILURE_MODE,FAC::吸水池 (井),INTRA_SECTOR,False,1,1,False
+FAC::水泵机组,CAUSES_FAILURE_MODE,FAC::前池,INTRA_SECTOR,False,1,1,False
+FAC::水泵机组,CAUSES_FAILURE_MODE,FAC::吸水池 (井),INTRA_SECTOR,False,1,1,False
+FAC::水厂,TARGETS_FACILITY,FAC::门禁系统,INTRA_SECTOR,True,1,1,False
+FAC::大型泵站,TARGETS_FACILITY,FAC::门禁系统,INTRA_SECTOR,True,1,1,False
+FAC::排水泵,SUPPLIES_OR_AFFECTS,SYS::水厂生产系统,INTRA_SECTOR,False,1,1,False
+FAC::排水泵,SUPPLIES_OR_AFFECTS,FAC::净水处理设施,INTRA_SECTOR,False,1,1,False
+FAC::排水池,SUPPLIES_OR_AFFECTS,SYS::气浮工艺系统,INTRA_SECTOR,False,1,1,False
+FAC::排水泵,SUPPLIES_OR_AFFECTS,SYS::气浮工艺系统,INTRA_SECTOR,False,1,1,False
+FAC::rialto water services,IMPLEMENTS_MODEL,FAC::$8 million microgrid,INTRA_SECTOR,False,1,1,False
+FAC::$8 million microgrid,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::reciprocating engine,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::small-scale solar power installation,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::lithium-ion batteries,SUPPLIES_OR_AFFECTS,FAC::wastewater treatment plant,POWER_TO_WATER,True,1,1,False
+FAC::$8 million microgrid,AFFECTS_FACILITY,FAC::high-cost peaking plant,WATER_TO_POWER,True,1,1,False
+FAC::wastewater treatment plant,LOCATED_IN_REGION,FAC::rialto water services,INTRA_SECTOR,False,1,1,False
+SYS::SCADA,CAUSES_FAILURE_MODE,FAC::gasoline pipeline,INTRA_SECTOR,False,1,1,False
+FAC::plcs,CAUSES_FAILURE_MODE,FAC::water pump,INTRA_SECTOR,True,1,1,False
+FAC::plcs,PROPAGATES_TO,FAC::water pump,INTRA_SECTOR,True,1,1,False
+FAC::plcs,CAUSES_FAILURE_MODE,SYS::SCADA,INTRA_SECTOR,False,1,1,False
+SYS::ethernet network,PROPAGATES_TO,FAC::plcs,INTRA_SECTOR,False,1,1,False
+FAC::专用泵,SUPPLIES_OR_AFFECTS,FAC::投加水射器,INTRA_SECTOR,False,1,1,False
+FAC::厂用水管网,SUPPLIES_OR_AFFECTS,FAC::投加水射器,INTRA_SECTOR,False,1,1,False
+FAC::出厂总管,SUPPLIES_OR_AFFECTS,FAC::投加水射器,INTRA_SECTOR,False,1,1,False
+FAC::水射器动力水系统,SUPPLIES_OR_AFFECTS,FAC::投加水射器,INTRA_SECTOR,False,1,1,False
+SYS::供水信息系统,AFFECTS_FACILITY,SYS::给水系统,INTRA_SECTOR,False,1,1,False
+SYS::供水信息系统,AFFECTS_FACILITY,SYS::城市供水,INTRA_SECTOR,False,1,1,False
+FAC::南京城北水厂,LOCATED_IN_REGION,FAC::南京城北水厂,INTRA_SECTOR,False,1,1,False
+FAC::hatch nuclear power plant,LOCATED_IN_REGION,FAC::water reservoirs,INTRA_SECTOR,False,1,1,False
+SYS::control system,CAUSES_FAILURE_MODE,SYS::safety system,INTRA_SECTOR,False,1,1,False
+SYS::safety system,TRIGGERED_BY,SYS::control system,INTRA_SECTOR,False,1,1,False
+FAC::hatch nuclear power plant,TRIGGERED_BY,SYS::safety system,INTRA_SECTOR,False,1,1,False
+FAC::hatch nuclear power plant,SUPPLIES_OR_AFFECTS,FAC::water reservoirs,POWER_TO_WATER,True,1,1,False
+SYS::长距离输水管道系统,MODELS_FACILITY,FAC::泄流降压设施,INTRA_SECTOR,False,1,1,False
+SYS::长距离输水管道系统,MODELS_FACILITY,FAC::水锤综合防护装置,INTRA_SECTOR,False,1,1,False
+SYS::臭氧发生器内循环水冷却系统,MODELS_FACILITY,FAC::冷却水泵,INTRA_SECTOR,False,1,1,False
+SYS::臭氧发生器内循环水冷却系统,MODELS_FACILITY,FAC::热交换器,INTRA_SECTOR,False,1,1,False
+SYS::臭氧发生器内循环水冷却系统,MODELS_FACILITY,FAC::压力平衡水箱,INTRA_SECTOR,False,1,1,False
+SYS::外部冷却水,SUPPLIES_OR_AFFECTS,FAC::热交换器,INTRA_SECTOR,False,1,1,False
+SYS::厂自用水管道,SUPPLIES_OR_AFFECTS,SYS::外部冷却水,INTRA_SECTOR,False,1,1,False
+DIS::superstorm sandy,AFFECTS_FACILITY,FAC::bay park sewage treatment plant,INTRA_SECTOR,False,1,1,False
+FAC::bay park sewage treatment plant,HAS_SOURCE_NODE,FAC::diesel generators,INTRA_SECTOR,True,1,1,False
+FAC::bay park sewage treatment plant,SUPPLIES_OR_AFFECTS,FAC::diesel generators,INTRA_SECTOR,False,1,1,False
+FAC::bay park sewage treatment plant,HAS_SOURCE_NODE,FAC::natural gas generators,INTRA_SECTOR,True,1,1,False
+FAC::diesel generators,CAUSES_FAILURE_MODE,DIS::superstorm sandy,UNKNOWN,False,1,1,False
+FAC::水泵,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::高位水箱,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,2,False
+FAC::冲洗水调节池,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::高位水箱 (塔),SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::出水管路,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::调节冲洗水量的设施,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::备用机组,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+SYS::north american electric reliability corporation,AFFECTS_FACILITY,SYS::bulk power system,INTRA_SECTOR,False,1,1,False
+SYS::north american electric reliability corporation,AFFECTS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,False,1,1,False
+SYS::cip-002,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::cip-003,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::cip-004,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::cip-005,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::cip-006,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::cip-007,TARGETS_FACILITY,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+SYS::north american electric reliability corporation,AFFECTS_FACILITY,FAC::electrical generation resources,INTRA_SECTOR,False,1,1,False
+SYS::north american electric reliability corporation,AFFECTS_FACILITY,FAC::high-voltage transmission systems above 100 kv,INTRA_SECTOR,False,1,1,False
+FAC::臭氧尾气消除装置,AFFECTS_FACILITY,FAC::臭氧氧化设施,INTRA_SECTOR,False,1,1,False
+FAC::水塔,LOCATED_IN_REGION,FAC::水厂工艺设施,INTRA_SECTOR,False,1,1,False
+FAC::外部防雷装置,MODELS_FACILITY,FAC::接闪器,INTRA_SECTOR,False,1,1,False
+FAC::外部防雷装置,MODELS_FACILITY,FAC::引下线,INTRA_SECTOR,False,1,1,False
+FAC::外部防雷装置,MODELS_FACILITY,FAC::接地装置,INTRA_SECTOR,False,1,1,False
+SYS::水厂自用水系统,SUPPLIES_OR_AFFECTS,FAC::内循环水冷却系统,INTRA_SECTOR,False,1,1,False
+FAC::内循环水冷却系统,SUPPLIES_OR_AFFECTS,FAC::臭氧发生装置,INTRA_SECTOR,False,1,1,False
+FAC::臭氧发生装置,SUPPLIES_OR_AFFECTS,FAC::热交换器,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::firewalls,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::routers,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::gateways,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::switches,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::servers,INTRA_SECTOR,False,1,1,False
+FAC::centralized log management platform,APPLIES_MODEL,FAC::workstations,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::servers,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::servers,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::workstations,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::workstations,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::switches,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::switches,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::routers,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::routers,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::gateways,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::gateways,INTRA_SECTOR,False,1,1,False
+FAC::unidirectional gateway,AFFECTS_FACILITY,FAC::firewalls,INTRA_SECTOR,False,1,1,False
+FAC::data diode,AFFECTS_FACILITY,FAC::firewalls,INTRA_SECTOR,False,1,1,False
+FAC::气水反冲洗滤池,CAUSES_FAILURE_MODE,FAC::风机,INTRA_SECTOR,False,1,1,False
+FAC::气水反冲洗滤池,LOCATED_IN_REGION,FAC::安徽马鞍山二水厂,INTRA_SECTOR,False,1,1,False
+FAC::反冲洗空气总管,LOCATED_IN_REGION,FAC::安徽马鞍山二水厂,INTRA_SECTOR,False,1,1,False
+FAC::风机,LOCATED_IN_REGION,FAC::安徽马鞍山二水厂,INTRA_SECTOR,False,1,1,False
+FAC::臭氧接触池,AFFECTS_FACILITY,FAC::后续处理设施,INTRA_SECTOR,False,1,1,False
+FAC::臭氧发生装置,SUPPLIES_OR_AFFECTS,FAC::臭氧接触池,INTRA_SECTOR,False,1,1,False
+FAC::尾气消除装置,AFFECTS_FACILITY,FAC::臭氧接触池,INTRA_SECTOR,False,1,1,False
+FAC::自动气压释放阀,MITIGATES_PHASE,FAC::臭氧接触池,INTRA_SECTOR,False,1,1,False
+FAC::冲洗水泵,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::冲洗水泵,AFFECTS_FACILITY,FAC::清水池,INTRA_SECTOR,False,1,1,False
+FAC::冲洗水调蓄水池,SUPPLIES_OR_AFFECTS,FAC::翻板滤池,INTRA_SECTOR,False,1,1,False
+FAC::紫外线水消毒设备,CAUSES_FAILURE_MODE,FAC::石英套管,INTRA_SECTOR,False,1,1,False
+FAC::紫外线水消毒设备,CAUSES_FAILURE_MODE,FAC::灯管,INTRA_SECTOR,False,1,1,False
+SYS::《城市给排水紫外线消毒设备》gb/t 19837,AFFECTS_FACILITY,FAC::紫外线水消毒设备,INTRA_SECTOR,False,1,1,False
+FAC::灯管,CAUSES_FAILURE_MODE,FAC::紫外灯管,INTRA_SECTOR,False,1,1,False
+FAC::水厂清水库池,AFFECTS_FACILITY,FAC::膜系统,INTRA_SECTOR,False,1,1,False
+FAC::压力式膜处理工艺系统,SUPPLIES_OR_AFFECTS,FAC::水厂清水库池,INTRA_SECTOR,False,1,1,False
+FAC::稳定背压的堰,AFFECTS_FACILITY,FAC::膜系统,INTRA_SECTOR,False,1,1,False
+FAC::浓缩池,SUPPLIES_OR_AFFECTS,FAC::平衡池,INTRA_SECTOR,False,1,1,False
+FAC::平衡池,SUPPLIES_OR_AFFECTS,FAC::脱水设备,INTRA_SECTOR,False,1,1,False
+FAC::净水厂排泥水处理设施,AFFECTS_FACILITY,FAC::平衡池,INTRA_SECTOR,False,1,1,False
+SYS::膜处理系统的监控系统,HAS_SOURCE_NODE,SYS::工艺检测与自动控制子系统,INTRA_SECTOR,False,1,1,False
+SYS::膜处理系统的自动控制系统,SUPPLIES_OR_AFFECTS,SYS::水厂总体监控系统,INTRA_SECTOR,False,1,1,False
+SYS::膜系统自动控制系统,USES_MODEL_APP,FAC::可编程控制器 (plc),CO_LOCATED,True,1,1,False
+SYS::膜系统自动控制系统,USES_MODEL_APP,FAC::集散控制系统 (dcs),CO_LOCATED,True,1,1,False
+SYS::进水系统,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+SYS::物理清洗系统,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+SYS::化学清洗系统,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+FAC::预过滤器,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+SYS::真空系统,AFFECTS_FACILITY,SYS::膜系统自动控制系统,INTRA_SECTOR,False,1,1,False
+FAC::tennessee valley authority (tva),LOCATED_IN_REGION,FAC::multipurpose reservoirs,INTRA_SECTOR,False,1,1,False
+SYS::colorado river basin,LOCATED_IN_REGION,SYS::western u.s.,INTRA_SECTOR,False,1,1,False
+FAC::广东某水厂,OBSERVES_CASCADE,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+FAC::海口某水厂,OBSERVES_CASCADE,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+FAC::中山小榄镇水厂,OBSERVES_CASCADE,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+FAC::吉林二水厂,OBSERVES_CASCADE,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+FAC::ⅴ型进水槽,AFFECTS_FACILITY,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+SYS::《滤池气水冲洗设计规程》cecs 50,AFFECTS_FACILITY,FAC::ⅴ型滤池,INTRA_SECTOR,False,1,1,False
+FAC::source reservoir,SUPPLIES_OR_AFFECTS,SYS::two-loop pipe network,INTRA_SECTOR,False,1,1,False
+FAC::source reservoir,SUPPLIES_OR_AFFECTS,FAC::storage tank,INTRA_SECTOR,False,1,1,False
+FAC::pump (link 9),SUPPLIES_OR_AFFECTS,SYS::two-loop pipe network,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::膜池,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::膜箱,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::膜组件,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::集水支管,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::集水总管,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::阀门,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::出水泵,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::出水总渠,INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::出水总渠 (管),INTRA_SECTOR,False,1,1,False
+SYS::出水系统,AFFECTS_FACILITY,FAC::膜池集水总管,INTRA_SECTOR,False,1,1,False
+FAC::浮动槽排泥池,SUPPLIES_OR_AFFECTS,FAC::浓缩池,INTRA_SECTOR,False,1,1,False
+FAC::浮动槽排泥池,SUPPLIES_OR_AFFECTS,FAC::集水井,INTRA_SECTOR,False,1,1,False
+FAC::浮动槽排泥池,SUPPLIES_OR_AFFECTS,FAC::水泵,INTRA_SECTOR,False,1,1,False
+FAC::主流程排泥泵,SUPPLIES_OR_AFFECTS,FAC::浓缩池,INTRA_SECTOR,False,1,1,False
+FAC::排水池,SUPPLIES_OR_AFFECTS,SYS::膜处理系统,INTRA_SECTOR,False,1,1,False
+FAC::排水泵,SUPPLIES_OR_AFFECTS,SYS::膜处理系统,INTRA_SECTOR,False,1,1,False
+FAC::北京市第九水厂,SUPPLIES_OR_AFFECTS,FAC::进水调节池,INTRA_SECTOR,False,1,1,False
+FAC::132 u.s. federal hydropower plant,HAS_SOURCE_NODE,SYS::four power marketing administrations,INTRA_SECTOR,False,1,1,False
+FAC::run-of-river facilities,CAUSES_FAILURE_MODE,FAC::federal hydropower facilities,INTRA_SECTOR,False,1,1,False
+FAC::federal hydropower reservoirs,CAUSES_FAILURE_MODE,FAC::federal hydropower facilities,INTRA_SECTOR,False,1,1,False
+FAC::southwestern power administration (swpa),USES_BENCHMARK,IND::palmer drought severity index,INTRA_SECTOR,True,1,1,False
+FAC::southwestern power administration (swpa),MITIGATES_PHASE,SYS::continuing fund,INTRA_SECTOR,False,1,1,False
+FAC::匀质、调量调节池,HAS_SOURCE_NODE,FAC::调节池,INTRA_SECTOR,False,1,1,False
+FAC::调量调节池,HAS_SOURCE_NODE,FAC::调节池,INTRA_SECTOR,False,1,1,False
+FAC::匀质、调量调节池,HAS_SOURCE_NODE,FAC::扰流设施,INTRA_SECTOR,False,1,1,False
+FAC::潜水搅拌器,HAS_SOURCE_NODE,FAC::扰流设施,INTRA_SECTOR,False,1,1,False
+FAC::调量调节池,CAUSES_FAILURE_MODE,FAC::沉泥取出设施,INTRA_SECTOR,False,1,1,False
+FAC::沉泥取出设施,HAS_SOURCE_NODE,FAC::刮泥机,INTRA_SECTOR,False,1,1,False
+FAC::沉泥取出设施,HAS_SOURCE_NODE,FAC::泥斗,INTRA_SECTOR,False,1,1,False
+DIS::泵站事故失电,CAUSES_FAILURE_MODE,FAC::前池,POWER_TO_WATER,True,1,1,False
+DIS::泵站事故失电,CAUSES_FAILURE_MODE,FAC::吸水井,POWER_TO_WATER,True,1,1,False
+DIS::泵站事故失电,CAUSES_FAILURE_MODE,FAC::进水池,POWER_TO_WATER,True,1,1,False
+DIS::一半机组失电,CAUSES_FAILURE_MODE,FAC::前池,POWER_TO_WATER,True,1,1,False
+DIS::一半机组失电,CAUSES_FAILURE_MODE,FAC::吸水井,POWER_TO_WATER,True,1,1,False
+FAC::最大水泵机组,CAUSES_FAILURE_MODE,FAC::吸水井,INTRA_SECTOR,False,1,1,False
+FAC::最大水泵机组,CAUSES_FAILURE_MODE,FAC::其他水泵,INTRA_SECTOR,False,1,1,False
+FAC::溢流设施,MITIGATES_PHASE,DIS::泵站事故失电,INTRA_SECTOR,True,1,1,False
+FAC::溢流设施,MITIGATES_PHASE,DIS::一半机组失电,INTRA_SECTOR,True,1,1,False
+FAC::yellowtail plant,LOCATED_IN_REGION,SYS::pick-sloan-eastern division,INTRA_SECTOR,True,1,1,False
+FAC::broken bow,LOCATED_IN_REGION,SYS::red river basin,INTRA_SECTOR,False,1,1,False
+FAC::broken bow,LOCATED_IN_REGION,SYS::swpa-2,INTRA_SECTOR,True,1,1,False
+SYS::全自动真空加氯系统,AFFECTS_FACILITY,FAC::水厂液氯消毒及加压站,INTRA_SECTOR,False,1,1,False
+FAC::氯瓶歧管切换装置,LOCATED_IN_REGION,FAC::氯库,INTRA_SECTOR,False,1,1,False
+FAC::真空调节器,LOCATED_IN_REGION,FAC::氯库,INTRA_SECTOR,False,1,1,False
+FAC::液氯蒸发器,LOCATED_IN_REGION,FAC::专用蒸发器间,INTRA_SECTOR,False,1,1,False
+FAC::真空调节器,LOCATED_IN_REGION,FAC::专用蒸发器间,INTRA_SECTOR,False,1,1,False
+FAC::吨级氯瓶,SUPPLIES_OR_AFFECTS,FAC::液氯蒸发器,INTRA_SECTOR,False,1,1,False
+FAC::水射器,SUPPLIES_OR_AFFECTS,FAC::加氯机,INTRA_SECTOR,False,1,1,False
+FAC::专用泵,SUPPLIES_OR_AFFECTS,FAC::水射器,INTRA_SECTOR,False,1,1,False
+SYS::全自动真空加氯系统,DERIVED_FROM,SYS::压力加氯系统,INTRA_SECTOR,False,1,1,False
+DIS::winter storm,CAUSES_FAILURE_MODE,DIS::galloping,INTRA_SECTOR,False,1,1,False
+DIS::galloping,CAUSES_FAILURE_MODE,FAC::ac circuit,INTRA_SECTOR,False,1,1,False
+FAC::ac circuit,PROPAGATES_TO,FAC::transmission elements,INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::pipes,INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::nodes (pipe junctions),INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::pump,INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::valves,INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::storage tanks,INTRA_SECTOR,False,1,1,False
+SYS::epanet,MODELS_FACILITY,FAC::reservoirs,INTRA_SECTOR,False,1,1,False
+FAC::circuit breaker,CAUSES_FAILURE_MODE,FAC::694 mw natural gas unit,INTRA_SECTOR,False,1,1,False
+FAC::694 mw natural gas unit,PROPAGATES_TO,FAC::124 mw bess,INTRA_SECTOR,False,1,1,False
+FAC::220 kv bus,CAUSES_FAILURE_MODE,SYS::caiso battery energy storage system (bess),INTRA_SECTOR,False,1,1,False
+DIS::load-shedding,TRIGGERED_BY,DIS::québec wildfires,INTRA_SECTOR,False,1,1,False
+DIS::québec wildfires,AFFECTS_FACILITY,FAC::transmission power line,UNKNOWN,False,1,1,False
+DIS::québec wildfires,AFFECTS_FACILITY,FAC::critical generating and transmission facilities,UNKNOWN,False,1,1,False
+FAC::protection system,CAUSES_FAILURE_MODE,FAC::transmission power line,INTRA_SECTOR,False,1,1,False
+FAC::取水构筑物,AFFECTS_FACILITY,FAC::取水构筑物,INTRA_SECTOR,False,1,1,False
+FAC::取水构筑物,AFFECTS_FACILITY,FAC::引水管,INTRA_SECTOR,False,1,1,False
+FAC::取水头部,CAUSES_FAILURE_MODE,FAC::取水头部,INTRA_SECTOR,False,1,1,False
+FAC::取水头部,SUPPLIES_OR_AFFECTS,FAC::引水管,INTRA_SECTOR,False,1,1,False
+FAC::取水头部,SUPPLIES_OR_AFFECTS,FAC::进水间,INTRA_SECTOR,False,1,1,False
+FAC::双向斗槽式取水构筑物,MITIGATES_PHASE,FAC::双向斗槽式取水构筑物,INTRA_SECTOR,False,1,1,False
+FAC::导凌设施,MITIGATES_PHASE,FAC::取水口拦污栅,INTRA_SECTOR,False,1,1,False
+FAC::橡木格栅,MITIGATES_PHASE,FAC::取水口拦污栅,INTRA_SECTOR,False,1,1,False
+FAC::蒸汽或电热进水格栅,MITIGATES_PHASE,FAC::取水口拦污栅,INTRA_SECTOR,False,1,1,False
+FAC::拦阻浮油的围栏,MITIGATES_PHASE,FAC::水厂,INTRA_SECTOR,False,1,1,False
+DIS::winter storm and tornado event,AFFECTS_FACILITY,SYS::transmission system,UNKNOWN,False,1,1,False
+DIS::winter storm and tornado event,HAS_SOURCE_NODE,SYS::eastern interconnection,INTRA_SECTOR,False,1,1,False
+SYS::eagle-i,OBSERVES_CASCADE,DIS::winter storm and tornado event,INTRA_SECTOR,True,1,1,False
+SYS::ercot,AFFECTS_FACILITY,SYS::transmission system,INTRA_SECTOR,False,1,1,False
+IND::wefor,MEASURED_BY_METRIC,SYS::gads,INTRA_SECTOR,False,1,1,False
+IND::severity risk index,MEASURED_BY_METRIC,SYS::bps,INTRA_SECTOR,False,1,1,False
+SYS::bps,AFFECTS_FACILITY,DIS::hurricane helene,UNKNOWN,False,1,1,False
+IND::performance indicators,AFFECTS_FACILITY,SYS::electric grid,INTRA_SECTOR,False,1,1,False
+DIS::wildfire events,TRIGGERED_BY,FAC::generating facilities,INTRA_SECTOR,False,1,1,False
+DIS::wildfire events,AFFECTS_FACILITY,SYS::québec interconnection,INTRA_SECTOR,False,1,1,False
+SYS::bas,APPLIES_MODEL,SYS::tops,INTRA_SECTOR,False,1,1,False
+SYS::bas,APPLIES_MODEL,SYS::rcs,INTRA_SECTOR,False,1,1,False
+SYS::tops,APPLIES_MODEL,SYS::rcs,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection–canada and québec interconnection,AFFECTS_FACILITY,SYS::manitoba hydro,INTRA_SECTOR,False,1,1,False
+SYS::state estimator (se),LOCATED_IN_REGION,SYS::bps,INTRA_SECTOR,False,1,1,False
+SYS::real-time contingency analysis (rtca),LOCATED_IN_REGION,SYS::bps,INTRA_SECTOR,False,1,1,False
+SYS::automatic generation control,LOCATED_IN_REGION,SYS::bps,INTRA_SECTOR,False,1,1,False
+SYS::inter-control center protocol (iccp),LOCATED_IN_REGION,SYS::bps,INTRA_SECTOR,False,1,1,False
+FAC::remote terminal units (rtu),LOCATED_IN_REGION,SYS::bps,INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::loss of load probability (lolp),INTRA_SECTOR,False,1,1,False
+IND::loss of load probability (lolp),DERIVED_FROM,IND::forced outage rates (for),INTRA_SECTOR,False,1,1,False
+IND::loss of load probability (lolp),DERIVED_FROM,IND::capacity outage probability table (copt),INTRA_SECTOR,False,1,1,False
+SYS::security-constrained unit commitment model,USES_BENCHMARK,SYS::ieee 118 bus test case,INTRA_SECTOR,False,1,1,False
+SYS::mixed-integer linear optimization model,IMPLEMENTS_MODEL,SYS::security-constrained unit commitment model,INTRA_SECTOR,False,1,1,False
+SYS::security-constrained unit commitment model,APPLIES_MODEL,SYS::dc optimal power flow model,INTRA_SECTOR,False,1,1,False
+FAC::natural gas storage,MITIGATES_PHASE,DIS::winter storm elliott,INTRA_SECTOR,False,1,1,False
+DIS::winter storm elliott,AFFECTS_FACILITY,FAC::natural gas wellhead,UNKNOWN,False,1,1,False
+DIS::winter storm elliott,AFFECTS_FACILITY,FAC::gathering,UNKNOWN,False,1,1,False
+DIS::winter storm elliott,AFFECTS_FACILITY,FAC::processing,UNKNOWN,False,1,1,False
+DIS::winter storm elliott,AFFECTS_FACILITY,FAC::transportation infrastructure,UNKNOWN,False,1,1,False
+SYS::6 ghz spectrum,SUPPLIES_OR_AFFECTS,SYS::bps communications,INTRA_SECTOR,False,1,1,False
+SYS::6 ghz microwave link,CAUSES_FAILURE_MODE,SYS::bps communications,INTRA_SECTOR,False,1,1,False
+FAC::modern relays,SUPPLIES_OR_AFFECTS,FAC::tripping circuits,INTRA_SECTOR,False,1,1,False
+IND::reserve margin,CAUSES_FAILURE_MODE,DIS::load shedding,INTRA_SECTOR,False,1,1,False
+IND::reserve margin,CAUSES_FAILURE_MODE,DIS::brownouts,INTRA_SECTOR,False,1,1,False
+IND::reserve margin,CAUSES_FAILURE_MODE,DIS::blackouts,INTRA_SECTOR,False,1,1,False
+IND::unserved energy,MEASURED_BY_METRIC,IND::loss of load probability (lolp),INTRA_SECTOR,False,1,1,False
+DIS::2017 hurricane harvey,AFFECTS_FACILITY,FAC::infrastructure,INTRA_SECTOR,False,1,1,False
+DIS::2017 hurricane harvey,AFFECTS_FACILITY,FAC::reservoirs,INTRA_SECTOR,False,1,1,False
+DIS::extreme drought events,AFFECTS_FACILITY,SYS::water supply,INTRA_SECTOR,False,1,1,False
+DIS::extreme drought events,AFFECTS_FACILITY,SYS::hydropower generation,WATER_TO_POWER,True,1,1,False
+SYS::reservoir management,AFFECTS_FACILITY,FAC::reservoirs,INTRA_SECTOR,False,1,1,False
+SYS::physical grid,MEASURED_BY_METRIC,IND::capacity unavailable to serve load,INTRA_SECTOR,False,1,1,False
+SYS::economics of grid operations,MEASURED_BY_METRIC,IND::increase in operation cost,INTRA_SECTOR,False,1,1,False
+IND::decrease in labor hours by the public,MEASURED_BY_METRIC,IND::decrease in labor hours,INTRA_SECTOR,False,1,1,False
+IND::capacity unavailable to serve load,DERIVED_FROM,IND::unavailable supply,INTRA_SECTOR,False,1,1,False
+IND::increase in operation cost,DERIVED_FROM,SYS::economics of grid operations,INTRA_SECTOR,False,1,1,False
+IND::decrease in labor hours,DERIVED_FROM,IND::decrease in labor hours by the public,INTRA_SECTOR,False,1,1,False
+SYS::southern california natural gas infrastructure,LOCATED_IN_REGION,DIS::san andreas fault,INTRA_SECTOR,False,1,1,False
+SYS::southern california natural gas infrastructure,AFFECTS_FACILITY,FAC::natural gas storage facility,INTRA_SECTOR,False,1,1,False
+SYS::remedial action scheme (ras),SUPPLIES_OR_AFFECTS,FAC::high-voltage direct current (hvdc) facilities,INTRA_SECTOR,False,1,1,False
+FAC::high-voltage direct current (hvdc) facilities,SUPPLIES_OR_AFFECTS,"SYS::independent system operator new england, inc. (iso-ne)",INTRA_SECTOR,False,1,1,False
+IND::severity risk index (sri),MEASURED_BY_METRIC,IND::transmission outage severity (tos),INTRA_SECTOR,False,1,1,False
+FAC::345 kv transmission circuit,CAUSES_FAILURE_MODE,SYS::supervisory control and data acquisition (scada),INTRA_SECTOR,True,1,1,False
+FAC::138 kv transmission lines,SUPPLIES_OR_AFFECTS,SYS::supervisory control and data acquisition (scada),INTRA_SECTOR,True,1,1,False
+FAC::bess installations,LOCATED_IN_REGION,SYS::texas interconnection,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,SUPPLIES_OR_AFFECTS,IND::frequency regulation services,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,SUPPLIES_OR_AFFECTS,IND::responsive reserve services,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,SUPPLIES_OR_AFFECTS,IND::fast frequency response,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,SUPPLIES_OR_AFFECTS,IND::contingency reserve services,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,SUPPLIES_OR_AFFECTS,IND::non-spinning reserves,INTRA_SECTOR,False,1,1,False
+IND::reliability standard bal-001-tre-2 bess,AFFECTS_FACILITY,FAC::bess installations,INTRA_SECTOR,False,1,1,False
+FAC::bess installations,MITIGATES_PHASE,IND::under-frequency load shedding,INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::lolp,INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::loss of load expectation (lole),INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::expected unserved energy (eue),INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::effective load carrying capability (elcc),INTRA_SECTOR,False,1,1,False
+FAC::wind plant,MEASURED_BY_METRIC,IND::effective load carrying capability (elcc),INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::capacity outage probability table (copt),INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::forced outage rates (fors),INTRA_SECTOR,False,1,1,False
+SYS::power system,MEASURED_BY_METRIC,IND::loss of energy expectation (loee),INTRA_SECTOR,False,1,1,False
+IND::added fuel cost,MEASURED_BY_METRIC,IND::resilience metric,INTRA_SECTOR,False,1,1,False
+SYS::network model,MODELS_FACILITY,FAC::four damaged pipelines,INTRA_SECTOR,False,1,1,False
+SYS::consequence model,USES_MODEL_APP,SYS::network model,INTRA_SECTOR,False,1,1,False
+IND::added fuel cost,DERIVED_FROM,SYS::network model,INTRA_SECTOR,False,1,1,False
+IND::performance indicator,DERIVED_FROM,SYS::network model,INTRA_SECTOR,False,1,1,False
+SYS::consequence model,OBSERVES_CASCADE,DIS::scenario earthquake,INTRA_SECTOR,False,1,1,False
+FAC::wind turbines,AFFECTS_FACILITY,FAC::water-cooled coal and natural gas power plant,INTRA_SECTOR,False,1,1,False
+FAC::photovoltaic panels,AFFECTS_FACILITY,FAC::water-cooled coal and natural gas power plant,INTRA_SECTOR,False,1,1,False
+SYS::lower colorado river administration,SUPPLIES_OR_AFFECTS,FAC::power plant,WATER_TO_POWER,True,1,1,False
+FAC::browns ferry nuclear plant,AFFECTS_FACILITY,FAC::power plant,INTRA_SECTOR,False,1,1,False
+DIS::extreme cold weather,CAUSES_FAILURE_MODE,IND::electrical energy deficiencies,INTRA_SECTOR,False,1,1,False
+DIS::extreme cold weather,CAUSES_FAILURE_MODE,IND::load shedding,INTRA_SECTOR,False,1,1,False
+DIS::winter storm elliott,OBSERVES_CASCADE,IND::electrical energy deficiencies,INTRA_SECTOR,False,1,1,False
+FAC::gas production facilities,SUPPLIES_OR_AFFECTS,FAC::generator,CO_LOCATED,True,1,1,False
+FAC::pipeline,SUPPLIES_OR_AFFECTS,FAC::generator,CO_LOCATED,True,1,1,False
+IND::electrical energy deficiencies,PROPAGATES_TO,FAC::gas production facilities,POWER_TO_WATER,True,1,1,False
+FAC::nuclear power plant,SUPPLIES_OR_AFFECTS,FAC::recirculating cooling system,INTRA_SECTOR,False,1,1,False
+FAC::natural gas plant,SUPPLIES_OR_AFFECTS,FAC::recirculating cooling system,INTRA_SECTOR,False,1,1,False
+FAC::nuclear power plant,CAUSES_FAILURE_MODE,FAC::recirculating cooling system,INTRA_SECTOR,False,1,1,False
+FAC::power plant,SUPPLIES_OR_AFFECTS,FAC::turbines,INTRA_SECTOR,False,1,1,False
+FAC::once-through cooling system,CAUSES_FAILURE_MODE,FAC::power plant,INTRA_SECTOR,False,1,1,False
+FAC::recirculating system,CAUSES_FAILURE_MODE,FAC::power plant,INTRA_SECTOR,False,1,1,False
+FAC::power plant,SUPPLIES_OR_AFFECTS,SYS::water system,POWER_TO_WATER,True,1,1,False
+FAC::cooling tower,MODELS_FACILITY,FAC::recirculating system,INTRA_SECTOR,False,1,1,False
+DIS::category 2 hurricane,AFFECTS_FACILITY,SYS::electricity grid,INTRA_SECTOR,False,1,1,False
+SYS::ieee 118 bus test case,USES_BENCHMARK,SYS::electricity grid,INTRA_SECTOR,False,1,1,False
+DIS::category 2 hurricane,CAUSES_FAILURE_MODE,FAC::industrial facilities,INTRA_SECTOR,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,FAC::water pumping station,POWER_TO_WATER,True,1,1,False
+FAC::western area power administration,SUPPLIES_OR_AFFECTS,FAC::transmission lines,INTRA_SECTOR,False,1,1,False
+FAC::western area power administration,SUPPLIES_OR_AFFECTS,FAC::reservoir,POWER_TO_WATER,True,1,1,False
+FAC::national renewable electricity lab,IMPLEMENTS_MODEL,SYS::federal hydropower system,UNKNOWN,True,1,1,False
+FAC::argonne national lab,IMPLEMENTS_MODEL,SYS::federal hydropower system,UNKNOWN,True,1,1,False
+FAC::lower colorado river,AFFECTS_FACILITY,SYS::dsw region,WATER_TO_POWER,True,1,1,False
+FAC::western area power administration,SUPPLIES_OR_AFFECTS,SYS::dsw region,INTRA_SECTOR,False,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::g.g. allen coal-fired plant,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::riverbend coal-fired plant,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::mcguire nuclear station,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::luminant plant,WATER_TO_POWER,True,1,1,False
+DIS::heat wave,AFFECTS_FACILITY,SYS::electricity grid,INTRA_SECTOR,False,1,1,False
+DIS::drought,CAUSES_FAILURE_MODE,DIS::power cuts,WATER_TO_POWER,True,1,1,False
+DIS::heat wave,TRIGGERED_BY,DIS::power cuts,UNKNOWN,False,1,1,False
+SYS::nuclear fleet,SUPPLIES_OR_AFFECTS,FAC::catawba rivers,POWER_TO_WATER,True,1,1,False
+SYS::nuclear fleet,SUPPLIES_OR_AFFECTS,FAC::seneca rivers,POWER_TO_WATER,True,1,1,False
+FAC::coal plant,SUPPLIES_OR_AFFECTS,FAC::catawba rivers,POWER_TO_WATER,True,1,1,False
+FAC::coal plant,SUPPLIES_OR_AFFECTS,FAC::seneca rivers,POWER_TO_WATER,True,1,1,False
+FAC::concentrating solar power plant,SUPPLIES_OR_AFFECTS,FAC::catawba rivers,POWER_TO_WATER,True,1,1,False
+FAC::concentrating solar power plant,SUPPLIES_OR_AFFECTS,FAC::seneca rivers,POWER_TO_WATER,True,1,1,False
+FAC::natural gas plant,SUPPLIES_OR_AFFECTS,FAC::catawba rivers,POWER_TO_WATER,True,1,1,False
+FAC::natural gas plant,SUPPLIES_OR_AFFECTS,FAC::seneca rivers,POWER_TO_WATER,True,1,1,False
+IND::system average interruption duration index,MEASURED_BY_METRIC,IND::saidi,INTRA_SECTOR,False,1,1,False
+IND::system average interruption duration index,MEASURED_BY_METRIC,IND::tmed,INTRA_SECTOR,False,1,1,False
+DIS::hurricane maria,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::terrorist attack,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,True,1,1,False
+DIS::electromagnetic pulse event,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::geomagnetic disturbance,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::hurricanes,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::earthquakes,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::major storms,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,False,1,1,False
+DIS::cyberattacks,CAUSES_FAILURE_MODE,IND::system average interruption duration index,UNKNOWN,True,1,1,False
+FAC::thermoelectric power plant,SUPPLIES_OR_AFFECTS,FAC::turbines,INTRA_SECTOR,False,1,1,False
+FAC::coal,SUPPLIES_OR_AFFECTS,FAC::thermoelectric power plant,INTRA_SECTOR,False,1,1,False
+FAC::natural gas plant,SUPPLIES_OR_AFFECTS,FAC::thermoelectric power plant,INTRA_SECTOR,False,1,1,False
+SYS::once-through cooling system,USES_BENCHMARK,FAC::brayton point power station,UNKNOWN,False,1,1,False
+FAC::brayton point power station,CAUSES_FAILURE_MODE,FAC::intake structures,POWER_TO_WATER,True,1,1,False
+FAC::brayton point power station,SUPPLIES_OR_AFFECTS,FAC::cooling ponds,POWER_TO_WATER,True,1,1,False
+SYS::recirculating cooling system,SUPPLIES_OR_AFFECTS,FAC::cooling towers,INTRA_SECTOR,False,1,1,False
+FAC::dry-cooled plant,CAUSES_FAILURE_MODE,FAC::thermoelectric power plant,INTRA_SECTOR,False,1,1,False
+DIS::manual firm load shed,TRIGGERED_BY,DIS::generating unit outages,INTRA_SECTOR,False,1,1,False
+DIS::generating unit outages,CAUSES_FAILURE_MODE,DIS::manual firm load shed,INTRA_SECTOR,False,1,1,False
+DIS::emergency power grid conditions,TRIGGERED_BY,DIS::natural gas facility outages,INTRA_SECTOR,False,1,1,False
+FAC::palo verde nuclear power station,SUPPLIES_OR_AFFECTS,FAC::high plains aquifer,POWER_TO_WATER,True,1,1,False
+FAC::grayrocks reservoir,SUPPLIES_OR_AFFECTS,FAC::laramie river station,WATER_TO_POWER,True,1,1,False
+FAC::high plains aquifer,SUPPLIES_OR_AFFECTS,FAC::laramie river station,WATER_TO_POWER,True,1,1,False
+FAC::wheatland irrigation district,SUPPLIES_OR_AFFECTS,FAC::laramie river station,WATER_TO_POWER,True,1,1,False
+SYS::under-frequency load shedding (ufls),MITIGATES_PHASE,IND::resource loss protection criteria (rlpc),INTRA_SECTOR,False,1,1,False
+IND::rate-of-change-of-frequency (rocof),MEASURED_BY_METRIC,IND::m-17: transmission outage severity,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,MEASURED_BY_METRIC,IND::m-16: transmission element availability percentage and unavailability percentage,INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::m-16: transmission element availability percentage and unavailability percentage,INTRA_SECTOR,False,1,1,False
+SYS::western interconnection,MEASURED_BY_METRIC,IND::m-16: transmission element availability percentage and unavailability percentage,INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::m-16: transmission element availability percentage and unavailability percentage,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,MEASURED_BY_METRIC,IND::m-17: transmission outage severity,INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::m-17: transmission outage severity,INTRA_SECTOR,False,1,1,False
+SYS::western interconnection,MEASURED_BY_METRIC,IND::m-17: transmission outage severity,INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::m-17: transmission outage severity,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response obligation (ifro),INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response obligation (ifro),INTRA_SECTOR,False,1,1,False
+SYS::western interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response obligation (ifro),INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response obligation (ifro),INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,MEASURED_BY_METRIC,IND::rate-of-change-of-frequency (rocof),INTRA_SECTOR,False,1,1,False
+SYS::western interconnection,MEASURED_BY_METRIC,IND::rate-of-change-of-frequency (rocof),INTRA_SECTOR,False,1,1,False
+FAC::lake lanier,SUPPLIES_OR_AFFECTS,FAC::joseph m. farley nuclear power plant,WATER_TO_POWER,True,1,1,False
+FAC::lake lanier,SUPPLIES_OR_AFFECTS,FAC::herbert scholz coal-fired power plant,WATER_TO_POWER,True,1,1,False
+FAC::chattahoochee river,SUPPLIES_OR_AFFECTS,FAC::joseph m. farley nuclear power plant,WATER_TO_POWER,True,1,1,False
+FAC::chattahoochee river,SUPPLIES_OR_AFFECTS,FAC::herbert scholz coal-fired power plant,WATER_TO_POWER,True,1,1,False
+FAC::browns ferry nuclear power station,AFFECTS_FACILITY,SYS::tennessee valley authority,INTRA_SECTOR,False,1,1,False
+FAC::plant harllee branch coal-fired power station,LOCATED_IN_REGION,SYS::georgia power,INTRA_SECTOR,False,1,1,False
+FAC::oyster creek nuclear generating station,CAUSES_FAILURE_MODE,FAC::browns ferry nuclear power station,INTRA_SECTOR,False,1,1,False
+FAC::las vegas,LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+FAC::tucson,LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+FAC::apache generating station,LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+FAC::apache generating station,LOCATED_IN_REGION,FAC::texas,INTRA_SECTOR,False,1,1,False
+"FAC::storey county, nv",LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+"FAC::apache counties, az",LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+"FAC::navajo counties, az",LOCATED_IN_REGION,FAC::southwest,INTRA_SECTOR,False,1,1,False
+SYS::miso,APPLIES_MODEL,SYS::miso south region,INTRA_SECTOR,False,1,1,False
+FAC::wind units,SUPPLIES_OR_AFFECTS,FAC::emergency response team,INTRA_SECTOR,False,1,1,False
+FAC::solar units,SUPPLIES_OR_AFFECTS,FAC::emergency response team,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired units,SUPPLIES_OR_AFFECTS,FAC::emergency response team,INTRA_SECTOR,False,1,1,False
+DIS::polar vortex,TRIGGERED_BY,SYS::bulk electric system,INTRA_SECTOR,False,1,1,False
+DIS::polar vortex,TRIGGERED_BY,DIS::eea 3,INTRA_SECTOR,False,1,1,False
+DIS::polar vortex,TRIGGERED_BY,IND::firm load shed,INTRA_SECTOR,False,1,1,False
+IND::natural gas fuel issues,CAUSES_FAILURE_MODE,SYS::bulk electric system,INTRA_SECTOR,True,1,1,False
+DIS::eea 3,TRIGGERED_BY,DIS::polar vortex,INTRA_SECTOR,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::miso,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::miso south,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::spp,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::bas,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::pcs,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::rto/iso,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::nerc,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::miso,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+FAC::100 mw wind generation facility,SUPPLIES_OR_AFFECTS,SYS::north american bes,INTRA_SECTOR,False,1,1,False
+DIS::heat wave,AFFECTS_FACILITY,FAC::prairie island nuclear plant,INTRA_SECTOR,False,1,1,False
+DIS::heat wave,AFFECTS_FACILITY,FAC::quad cities reactors,INTRA_SECTOR,False,1,1,False
+DIS::heat wave,AFFECTS_FACILITY,FAC::dresden nuclear plant,INTRA_SECTOR,False,1,1,False
+DIS::heat wave,AFFECTS_FACILITY,FAC::monticello nuclear plant,INTRA_SECTOR,False,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::prairie island nuclear plant,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::quad cities reactors,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::dresden nuclear plant,WATER_TO_POWER,True,1,1,False
+DIS::drought,AFFECTS_FACILITY,FAC::monticello nuclear plant,WATER_TO_POWER,True,1,1,False
+SYS::outage coordination group,SUPPLIES_OR_AFFECTS,SYS::tos,INTRA_SECTOR,False,1,1,False
+SYS::ercot outage coordination staff,SUPPLIES_OR_AFFECTS,SYS::transmission entities,INTRA_SECTOR,False,1,1,False
+SYS::ercot outage coordination staff,SUPPLIES_OR_AFFECTS,DIS::planned outages,INTRA_SECTOR,False,1,1,False
+SYS::ercot interconnection,HAS_SOURCE_NODE,SYS::bes,INTRA_SECTOR,False,1,1,False
+SYS::miso south,SUPPLIES_OR_AFFECTS,"SYS::pjm interconnection, llc",INTRA_SECTOR,False,1,1,False
+FAC::natural gas wellheads,TRIGGERED_BY,FAC::natural gas-fired generating units,UNKNOWN,False,1,1,False
+FAC::natural gas gathering and processing facilities,TRIGGERED_BY,FAC::natural gas-fired generating units,UNKNOWN,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,FAC::wind turbine,INTRA_SECTOR,False,1,1,False
+SYS::spp,AFFECTS_FACILITY,FAC::wind turbine,INTRA_SECTOR,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+SYS::spp,AFFECTS_FACILITY,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+SYS::ercot,USES_BENCHMARK,SYS::nerc reliability standard prc-024-2,INTRA_SECTOR,False,1,1,False
+SYS::distribution provider-dsp-connected load,AFFECTS_FACILITY,FAC::automatic underfrequency relays,INTRA_SECTOR,False,1,1,False
+SYS::transmission-level customer load,AFFECTS_FACILITY,FAC::automatic underfrequency relays,INTRA_SECTOR,False,1,1,False
+FAC::generating units,TRIGGERED_BY,FAC::generator underfrequency relays,INTRA_SECTOR,False,1,1,False
+SYS::ercot,LOCATED_IN_REGION,SYS::ercot region,INTRA_SECTOR,False,1,1,False
+SYS::load serving entity,AFFECTS_FACILITY,FAC::automatic underfrequency relays,INTRA_SECTOR,False,1,1,False
+FAC::production facilities,AFFECTS_FACILITY,FAC::saltwater disposal wells,INTRA_SECTOR,False,1,1,False
+FAC::production facilities,AFFECTS_FACILITY,FAC::water transfer system,INTRA_SECTOR,False,1,1,False
+SYS::water gathering system,SUPPLIES_OR_AFFECTS,FAC::gas production facilities,WATER_TO_POWER,True,1,1,False
+FAC::power lines,CAUSES_FAILURE_MODE,FAC::power lines,INTRA_SECTOR,False,1,1,False
+FAC::plant washington,SUPPLIES_OR_AFFECTS,SYS::upper oconee river basin,POWER_TO_WATER,True,1,1,False
+FAC::seneca river,SUPPLIES_OR_AFFECTS,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::seneca river,AFFECTS_FACILITY,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::pamunkey river,SUPPLIES_OR_AFFECTS,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::dan river,SUPPLIES_OR_AFFECTS,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::big cypress,AFFECTS_FACILITY,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::sabine river,SUPPLIES_OR_AFFECTS,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::colorado river,AFFECTS_FACILITY,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+SYS::bitter river basin,SUPPLIES_OR_AFFECTS,FAC::plant washington,WATER_TO_POWER,True,1,1,False
+FAC::mississippi river,AFFECTS_FACILITY,FAC::prairie island plant,WATER_TO_POWER,True,1,1,False
+FAC::indian point nuclear plant,AFFECTS_FACILITY,FAC::hudson river,POWER_TO_WATER,True,1,1,False
+FAC::catawba river,AFFECTS_FACILITY,FAC::g.g. allen coal plant,WATER_TO_POWER,True,1,1,False
+FAC::catawba river,AFFECTS_FACILITY,FAC::riverbend coal plant,WATER_TO_POWER,True,1,1,False
+FAC::catawba river,AFFECTS_FACILITY,FAC::mcguire nuclear plant,WATER_TO_POWER,True,1,1,False
+FAC::browns ferry nuclear plant,AFFECTS_FACILITY,FAC::tennessee river,POWER_TO_WATER,True,1,1,False
+FAC::tennessee river,AFFECTS_FACILITY,FAC::browns ferry nuclear plant,WATER_TO_POWER,True,1,1,False
+FAC::generating units,AFFECTS_FACILITY,SYS::electric and natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::wind turbine generators,AFFECTS_FACILITY,SYS::electric and natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::41 wind facilities,CAUSES_FAILURE_MODE,SYS::southern spp,INTRA_SECTOR,False,1,1,False
+FAC::four wind facilities,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::wind generation outages,CAUSES_FAILURE_MODE,FAC::frozen equipment,INTRA_SECTOR,False,1,1,False
+DIS::wind generation outages,TRIGGERED_BY,FAC::frozen equipment,INTRA_SECTOR,False,1,1,False
+SYS::SCADA,AFFECTS_FACILITY,FAC::meter station,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::switchable generating units,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,FAC::switchable generating units,INTRA_SECTOR,False,1,1,False
+SYS::interchange distribution calculator (idc),AFFECTS_FACILITY,FAC::dc ties,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::reserve margin,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::loss of load,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::system voltage performance,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::interconnection frequency response,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::inertia and rate-of-change-of-frequency,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::under frequency load shedding,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::disturbance control standard failures,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::interconnection reliability operating limit (irol) exceedance,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::protection system misoperations rate,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::transmission constraint mitigation,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::energy emergency alerts,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::automatic ac transmission outages initiated by failed protection system equipment,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::automatic ac transmission outages initiated by human error,INTRA_SECTOR,False,1,1,False
+SYS::bps,MEASURED_BY_METRIC,IND::automatic ac transmission outages initiated by failed ac substation equipment,INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnections,MEASURED_BY_METRIC,IND::interconnection frequency response,INTRA_SECTOR,False,1,1,False
+SYS::western interconnections,MEASURED_BY_METRIC,IND::interconnection frequency response,INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::interconnection frequency response,INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::inertia and rate-of-change-of-frequency,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnections,MEASURED_BY_METRIC,IND::inertia and rate-of-change-of-frequency,INTRA_SECTOR,False,1,1,False
+SYS::western interconnections,MEASURED_BY_METRIC,IND::inertia and rate-of-change-of-frequency,INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::inertia and rate-of-change-of-frequency,INTRA_SECTOR,False,1,1,False
+SYS::texas interconnection,MEASURED_BY_METRIC,IND::interconnection reliability operating limit (irol) exceedance,INTRA_SECTOR,False,1,1,False
+SYS::western interconnections,MEASURED_BY_METRIC,IND::interconnection reliability operating limit (irol) exceedance,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnections,MEASURED_BY_METRIC,IND::interconnection reliability operating limit (irol) exceedance,INTRA_SECTOR,False,1,1,False
+SYS::québec interconnection,MEASURED_BY_METRIC,IND::interconnection reliability operating limit (irol) exceedance,INTRA_SECTOR,False,1,1,False
+FAC::345kv transmission facility,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,SYS::puct,INTRA_SECTOR,False,1,1,False
+FAC::dual-fuel units,SUPPLIES_OR_AFFECTS,FAC::condensate system,INTRA_SECTOR,False,1,1,False
+FAC::lube oil cooling water pump,AFFECTS_FACILITY,FAC::dual-fuel units,INTRA_SECTOR,False,1,1,False
+IND::eea,TRIGGERED_BY,SYS::gops,INTRA_SECTOR,False,1,1,False
+IND::eea,TRIGGERED_BY,SYS::tops,INTRA_SECTOR,False,1,1,False
+IND::eea,TRIGGERED_BY,IND::physical responsive capability,INTRA_SECTOR,False,1,1,False
+SYS::automatic generation control (agc) system,MODELS_FACILITY,SYS::ercot ba,INTRA_SECTOR,False,1,1,False
+DIS::generation outages,TRIGGERED_BY,DIS::freezing issues,INTRA_SECTOR,False,1,1,False
+SYS::ercot,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::spp,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+SYS::miso south,CAUSES_FAILURE_MODE,SYS::miso south,INTRA_SECTOR,False,1,1,False
+DIS::dallas,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::natural gas infrastructure,AFFECTS_FACILITY,FAC::wellhead,INTRA_SECTOR,False,1,1,False
+FAC::natural gas infrastructure,AFFECTS_FACILITY,FAC::gathering facilities,INTRA_SECTOR,False,1,1,False
+FAC::natural gas infrastructure,AFFECTS_FACILITY,FAC::processing facilities,INTRA_SECTOR,False,1,1,False
+FAC::wellhead,CAUSES_FAILURE_MODE,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::gathering facilities,CAUSES_FAILURE_MODE,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::processing facilities,CAUSES_FAILURE_MODE,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+SYS::ercot ba,CAUSES_FAILURE_MODE,IND::eea 3,INTRA_SECTOR,False,1,1,False
+SYS::ercot,TRIGGERED_BY,SYS::tops,INTRA_SECTOR,False,1,1,False
+FAC::natural gas infrastructure facilities,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::intrastate and interstate pipelines,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::generator underfrequency relays,CAUSES_FAILURE_MODE,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,FAC::demand-side load resources,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,FAC::generating units,INTRA_SECTOR,False,1,1,False
+FAC::nuclear unit,SUPPLIES_OR_AFFECTS,FAC::500 kv line,INTRA_SECTOR,False,1,1,False
+FAC::five generating units,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::five more generating units,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::one unit,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::another 41 mw,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::a generating unit,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::generators,TRIGGERED_BY,FAC::underfrequency relays,INTRA_SECTOR,False,1,1,False
+FAC::generators,TRIGGERED_BY,FAC::ufls relays,INTRA_SECTOR,False,1,1,False
+SYS::ercot,IMPLEMENTS_MODEL,FAC::ufls relays,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,DIS::cold-weather-induced generating unit outages,INTRA_SECTOR,False,1,1,False
+SYS::miso,SUPPLIES_OR_AFFECTS,DIS::cold-weather-induced generating unit outages,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,DIS::cold-weather-induced generating unit outages,INTRA_SECTOR,False,1,1,False
+SYS::gut,USES_MODEL_APP,SYS::marine traffic website,INTRA_SECTOR,True,1,1,False
+SYS::iso-ne,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generating units,SUPPLIES_OR_AFFECTS,FAC::regional liquid natural gas (lng) facilities,INTRA_SECTOR,False,1,1,False
+SYS::iso-ne,USES_MODEL_APP,"SYS::operating procedure no. 21 – operational surveys, energy forecasting & reporting and actions during an energy emergency (op-21)",INTRA_SECTOR,False,1,1,False
+"SYS::operating procedure no. 21 – operational surveys, energy forecasting & reporting and actions during an energy emergency (op-21)",CAUSES_FAILURE_MODE,IND::energy alerts,INTRA_SECTOR,False,1,1,False
+"SYS::operating procedure no. 21 – operational surveys, energy forecasting & reporting and actions during an energy emergency (op-21)",CAUSES_FAILURE_MODE,DIS::energy emergencies,INTRA_SECTOR,False,1,1,False
+SYS::gut,USES_MODEL_APP,SYS::generator winter readiness survey,INTRA_SECTOR,False,1,1,False
+FAC::natural gas compressor station,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::gas control center,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::saltwater disposal wells,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::open-frame generating units,CAUSES_FAILURE_MODE,FAC::open-frame generating units,INTRA_SECTOR,False,1,1,False
+FAC::natural gas production infrastructure,CAUSES_FAILURE_MODE,FAC::natural gas production infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::wind turbines,CAUSES_FAILURE_MODE,FAC::wind turbines,INTRA_SECTOR,False,1,1,False
+FAC::natural gas production facilities,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::southern star,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+DIS::severe cold weather conditions,CAUSES_FAILURE_MODE,DIS::blade icing,INTRA_SECTOR,False,1,1,False
+DIS::blade icing,AFFECTS_FACILITY,FAC::wind turbines,INTRA_SECTOR,False,1,1,False
+DIS::natural gas fuel supply issues,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+SYS::miso transmission grid,SUPPLIES_OR_AFFECTS,FAC::spp's ac tie-lines,INTRA_SECTOR,False,1,1,False
+DIS::february 2021 cold weather outages,TRIGGERED_BY,DIS::ice storm damage,INTRA_SECTOR,False,1,1,False
+DIS::february 2021 cold weather outages,HAS_SOURCE_NODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::february 2021 cold weather outages,HAS_SOURCE_NODE,SYS::miso south,INTRA_SECTOR,False,1,1,False
+DIS::february 2021 cold weather outages,HAS_SOURCE_NODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::ice storm damage,AFFECTS_FACILITY,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::miso rc,AFFECTS_FACILITY,SYS::spp,INTRA_SECTOR,False,1,1,False
+SYS::spp,AFFECTS_FACILITY,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::spp,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::345kv transmission line,CAUSES_FAILURE_MODE,SYS::miso rc,INTRA_SECTOR,False,1,1,False
+SYS::top,AFFECTS_FACILITY,SYS::miso rc,INTRA_SECTOR,False,1,1,False
+DIS::natural gas fuel supply issues,CAUSES_FAILURE_MODE,DIS::cold weather outages,INTRA_SECTOR,False,1,1,False
+DIS::natural gas fuel supply issues,AFFECTS_FACILITY,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::southern star central gas pipeline,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+SYS::iso-ne,USES_BENCHMARK,SYS::generator fuel and emissions surveys,INTRA_SECTOR,True,1,1,False
+SYS::op-21,AFFECTS_FACILITY,FAC::tops'local control centers (lccs),INTRA_SECTOR,False,1,1,False
+SYS::iso-ne,SUPPLIES_OR_AFFECTS,SYS::interstate natural gas pipeline system,POWER_TO_WATER,True,1,1,False
+SYS::electrical transmission or distribution circuits,SUPPLIES_OR_AFFECTS,SYS::interstate natural gas pipeline system,POWER_TO_WATER,True,1,1,False
+SYS::iso-ne,SUPPLIES_OR_AFFECTS,FAC::lng facilities,POWER_TO_WATER,True,1,1,False
+SYS::natural gas critical infrastructure survey,SUPPLIES_OR_AFFECTS,FAC::new england's lccs,INTRA_SECTOR,True,1,1,False
+SYS::iso-ne,SUPPLIES_OR_AFFECTS,IND::dual-fuel resources,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,SYS::miso,INTRA_SECTOR,False,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,SYS::miso south,INTRA_SECTOR,False,1,1,False
+SYS::spp,TRIGGERED_BY,DIS::eea 2,INTRA_SECTOR,False,1,1,False
+FAC::backup generators,SUPPLIES_OR_AFFECTS,FAC::compressor station,INTRA_SECTOR,False,1,1,False
+FAC::backup generators,SUPPLIES_OR_AFFECTS,FAC::storage facilities,INTRA_SECTOR,False,1,1,False
+FAC::backup generators,SUPPLIES_OR_AFFECTS,FAC::meter station,INTRA_SECTOR,False,1,1,False
+FAC::batteries,SUPPLIES_OR_AFFECTS,FAC::compressor station,INTRA_SECTOR,False,1,1,False
+FAC::batteries,SUPPLIES_OR_AFFECTS,FAC::storage facilities,INTRA_SECTOR,False,1,1,False
+FAC::batteries,SUPPLIES_OR_AFFECTS,FAC::meter station,INTRA_SECTOR,False,1,1,False
+FAC::one compressor station,CAUSES_FAILURE_MODE,FAC::glycol dehydration unit,INTRA_SECTOR,False,1,1,False
+FAC::portable generator,SUPPLIES_OR_AFFECTS,FAC::meter station,INTRA_SECTOR,False,1,1,False
+FAC::power plant instrumentation,SUPPLIES_OR_AFFECTS,SYS::generating unit's system,INTRA_SECTOR,False,1,1,False
+FAC::transmitters,SUPPLIES_OR_AFFECTS,FAC::plant's control system,INTRA_SECTOR,False,1,1,False
+FAC::sensing lines,SUPPLIES_OR_AFFECTS,FAC::plant's control system,INTRA_SECTOR,False,1,1,False
+FAC::transducer,SUPPLIES_OR_AFFECTS,FAC::plant's control system,INTRA_SECTOR,False,1,1,False
+FAC::sensing lines,CAUSES_FAILURE_MODE,SYS::generating unit's system,INTRA_SECTOR,False,1,1,False
+FAC::transmitters,CAUSES_FAILURE_MODE,SYS::generating unit's system,INTRA_SECTOR,False,1,1,False
+FAC::heat tracing equipment,MITIGATES_PHASE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::thermal insulation,MITIGATES_PHASE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::wind breaks,MITIGATES_PHASE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::enclosures,MITIGATES_PHASE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+SYS::natural gas supply,AFFECTS_FACILITY,FAC::generating units,WATER_TO_POWER,True,1,1,False
+DIS::january 2014 polar vortex event,AFFECTS_FACILITY,FAC::natural gas units,INTRA_SECTOR,False,1,1,False
+SYS::natural gas supply,AFFECTS_FACILITY,FAC::natural gas units,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,FAC::natural gas production and processing facilities,POWER_TO_WATER,True,1,1,False
+SYS::spp,SUPPLIES_OR_AFFECTS,FAC::natural gas production and processing facilities,POWER_TO_WATER,True,1,1,False
+SYS::miso south,SUPPLIES_OR_AFFECTS,FAC::natural gas production and processing facilities,POWER_TO_WATER,True,1,1,False
+FAC::natural gas production and processing facilities,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,WATER_TO_POWER,True,1,2,False
+DIS::extreme cold temperatures,CAUSES_FAILURE_MODE,DIS::blade icing,INTRA_SECTOR,False,1,1,False
+DIS::natural gas fuel supply issues,TRIGGERED_BY,DIS::extreme cold temperatures,INTRA_SECTOR,False,1,1,False
+DIS::blade icing,TRIGGERED_BY,DIS::freezing rain,INTRA_SECTOR,False,1,1,False
+SYS::miso,AFFECTS_FACILITY,DIS::natural gas fuel supply issues,INTRA_SECTOR,False,1,1,False
+SYS::spp,AFFECTS_FACILITY,DIS::blade icing,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generators,AFFECTS_FACILITY,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generators,AFFECTS_FACILITY,SYS::miso south,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generators,AFFECTS_FACILITY,SYS::spp,INTRA_SECTOR,False,1,1,False
+FAC::remote-controlled distribution circuit load interrupting devices,SUPPLIES_OR_AFFECTS,FAC::distribution line load break devices,INTRA_SECTOR,False,1,1,False
+SYS::advanced metering infrastructure,SUPPLIES_OR_AFFECTS,SYS::scada,INTRA_SECTOR,False,1,1,False
+SYS::scada,SUPPLIES_OR_AFFECTS,SYS::ercot ba system,INTRA_SECTOR,False,1,1,False
+FAC::262 mw natural gas-fired generating unit,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::749 mw natural gas-fired generating unit,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::22 mw natural gas-fired generating unit,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::551 mw natural gas-fired generating unit,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::coal plant,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::350 mw natural gas-fired generating unit,CAUSES_FAILURE_MODE,DIS::february 2021 cold weather outages,INTRA_SECTOR,False,1,1,False
+FAC::makeup water micro-filtration system,AFFECTS_FACILITY,FAC::551 mw natural gas-fired generating unit,WATER_TO_POWER,True,1,1,False
+SYS::circulating water system,AFFECTS_FACILITY,FAC::coal plant,WATER_TO_POWER,True,1,1,False
+SYS::condensate and boiler feedwater system,AFFECTS_FACILITY,FAC::350 mw natural gas-fired generating unit,WATER_TO_POWER,True,1,1,False
+FAC::miso rc,AFFECTS_FACILITY,FAC::345 kv transmission line,INTRA_SECTOR,False,1,1,False
+SYS::miso,AFFECTS_FACILITY,SYS::spp,INTRA_SECTOR,False,1,1,False
+SYS::tops,AFFECTS_FACILITY,FAC::hospitals,INTRA_SECTOR,False,1,1,False
+SYS::tops,AFFECTS_FACILITY,FAC::police station,INTRA_SECTOR,False,1,1,False
+FAC::natural gas production and processing facilities,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,CO_LOCATED,False,1,1,False
+SYS::ercot,CAUSES_FAILURE_MODE,FAC::natural gas production and processing facilities,POWER_TO_WATER,True,1,1,False
+FAC::400 mw wind generating facility,CAUSES_FAILURE_MODE,FAC::forced draft fan,INTRA_SECTOR,False,1,1,False
+FAC::forced draft fan,PROPAGATES_TO,FAC::325 mw natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+FAC::compressor,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+FAC::inlet filters,CAUSES_FAILURE_MODE,FAC::268 mw gas-fired turbine,INTRA_SECTOR,False,1,1,False
+FAC::reheat attemperation system,CAUSES_FAILURE_MODE,FAC::500 mw coal unit,INTRA_SECTOR,False,1,1,False
+FAC::230 mw wind farm,CAUSES_FAILURE_MODE,FAC::32 wind generating units,INTRA_SECTOR,False,1,1,False
+FAC::emissions system,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+FAC::feedwater system,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+FAC::control air system,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+FAC::lubricating oil system,CAUSES_FAILURE_MODE,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+SYS::primary frequency response,GROUNDED_IN_THEORY,SYS::automatic generator governor response,INTRA_SECTOR,False,1,1,False
+SYS::primary frequency response,GROUNDED_IN_THEORY,SYS::load response,INTRA_SECTOR,False,1,1,False
+SYS::pfr,GROUNDED_IN_THEORY,SYS::automatic generator governor response,INTRA_SECTOR,False,1,1,False
+SYS::pfr,GROUNDED_IN_THEORY,SYS::load response,INTRA_SECTOR,False,1,1,False
+FAC::generating unit,SUPPLIES_OR_AFFECTS,SYS::primary frequency response,INTRA_SECTOR,False,1,1,False
+FAC::generating unit,SUPPLIES_OR_AFFECTS,SYS::pfr,INTRA_SECTOR,False,1,1,False
+SYS::balancing authority,SUPPLIES_OR_AFFECTS,SYS::demand response,INTRA_SECTOR,False,1,1,False
+SYS::ercot,LOCATED_IN_REGION,SYS::western interconnections,INTRA_SECTOR,False,1,1,False
+SYS::ercot,LOCATED_IN_REGION,SYS::eastern interconnections,INTRA_SECTOR,False,1,1,False
+FAC::generating unit,CAUSES_FAILURE_MODE,SYS::primary frequency response,INTRA_SECTOR,False,1,1,False
+FAC::generating unit,CAUSES_FAILURE_MODE,SYS::pfr,INTRA_SECTOR,False,1,1,False
+FAC::nuclear-powered unit,CAUSES_FAILURE_MODE,SYS::primary frequency response,INTRA_SECTOR,False,1,1,False
+FAC::nuclear-powered unit,CAUSES_FAILURE_MODE,SYS::pfr,INTRA_SECTOR,False,1,1,False
+SYS::primary frequency response,TRIGGERED_BY,SYS::automatic underfrequency load shedding,INTRA_SECTOR,False,1,1,False
+SYS::pfr,TRIGGERED_BY,SYS::automatic underfrequency load shedding,INTRA_SECTOR,False,1,1,False
+SYS::primary frequency response,TRIGGERED_BY,SYS::ufls,INTRA_SECTOR,False,1,1,False
+SYS::pfr,TRIGGERED_BY,SYS::ufls,INTRA_SECTOR,False,1,1,False
+SYS::bulk electric system,MODEL_COUPLED_WITH,SYS::natural gas infrastructure,BIDIRECTIONAL,True,1,1,False
+SYS::natural gas infrastructure,MODEL_COUPLED_WITH,SYS::bulk electric system,BIDIRECTIONAL,True,1,1,False
+IND::department of energy,EVALUATES_STRATEGY,DIS::federal power act section 202(c),INTRA_SECTOR,False,1,1,False
+IND::reliability coordinators,MITIGATES_PHASE,SYS::bulk electric system,INTRA_SECTOR,False,1,1,False
+FAC::underfrequency relays,CAUSES_FAILURE_MODE,FAC::generating units,INTRA_SECTOR,False,1,1,False
+FAC::underfrequency relays,IMPLEMENTS_MODEL,SYS::nerc reliability standard prc-024,INTRA_SECTOR,False,1,1,False
+SYS::ufls,MODEL_COUPLED_WITH,FAC::underfrequency relays,INTRA_SECTOR,False,1,1,False
+DIS::bes disturbances,TRIGGERED_BY,FAC::underfrequency relays,INTRA_SECTOR,False,1,1,False
+SYS::ba system,MEASURED_BY_METRIC,IND::physical responsive capability,INTRA_SECTOR,False,1,1,False
+FAC::generating units,MEASURED_BY_METRIC,IND::physical responsive capability,INTRA_SECTOR,False,1,1,False
+FAC::generating units,CAUSES_FAILURE_MODE,IND::physical responsive capability,INTRA_SECTOR,False,1,1,False
+SYS::ercot,HAS_SOURCE_NODE,FAC::block one,INTRA_SECTOR,False,1,1,False
+SYS::ercot,HAS_SOURCE_NODE,FAC::block two,INTRA_SECTOR,False,1,1,False
+SYS::ercot,HAS_SOURCE_NODE,FAC::block three,INTRA_SECTOR,False,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,FAC::ufls circuits,INTRA_SECTOR,False,1,1,False
+IND::top operators,SUPPLIES_OR_AFFECTS,FAC::block two,INTRA_SECTOR,False,1,1,False
+IND::planning coordinators,SUPPLIES_OR_AFFECTS,SYS::miso,INTRA_SECTOR,False,1,1,False
+IND::planning coordinators,SUPPLIES_OR_AFFECTS,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::low frequency excursion,TRIGGERED_BY,DIS::unplanned generation outages,INTRA_SECTOR,False,1,1,False
+DIS::low frequency excursion,CAUSES_FAILURE_MODE,"IND::1,769 mw of coal generation",INTRA_SECTOR,False,1,1,False
+DIS::low frequency excursion,CAUSES_FAILURE_MODE,"IND::2,190 mw of gas generation",INTRA_SECTOR,False,1,1,False
+DIS::low frequency excursion,CAUSES_FAILURE_MODE,FAC::933 mw coal unit,INTRA_SECTOR,False,1,1,False
+FAC::933 mw coal unit,PROPAGATES_TO,FAC::boiler controls,INTRA_SECTOR,False,1,1,False
+DIS::low frequency excursion,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+FAC::natural gas production facilities,USES_MODEL_APP,FAC::scada controls,INTRA_SECTOR,True,1,1,False
+FAC::scada controls,AFFECTS_FACILITY,FAC::wellhead sites,INTRA_SECTOR,True,1,1,False
+FAC::boiler,CAUSES_FAILURE_MODE,FAC::turbine valves,INTRA_SECTOR,False,1,1,False
+FAC::boiler,CAUSES_FAILURE_MODE,FAC::high pressure superheat tubes,INTRA_SECTOR,False,1,1,False
+FAC::automatic voltage regulator,CAUSES_FAILURE_MODE,FAC::gas turbine inlet guide vanes,INTRA_SECTOR,False,1,1,False
+FAC::boiler circulating water inlet,CAUSES_FAILURE_MODE,FAC::boiler,INTRA_SECTOR,False,1,1,False
+FAC::auxiliary bus,CAUSES_FAILURE_MODE,FAC::turbine valves,INTRA_SECTOR,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,DIS::cold weather outages,INTRA_SECTOR,False,1,1,False
+DIS::cold weather outages,TRIGGERED_BY,DIS::cyber-security failures,UNKNOWN,True,1,1,False
+SYS::ercot interconnection,SUPPLIES_OR_AFFECTS,SYS::spp,INTRA_SECTOR,False,1,1,False
+SYS::ercot interconnection,SUPPLIES_OR_AFFECTS,SYS::mexican grid,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,SUPPLIES_OR_AFFECTS,SYS::ercot interconnection,INTRA_SECTOR,False,1,1,False
+SYS::western interconnection,SUPPLIES_OR_AFFECTS,SYS::ercot interconnection,INTRA_SECTOR,False,1,1,False
+FAC::black start units,CAUSES_FAILURE_MODE,SYS::ercot interconnection,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generating units,CAUSES_FAILURE_MODE,SYS::ercot interconnection,INTRA_SECTOR,False,1,1,False
+"FAC::natural gas production, storage, and distribution facilities",SUPPLIES_OR_AFFECTS,FAC::natural gas power plant,INTRA_SECTOR,False,1,1,False
+"FAC::natural gas production, storage, and distribution facilities",SUPPLIES_OR_AFFECTS,SYS::electric utilities,INTRA_SECTOR,False,1,1,False
+SYS::distributed generation,SUPPLIES_OR_AFFECTS,SYS::interconnecting transmission and distribution utility,INTRA_SECTOR,False,1,1,False
+SYS::puct,SUPPLIES_OR_AFFECTS,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::wind turbine blade icing,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::wind turbine blade icing,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::wind turbine blade icing,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::frozen transmitters,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::frozen transmitters,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::frozen transmitters,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::frozen sensing lines,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::frozen sensing lines,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::frozen sensing lines,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::frozen instrumentation,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::frozen instrumentation,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::frozen instrumentation,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::frozen valves,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::frozen valves,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::frozen valves,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+DIS::frozen inlet air system,CAUSES_FAILURE_MODE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+DIS::frozen inlet air system,CAUSES_FAILURE_MODE,SYS::miso,INTRA_SECTOR,False,1,1,False
+DIS::frozen inlet air system,CAUSES_FAILURE_MODE,SYS::spp,INTRA_SECTOR,False,1,1,False
+FAC::critical natural gas infrastructure loads,SUPPLIES_OR_AFFECTS,FAC::bes natural gas-fired generating units,POWER_TO_WATER,True,1,1,False
+SYS::ercot,EVALUATES_STRATEGY,FAC::black-start unit,INTRA_SECTOR,False,1,1,False
+SYS::puct,EVALUATES_STRATEGY,FAC::electric generators,INTRA_SECTOR,False,1,1,False
+SYS::puct,EVALUATES_STRATEGY,FAC::utilities,INTRA_SECTOR,False,1,1,False
+SYS::puct,EVALUATES_STRATEGY,FAC::electric generation service provider,INTRA_SECTOR,False,1,1,False
+SYS::ercot,EVALUATES_STRATEGY,FAC::electric generation service provider,INTRA_SECTOR,False,1,1,False
+SYS::power system,CAUSES_FAILURE_MODE,FAC::black-start unit,INTRA_SECTOR,False,1,1,False
+FAC::coal generation,TRIGGERED_BY,SYS::ufls protection,INTRA_SECTOR,False,1,1,False
+FAC::gas generation,TRIGGERED_BY,SYS::ufls protection,INTRA_SECTOR,False,1,1,False
+FAC::933 mw coal unit,TRIGGERED_BY,SYS::ufls protection,INTRA_SECTOR,False,1,1,False
+FAC::generator underfrequency relays,CAUSES_FAILURE_MODE,FAC::coal generation,INTRA_SECTOR,False,1,1,False
+FAC::generator underfrequency relays,CAUSES_FAILURE_MODE,FAC::gas generation,INTRA_SECTOR,False,1,1,False
+FAC::balance of plant relays,CAUSES_FAILURE_MODE,FAC::coal generation,INTRA_SECTOR,False,1,1,False
+FAC::balance of plant relays,CAUSES_FAILURE_MODE,FAC::gas generation,INTRA_SECTOR,False,1,1,False
+SYS::ercot,AFFECTS_FACILITY,FAC::natural gas production and processing facilities,POWER_TO_WATER,True,1,1,False
+FAC::metering station,LOCATED_IN_REGION,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::compressor station,LOCATED_IN_REGION,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::storage facilities,LOCATED_IN_REGION,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::backup generators,LOCATED_IN_REGION,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::batteries,LOCATED_IN_REGION,FAC::natural gas infrastructure,INTRA_SECTOR,False,1,1,False
+FAC::natural gas wellheads,PROPAGATES_TO,FAC::gathering facilities,INTRA_SECTOR,False,1,1,False
+FAC::natural gas wellheads,PROPAGATES_TO,FAC::processing facilities,INTRA_SECTOR,False,1,1,False
+FAC::gathering facilities,PROPAGATES_TO,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::processing facilities,PROPAGATES_TO,FAC::natural gas-fired generating units,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generating units,CAUSES_FAILURE_MODE,FAC::enclosed generating units,INTRA_SECTOR,False,1,1,False
+FAC::natural gas-fired generating units,CAUSES_FAILURE_MODE,FAC::open-frame generating units,INTRA_SECTOR,False,1,1,False
+FAC::sensing lines,CAUSES_FAILURE_MODE,FAC::generating units,INTRA_SECTOR,False,1,1,False
+FAC::transmitters,CAUSES_FAILURE_MODE,FAC::generating units,INTRA_SECTOR,False,1,1,False
+FAC::diaphragm-type sensor,MEASURED_BY_METRIC,FAC::transmitters,INTRA_SECTOR,False,1,1,False
+FAC::transmitters,SUPPLIES_OR_AFFECTS,FAC::plant's control room,INTRA_SECTOR,False,1,1,False
+FAC::sensing lines,SUPPLIES_OR_AFFECTS,FAC::diaphragm-type sensor,INTRA_SECTOR,False,1,1,False
+FAC::reference line,SUPPLIES_OR_AFFECTS,FAC::tank,INTRA_SECTOR,False,1,1,False
+FAC::open reservoir,SUPPLIES_OR_AFFECTS,FAC::tank,INTRA_SECTOR,True,1,1,False
+SYS::ercot,LOCATED_IN_REGION,SYS::western,INTRA_SECTOR,False,1,1,False
+SYS::spp,LOCATED_IN_REGION,SYS::western,INTRA_SECTOR,False,1,1,False
+SYS::miso,LOCATED_IN_REGION,SYS::eastern,INTRA_SECTOR,False,1,1,False
+FAC::dc tie-lines,SUPPLIES_OR_AFFECTS,SYS::eastern,INTRA_SECTOR,False,1,1,False
+FAC::dc tie-lines,SUPPLIES_OR_AFFECTS,SYS::western,INTRA_SECTOR,False,1,1,False
+FAC::dc tie-lines,SUPPLIES_OR_AFFECTS,SYS::quebec,INTRA_SECTOR,False,1,1,False
+FAC::dc tie-lines,SUPPLIES_OR_AFFECTS,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::lube oil pump,CAUSES_FAILURE_MODE,FAC::lube oil pressure switch,INTRA_SECTOR,False,1,1,False
+FAC::generating units in ercot,AFFECTS_FACILITY,FAC::lube oil pump,INTRA_SECTOR,False,1,1,False
+FAC::generating units in miso south,AFFECTS_FACILITY,FAC::lube oil pump,INTRA_SECTOR,False,1,1,False
+FAC::lube oil pressure switch,PROPAGATES_TO,FAC::lube oil pump,INTRA_SECTOR,False,1,1,False
+FAC::generating units in ercot,AFFECTS_FACILITY,FAC::solenoid,INTRA_SECTOR,False,1,1,False
+FAC::generating units in miso south,AFFECTS_FACILITY,FAC::solenoid,INTRA_SECTOR,False,1,1,False
+FAC::solenoid,CAUSES_FAILURE_MODE,FAC::purge vent valve solenoid,INTRA_SECTOR,False,1,1,False
+FAC::generating units in ercot,AFFECTS_FACILITY,FAC::condensate and feedwater heating system,INTRA_SECTOR,False,1,1,False
+FAC::generating units in miso south,AFFECTS_FACILITY,FAC::condensate and feedwater heating system,INTRA_SECTOR,False,1,1,False
+FAC::condensate and feedwater heating system,AFFECTS_FACILITY,FAC::steam traps,INTRA_SECTOR,False,1,1,False
+FAC::condensate and feedwater heating system,AFFECTS_FACILITY,FAC::small-diameter drains,INTRA_SECTOR,False,1,1,False
+FAC::generating units in ercot,AFFECTS_FACILITY,FAC::water wall tube,INTRA_SECTOR,False,1,1,False
+FAC::generating units in miso south,AFFECTS_FACILITY,FAC::water wall tube,INTRA_SECTOR,False,1,1,False
+FAC::steam boilers,AFFECTS_FACILITY,FAC::water wall tube,INTRA_SECTOR,False,1,1,False
+FAC::generating units in ercot,AFFECTS_FACILITY,FAC::vent and control valves,INTRA_SECTOR,False,1,1,False
+FAC::generating units in miso south,AFFECTS_FACILITY,FAC::vent and control valves,INTRA_SECTOR,False,1,1,False
+FAC::hydraulic control system,CAUSES_FAILURE_MODE,FAC::vent and control valves,INTRA_SECTOR,False,1,1,False
+FAC::frozen sensing lines,CAUSES_FAILURE_MODE,SYS::cwcc,INTRA_SECTOR,False,1,1,False
+FAC::frozen transmitters,CAUSES_FAILURE_MODE,SYS::cwcc,INTRA_SECTOR,False,1,1,False
+FAC::frozen valves,CAUSES_FAILURE_MODE,SYS::cwcc,INTRA_SECTOR,False,1,1,False
+FAC::frozen water lines,CAUSES_FAILURE_MODE,SYS::cwcc,INTRA_SECTOR,False,1,1,False
+FAC::wind turbine icing,CAUSES_FAILURE_MODE,SYS::cwcc,INTRA_SECTOR,False,1,1,False
+SYS::cwcc,AFFECTS_FACILITY,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::cwcc,AFFECTS_FACILITY,SYS::spp,INTRA_SECTOR,False,1,1,False
+SYS::cwcc,AFFECTS_FACILITY,SYS::miso south,INTRA_SECTOR,False,1,1,False
+FAC::portable generator,SUPPLIES_OR_AFFECTS,FAC::motors,POWER_TO_WATER,True,1,1,False
+SYS::scada,AFFECTS_FACILITY,FAC::wells,INTRA_SECTOR,True,1,1,False
+SYS::scada,AFFECTS_FACILITY,FAC::boosters,INTRA_SECTOR,True,1,1,False
+FAC::generators,SUPPLIES_OR_AFFECTS,FAC::motors,POWER_TO_WATER,True,1,1,False
+FAC::345 kv transmission circuit,CAUSES_FAILURE_MODE,FAC::solar generation,INTRA_SECTOR,False,1,1,False
+FAC::solar generation,PROPAGATES_TO,SYS::eastern interconnection,INTRA_SECTOR,False,1,1,False
+FAC::inverters,MITIGATES_PHASE,FAC::solar generation,INTRA_SECTOR,False,1,1,False
+SYS::sewage treatment system,TARGETS_FACILITY,FAC::sewerage pumping station,INTRA_SECTOR,False,1,1,False
+SYS::scada system,TARGETS_FACILITY,FAC::blast furnace,CO_LOCATED,False,1,1,False
+SYS::scada system,TARGETS_FACILITY,FAC::refineries,CO_LOCATED,False,1,1,False
+FAC::bowman dam,LOCATED_IN_REGION,FAC::sluice gate,INTRA_SECTOR,False,1,1,False
+FAC::babcock ranch,HAS_SOURCE_NODE,SYS::solar microgrid,INTRA_SECTOR,False,1,1,False
+FAC::town of windsor,HAS_SOURCE_NODE,FAC::recycled water ponds,INTRA_SECTOR,False,1,1,False
+FAC::blue lake rancheria tribe's main campus,HAS_SOURCE_NODE,SYS::solar microgrid,INTRA_SECTOR,False,1,1,False
+FAC::the rancheria's gas station,HAS_SOURCE_NODE,SYS::solar microgrid,INTRA_SECTOR,False,1,1,False
+SYS::solar microgrid,SUPPLIES_OR_AFFECTS,SYS::municipal water and sewage system,POWER_TO_WATER,True,1,1,False
+FAC::natural gas processing facilities,AFFECTS_FACILITY,FAC::natural gas-fired generating unit,INTRA_SECTOR,False,1,1,False
+SYS::bulk electric system,SUPPLIES_OR_AFFECTS,FAC::bes generating units,INTRA_SECTOR,False,1,1,False
+FAC::gas turbine,HAS_SOURCE_NODE,FAC::bes generating units,INTRA_SECTOR,False,1,1,False
+FAC::nuclear unit,HAS_SOURCE_NODE,FAC::bes generating units,INTRA_SECTOR,False,1,1,False
+FAC::wind farm,HAS_SOURCE_NODE,FAC::bes generating units,INTRA_SECTOR,False,1,1,False
+SYS::electric reliability council of texas,SUPPLIES_OR_AFFECTS,SYS::bulk electric system,INTRA_SECTOR,False,1,1,False
+SYS::thermoelectric power sector,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+IND::power plant operators,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+SYS::nuclear fleet,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+FAC::water-cooled power plant,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+FAC::generators,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+FAC::turbines,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+FAC::hydropower facilities,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+FAC::dam,SUPPLIES_OR_AFFECTS,FAC::watersheds,POWER_TO_WATER,True,1,1,False
+IND::national renewable energy laboratory,USES_BENCHMARK,FAC::water-cooled power plant,INTRA_SECTOR,False,1,1,False
+SYS::texas electricity supply chain security and mapping committee,EVALUATES_STRATEGY,FAC::gas pipeline facility,INTRA_SECTOR,False,1,1,False
+SYS::rrc,AFFECTS_FACILITY,FAC::gas pipeline facility,INTRA_SECTOR,False,1,1,False
+DIS::freezing equipment issues,CAUSES_FAILURE_MODE,FAC::black start resources,INTRA_SECTOR,False,1,1,False
+DIS::fuel limitations,CAUSES_FAILURE_MODE,FAC::black start resources,INTRA_SECTOR,True,1,1,False
+FAC::black start resources,HAS_SOURCE_NODE,SYS::natural gas system,POWER_TO_WATER,True,1,1,False
+FAC::black start resources,MEASURED_BY_METRIC,IND::black start capacity,INTRA_SECTOR,False,1,1,False
+FAC::black start resources,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::reliability standard eop-005-3,EVALUATES_STRATEGY,FAC::black start resources,INTRA_SECTOR,False,1,1,False
+FAC::natural gas infrastructure,SUPPLIES_OR_AFFECTS,FAC::natural gas-fired generating units,WATER_TO_POWER,True,1,1,False
+FAC::natural gas infrastructure,AFFECTS_FACILITY,SYS::bulk electric system,WATER_TO_POWER,True,1,1,False
+SYS::ercot,SUPPLIES_OR_AFFECTS,FAC::natural gas infrastructure,POWER_TO_WATER,True,1,1,False
+SYS::balancing authorities,SUPPLIES_OR_AFFECTS,FAC::natural gas infrastructure,POWER_TO_WATER,True,1,1,False
+FAC::generating unit,TRIGGERED_BY,FAC::gulf south gas pipeline,CO_LOCATED,True,1,1,False
+FAC::wind turbine,CAUSES_FAILURE_MODE,FAC::generating unit,INTRA_SECTOR,False,1,1,False
+FAC::transmission facilities,TRIGGERED_BY,FAC::generating unit,INTRA_SECTOR,False,1,1,False
+SYS::ercot ba,AFFECTS_FACILITY,FAC::generating unit,INTRA_SECTOR,False,1,1,False
+SYS::spp ba,OBSERVES_CASCADE,FAC::gulf south gas pipeline,CO_LOCATED,True,1,1,False
+SYS::underfrequency load shedding,MITIGATES_PHASE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::undervoltage load shedding,MITIGATES_PHASE,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::hospitals,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::police station,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::fire station,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::critical water and wastewater facilities,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::military facilities,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::facilities necessary to restore the electric utility system,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::law enforcement organizations,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::facilities affecting public health,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::communication facilities,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+FAC::gas pipeline facility,LOCATED_IN_REGION,SYS::ercot,INTRA_SECTOR,False,1,1,False
+SYS::underfrequency load shedding,TRIGGERED_BY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::natural gas infrastructure,AFFECTS_FACILITY,FAC::generating units,INTRA_SECTOR,False,1,1,False
+SYS::eastern interconnection,SUPPLIES_OR_AFFECTS,SYS::miso,INTRA_SECTOR,False,1,1,False
+SYS::miso,SUPPLIES_OR_AFFECTS,SYS::pjm,INTRA_SECTOR,False,1,1,False
