@@ -25,6 +25,7 @@ W=qn('w:p')
 
 def mainfile(i):
     base=ROOT/f'chapter{i}'
+    if i==2:return next((base/'02_关键文档').glob('第2章*.docx'))
     if i==6:return base/'report/Chapter6_CN.docx'
     return next(p for p in (base/'手稿').glob(f'第{i}章*.docx') if '备份' not in p.name)
 
@@ -102,6 +103,8 @@ def load_chapters():
     # Preserve existing chapter-specific citation keys before merging Chapter 1's standalone bibliography.
     for i in (2,3,4,5,6,7,1):
         doc=Document(mainfile(i)); ps=doc.paragraphs; marker=next((k for k,p in enumerate(ps) if re.fullmatch(r'(?:本章)?参考文献(?:（本章暂列）)?',p.text.strip())),None)
+        if i==2:
+            ps[0].text=ps[0].text.replace('的\n','的').strip()
         if marker is not None:
             loc={}
             for p in ps[marker+1:]:
@@ -148,6 +151,7 @@ def convert(doc,idx):
     for p in doc.element.body.iter(W):
         ts=list(p.iter(qn('w:t')));s=''.join(n.text or '' for n in ts)
         for c in reversed(list(CITE.finditer(s))):
+            if idx==2 and c[0]=='[1,743, 2,331]':continue  # interval with thousands separators
             nums=[]
             for k in re.split('[,，;；]',c[0][1:-1]):
                 bounds=list(map(int,re.split(r'\s*[–—-]\s*',k.strip())))
@@ -175,6 +179,7 @@ def normalize(doc,idx=None):
         elif idx is None and p.style.name.startswith('Heading') and re.match(r'^[SA](?:\.\d|\d)',s):level=2 if s.count('.')<=1 else 3
         else:level=0
         caption=bool(re.match(r'^(?:图|表|Figure\s+|Table\s+|附表|附图)\s*[1-7AS][-－.]?\d+\s',s,re.I))
+        if idx==2 and re.match(r'^(图|表)\s*2-',s) and not re.match(r'^(图|表)\s*2-\d+　',s):caption=False
         if idx==3 and re.match(r'^(图|表)\s*3-',s) and p.style.name!='Caption':caption=False
         if level:
             p.style=f'Heading {level}';pr=p._p.get_or_add_pPr();n=pr.find(qn('w:numPr'))
@@ -354,6 +359,14 @@ def build():
         section(doc,title,'decimal',1 if i==1 else None,odd=(i==1));
         if i in numeric:convert(c,i)
         normalize(c,i)
+        if i==2:
+            translations=['Framework for building the water–electricity cascade database and knowledge graph','Literature screening (PRISMA 2020) and corpus construction','Ontology of the water–electricity cascade knowledge graph (v1.1)','Entity-type clusters in the cross-document consensus core of the water–electricity cascade knowledge graph','Core topology and frequent nodes in theory and methods (THY and MTH)','Empirical cascade subgraph: cross-domain links between electricity and water facilities','Simplified cyber–physical topology of the cooling-water circuit (CHAIN-1)','Disaster–impact subgraph and gaps in research coverage','Case-study adjacency subgraph and neighbor types','Core topology of resilience strategies and optimization methods','Resilience strategy categories and gaps in domain coverage (GAP-1)','Recall benchmark and error breakdown']
+            for cp in list(c.paragraphs):
+                m=re.match(r'^图\s*2-(\d+)　',cp.text)
+                if not m or cp.style.name!='Caption':continue
+                k=int(m[1]);en=c.add_paragraph(style='Caption');en.alignment=A.CENTER
+                fmt=en.paragraph_format;fmt.first_line_indent=Pt(0);fmt.line_spacing=1.25;fmt.space_before=Pt(0);fmt.space_after=Pt(12);fmt.keep_together=True
+                typography(en.add_run(f'Figure 2-{k}  {translations[k-1]}'),'宋体',10.5,True);cp._p.addnext(en._p)
         if i==6:
             translations=['Study area','Framework for estimating impacts on residential activities','From cooling-water shortage to activity interruption under passive response','Activity-driven residential electricity use and participation','Activity interruptions by warning clock time','Activity interruption intensity by population group','Simulated passive response compared with historical outages','Electricity supply and residential activity outcomes of warning-driven dispatch']
             for cp in list(c.paragraphs):
@@ -383,7 +396,7 @@ def build():
     populate_toc(doc)
     comp.save(OUT)
     log=ROOT/'chapter7/工具/合稿核对记录.md'
-    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、致谢与成果清单待作者补足；第2章图谱实证尚待完成。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；中文按第一著者拼音排序；不同版本、同作者同年及其他章节的原引文对应仍须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
+    log.write_text('# 合稿核对与待办\n\n- 主目录仅存全卷 Word；各章源稿、数据及脚本保留在对应目录。\n- 第5章英文期刊补充材料留在第5章作来源档案，不以原双算例版本纳入学位论文正文附录。\n- 封面元数据、正式声明签署、致谢与成果清单待作者补足；第2章已接入新版上传手稿，版面与文献元数据仍待终验。\n- 数字引用按本章书目自动转为著者—出版年，文献按 DOI、规范化题名和作者或全文初步去重；中文按第一著者拼音排序；不同版本、同作者同年及其他章节的原引文对应仍须逐项人工核验。\n- 目录已预置可跳转条目；未排版的页码为“—”，不是实际页码。在桌面 Word 中打开后，分别右键总目录、图目录、表目录，选择“更新域 → 更新整个目录”；待分页稳定后再更新页码并保存。Windows 桌面 Word 也可用同目录的 `更新论文页码.ps1` 另存排版副本（提供 `-InputDocx` 和 `-OutputDocx`）。须目检封面、奇偶页、图表跨页及字体替换。\n\n## 引文转换待核\n\n'+('\n'.join(f'- {x}' for x in dict.fromkeys(refnotes)) or '无扫描项。')+'\n',encoding='utf-8')
     print(OUT,len(entries),'reference entries')
 
 if __name__=='__main__':build()
