@@ -1,0 +1,136 @@
+引文 384（命中 363，未命中 21）；条目 186
+
+==========================================================================================
+A. 未命中引文 + 候选条目
+==========================================================================================
+
+· 引文 lin              1994  [附录三　第6章补]  5）；一项针对生物医学知识图谱的英文范围综述则区分了抽取、图谱整合、证据核验与下游效用评价【Lin et al., 1994】。后者属于相邻学科证据，
+    候选: allen  1998  Allen R G, Pereira L S, Raes D, et al. Crop evapotranspiration: Guidelines for comput
+    候选: baik   2020  Baik S, Davis A L, Park J W, et al. Estimating what US residential customers are will
+    候选: chi    2024  Chi KHK, McCracken M. Water usage in cooling systems for electricity production: an e
+
+· 引文 prisma           2020  [附录三　第6章补]  图 2-2　文献检索筛选【PRISMA 2020】与语料构建流程
+    候选: page   2021  PAGE M J, MCKENZIE J E, BOSSUYT P M, et al. The PRISMA 2020 statement: an updated gui
+
+· 引文 ferc             2024  [附录三　第6章补]  72 页、79.8 MB），涵盖标准规范 6 份、技术手册 1 份与运行/事故报告 8 份【含 NERC SOR 2024/2025、FERC/NERC 2021 冬季风暴】。尽管标准、手册
+    候选: ferc   2021  FERC, NERC, Regional Entity Staff. The February 2021 cold weather outages in Texas an
+    候选: ferc   2023  FERC, NERC, Regional Entity Staff. Inquiry into bulk-power system operations during D
+
+· 引文 den              2015  [附录三　第6章补]  时解决机组自身可行性与系统功率承接两个问题。Van den Bergh & Delarue【2015】对常规电源灵活运行的研究
+    候选: baik   2020  Baik S, Davis A L, Park J W, et al. Estimating what US residential customers are will
+    候选: chen   2020  CHEN Y, FUCHS H, SCHEIN J, et al. Calculating average hot water mixes of residential 
+    候选: clark  2023  CLARK S S, PETERSON S K E, SHELLY M A, et al. Developing an equity-focused metric for
+
+· 引文 martín           2020  [附录三　第6章补]  塔的几何尺寸和用水表现会受到机组循环、环境条件及设计要求影响；Guerras和Martín【2020】围绕西班牙不同地点构建设
+    候选: guerras 2020  Guerras LS, Martín M. On the water footprint in power production: Sustainable design 
+
+· 引文 uri              2021  [附录三　第6章补]  ernment Accountability Office, 2023）；冬季风暴 Uri【2021 年】和 Elliott（20
+    候选: clark  2026  CLARK S S, SHELLY M A, TANGIRALA A C, et al. Investigating the determinants of househ
+    候选: de     2007  DE NOOIJ M, KOOPMANS C, BIJVOET C. The value of supply security: the costs of power i
+    候选: ferc   2023  FERC, NERC, Regional Entity Staff. Inquiry into bulk-power system operations during D
+
+· 引文 elliott          2022  [附录三　第6章补]  ility Office, 2023）；冬季风暴 Uri（2021 年）和 Elliott【2022 年】则表明，备用耗尽后发电侧
+    候选: ferc   2023  FERC, NERC, Regional Entity Staff. Inquiry into bulk-power system operations during D
+
+· 引文 nooij            2007  [附录三　第6章补]   2026）；生产函数与调查研究按损失的闲暇和家庭生产时间评价停电，发现工作日晚间代价最高【Nooij et al., 2007】；能力视角的研究度量做饭
+    候选: de     2007  DE NOOIJ M, KOOPMANS C, BIJVOET C. The value of supply security: the costs of power i
+
+· 引文 (空)              2017  [附录三　第6章补]  过半事件（234 次）发生时没有生效的 NWS 预警。最大事件的停电用户比例达 36.7%【2017 年 5 月多日风暴】，其次为 32.8%（2
+    候选: （书目中未见该姓氏）
+
+· 引文 (空)              2023  [附录三　第6章补]  。最大事件的停电用户比例达 36.7%（2017 年 5 月多日风暴），其次为 32.8%【2023 年 7 月多日风暴】和 32.6%（2022
+    候选: （书目中未见该姓氏）
+
+· 引文 (空)              2022  [附录三　第6章补]  7 年 5 月多日风暴），其次为 32.8%（2023 年 7 月多日风暴）和 32.6%【2022 年 2 月冰暴】。对短于 6 h 的停电
+    候选: （书目中未见该姓氏）
+
+· 引文 次历史停电中的位置        2014  [附录三　第6章补]  图6-7 模拟的 PR 故障在 Shelby County 431 次历史停电中的位置【2014–2025 年】
+    候选: （书目中未见该姓氏）
+
+· 引文 turchi           2015  [附录二　第4章补]  正常运行文献背景【Turchi et al., 2015】；中断期间固定 CoC 
+    候选: （书目中未见该姓氏）
+
+· 引文 arch             2000  [附录二　第4章补]  清洁基准与 UA 退化；Electric Power Research Institute【2000】背景资料不能证明其与 H
+    候选: busby  2021  BUSBY J W, BAKER K, BAZILIAN M D, et al. Cascading risks: understanding the 2021 wint
+    候选: coffel 2021  COFFEL E D, MANKIN J S. Thermal power generation is disadvantaged in a warming world[
+    候选: cohen  2025  Cohen S, Valdez R, Tidwell V, et al. Decarbonization and technology cost drivers: Con
+
+· 引文 geza             2015  [附录二　第4章补]  urchi CS, Akar S, Cath T, Vanneste J, Geza M 【2015】. Use of low
+    候选: （书目中未见该姓氏）
+
+· 引文 eia              2020  [附录三　第6章补]  照明 −15%【RECS 2020→2024】
+    候选: eia    2023  U.S. Energy Information Administration. 2020 Residential Energy Consumption Survey (R
+    候选: eia    2026  U.S. Energy Information Administration. 2024 Residential Energy Consumption Survey: h
+
+==========================================================================================
+B. 未被引用条目 + 正文中是否出现其姓氏
+==========================================================================================
+
+· 刘家妤              2022  刘家妤, 沈冰, 周健, 等. 计及关键负荷功能恢复需求的韧性城市配电网恢复方法[J]. 电力建设, 2022, 43(8): 66–75. https://d
+    正文出现 0 次 
+
+· bauer            2014  Bauer D, Philbrick M, Vallario B. The water-energy nexus: challenges and opportu
+    正文出现 1 次 | I: 10.1038/s41560-020-0581-1. Bauer D, Philbrick M, Vallario B. The wa
+
+· de               2007  DE NOOIJ M, KOOPMANS C, BIJVOET C. The value of supply security: the costs of po
+    正文出现 0 次 
+
+· feeley           2008  Feeley III TJ, Skone TJ, Stiegel Jr GJ, McNemar A, Nemeth M, Schimmoller B, et a
+    正文出现 1 次 | : 10.1038/s43247-025-02278-1. Feeley III TJ, Skone TJ, Stiegel Jr GJ, 
+
+· ge               2026  GE Energy. GENe software suite[EB/OL]. [2026-12-06]. https://www.gevernova.com/e
+    正文出现 0 次 
+
+· guerras          2020  Guerras LS, Martín M. On the water footprint in power production: Sustainable de
+    正文出现 2 次 | 的几何尺寸和用水表现会受到机组循环、环境条件及设计要求影响；Guerras和Martín（2020）围绕西班牙不同地点构建设计与用水估计模型
+
+· ksb              2026  KSB. NPSH: Centrifugal Pump Lexicon[EB/OL]. [2026-12-06]. https://www.ksb.com/en
+    正文出现 0 次 
+
+· lin              2026  LIN F, YU D, HAN Y. Large language models in biomedical knowledge graph construc
+    正文出现 0 次 
+
+· makropoulos      2026  MAKROPOULOS C. Beyond reliability: a resilience journey in urban water systems[J
+    正文出现 3 次 | 应考察服务连续性、扰动影响与恢复过程，并披露跨基础设施依赖（Makropoulos, n.d.）。据此，本章面向水—电耦合领域构建语料库、向
+
+· ornl             None  Oak Ridge National Laboratory (ORNL). Recorded electricity outages: EAGLE-I[DS/O
+    正文出现 3 次 | EAGLE-I 主要提供县级、按时间间隔汇总的停电用户信息（ORNL，EAGLE-I 数据库）；此类记录可用于规模和历时对照，但不能直接观察
+
+· scipy            2026  SciPy Community. scipy.optimize.linprog (method=highs)[EB/OL]. [2026-12-06]. htt
+    正文出现 7 次 | 至 60 s。 本章一次性组装评估窗口内全部优化节点，采用 SciPy 的 linprog 接口及 HiGHS 求解线性规划（SciPy C
+
+· us               2026  U.S. Department of Energy. Best management practice #10: Cooling tower managemen
+    正文出现 0 次 
+
+· van              2015  Van den Bergh K, Delarue E. Cycling of conventional power plants: Technical limi
+    正文出现 0 次 
+
+· zhang            2023  Zhang W, Ma L, Jia B, Zhang Z, Liu Y, Duan L. Optimization of the circulating co
+    正文出现 44 次 | 文献还从配置、空间转移和短期容量损失三个层面补充了上述认识。Zhang et al.（2018a）发现我国火电取淡水与发电增长在全国尺度上出
+
+· zimmerman        2026  Zimmerman R D, Murillo-Sánchez C E. MATPOWER user’s manual: DC modeling, standar
+    正文出现 11 次 | 未供负荷，MATPOWER 提供了常用的稳态测试及建模工具（Zimmerman et al., 2011）。直流潮流的灵活性适合比较持续数秒
+
+==========================================================================================
+C. 同作者同年多条目 与 后缀使用
+==========================================================================================
+
+· panteli 2017 → 2 条；正文使用后缀: ['', 'a', 'b']
+    · Panteli M, Mancarella P, Trakas DN, Kyriakides E, Hatziargyriou ND. Metrics and Quantification of Op
+    · Panteli M, Pickering C, Wilkinson S, et al. Power system resilience to extreme weather: Fragility mo
+
+· wang 2018 → 2 条；正文使用后缀: ['', 'a']
+    · Wang C, Liu M, Zhao Y, et al. Dynamic modeling and operation optimization for the cold end system of
+    · WANG C Y, TIAN L, YU M, LIU Y. Review of the studies on the water-energy nexus of the electricity se
+
+· wang 2022 → 3 条；正文使用后缀: ['', 'a', 'b']
+    · Wang F, Magoua J J, Li N. Modeling cascading failure of interdependent critical infrastructure syste
+    · Wang Y, Zhang Z, Allen EE, De La Guardia Hernandez LA, Qie G, Wu X, et al. An integrated framework t
+    · Wang Y, Zhou Z, Betrie G, et al. Power generation-cooling water Nexus: Impacts of cooling water shor
+
+· zhang 2024 → 2 条；正文使用后缀: ['']
+    · Zhang B, Soh H. Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Constructi
+    · ZHANG R, ZHOU T, YE H, et al. Introducing a novel method for simulating stochastic movement and occu
+
+· 正文有后缀但该(作者,年)仅 1 条：
+    zhang 2018a | 条目: Zhang C, Zhong L, Wang J. Decoupling between water use and thermoelect

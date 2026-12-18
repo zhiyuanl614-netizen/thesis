@@ -6,6 +6,7 @@ from copy import deepcopy
 from io import BytesIO
 from docx.enum.style import WD_STYLE_TYPE
 from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
+from docx.text.run import Run
 import re,unicodedata
 from docx import Document
 from docxcompose.composer import Composer
@@ -42,6 +43,27 @@ def field(p,code,placeholder=None,dirty=False):
     p.add_run()._r.append(element('fldChar',fldCharType='end'))
 
 def visible(p):return ''.join(t.text or '' for t in p._p.iter(qn('w:t')))
+
+
+def setxt(p,text):
+    """整段重写文字，保留首个 run 的格式。"""
+    rs=p.runs
+    if not rs:p.add_run(text);return
+    rs[0].text=text
+    for r in rs[1:]:r.text=''
+
+
+def bold_note_mark(p):
+    """注段只把「注」字加粗，其余不加粗（模板 4.6 图注/表注要求）。"""
+    rs=[r for r in p.runs if r.text]
+    if not rs:return
+    r0=rs[0];t=r0.text
+    if not t.startswith('注'):return
+    if len(t)>1:
+        el=deepcopy(r0._r);r0._r.addnext(el)
+        r1=Run(el,p);r1.text=t[1:];r1.font.bold=False
+    r0.text='注';r0.font.bold=True
+    for r in rs[1:]:r.font.bold=False
 
 def editspan(nodes,start,end,text):
     pos=0
@@ -166,19 +188,61 @@ def typography(run,ea,size,bold=None):
     run.font.name='Times New Roman'; run.font.size=Pt(size);run._r.get_or_add_rPr().rFonts.set(qn('w:eastAsia'),ea)
     if bold is not None:run.bold=bold
 
+def typeset_omml_eq(p,s,doc):
+    """OMML 公式段：居中 + 编号右顶格（模板要求）。
+
+    第3、4章的公式主体是 m:oMath，编号为段落末尾普通文本；源稿仅整段居中，
+    编号随公式一起居中。此处补中心制表位 7.33 cm 与右制表位 14.66 cm，
+    使公式居中、编号右顶格；已排版（已有中心+右制表位）则跳过，保持幂等。
+    """
+    f=p.paragraph_format
+    tabs=[str(t.alignment) for t in f.tab_stops]
+    if any('CENTER' in x for x in tabs) and any('RIGHT' in x for x in tabs):
+        return False
+    m=re.search(r'[（(]\s*\d+\s?[-－]\s?\d+\s*[）)]',s)
+    if not m:
+        return False
+    num=m.group(0).strip()
+    if '公式段落' not in [st.name for st in doc.styles]:
+        doc.styles.add_style('公式段落',WD_STYLE_TYPE.PARAGRAPH)
+    p.style='公式段落'
+    p.alignment=A.LEFT
+    f.first_line_indent=Pt(0);f.left_indent=Pt(0)
+    f.line_spacing=1.25;f.space_before=Pt(6);f.space_after=Pt(6)
+    f.tab_stops.clear_all()
+    f.tab_stops.add_tab_stop(Cm(7.33),WD_TAB_ALIGNMENT.CENTER)
+    f.tab_stops.add_tab_stop(Cm(14.66),WD_TAB_ALIGNMENT.RIGHT)
+    if p.runs:
+        p.runs[-1].text='\t'+num
+    om=p._p.find(qn('m:oMath'))
+    if om is not None:
+        r=element('r');r.append(element('tab'));om.addprevious(r)
+    for run in p.runs:
+        typography(run,'宋体',10.5)
+    return True
+
 def normalize(doc,idx=None):
     paragraphs=doc.paragraphs
     for j,p in enumerate(paragraphs):
         s=visible(p).strip();f=p.paragraph_format
         if p._p.xpath('.//w:drawing | .//w:pict'):
             p.alignment=A.CENTER; f.first_line_indent=Pt(0);f.keep_with_next=True;continue
-        if not s or p._p.xpath('.//m:oMath'):continue
+        if not s:continue
+        has_math=bool(p._p.xpath('.//m:oMath'))
+        if has_math and re.fullmatch(r'[\s　]*[（(]\s*\d+\s?[-－]\s?\d+\s*[）)][\s　]*',s):
+            typeset_omml_eq(p,s,doc);continue
         h=re.match(r'^([1-7](?:\.\d+){1,2})[\s　]+',s)
+        # 防止把“3.3 与 3.4 节分别给出…”这类以节号开头的正文误判为标题：
+        # 真正的编号标题较短，且源稿已使用 Heading 样式。
+        if h and (len(s)>40 and not p.style.name.startswith('Heading')):
+            h=None
         if re.match(r'^第\s*[一二三四五六七1-7]\s*章\b|^第[1-7]章[\s　]',s):level=1
         elif h:level=h[1].count('.')+1
         elif idx is None and p.style.name.startswith('Heading') and re.match(r'^[SA](?:\.\d|\d)',s):level=2 if s.count('.')<=1 else 3
         else:level=0
-        caption=bool(re.match(r'^(?:图|表|Figure\s+|Table\s+|附表|附图)\s*[1-7AS][-－.]?\d+\s',s,re.I))
+        caption=bool(re.match(r'^(?:图|表|Figure\s+|Table\s+|附表|附图)\s*[1-7AS][-－.]?\d+[a-c]?\s',s,re.I))
+        # P0-2 图表核对：「表 S1 汇总…」「附表A-10 汇总…」这类以编号起首的说明句不是题注
+        if caption and re.match(r'^(附?[图表])\s*[1-7AS]-?\d+[ 　]*(汇总|记录|报告|给出|列出|说明)',s):caption=False
         if idx==2 and re.match(r'^(图|表)\s*2-',s) and not re.match(r'^(图|表)\s*2-\d+　',s):caption=False
         if idx==3 and re.match(r'^(图|表)\s*3-',s) and p.style.name!='Caption':caption=False
         if level:
@@ -195,11 +259,26 @@ def normalize(doc,idx=None):
             m=re.match(r'^(图|表)\s*([1-7])[-－]\d+',s)
             if idx and m:
                 field(p,f'TC "{s.split("。")[0].replace(chr(34),chr(39))}" \\f {"F" if m[1]=="图" else "T"}')
-        elif s.startswith('注：'):
-            p.alignment=A.LEFT;f.line_spacing=1.25
-            if idx==3 and p.style.name=='图表说明':
-                f.left_indent=Pt(31.5);f.first_line_indent=Pt(-10.5);f.space_before=Pt(0)
-                ind=p._p.get_or_add_pPr().find(qn('w:ind'));ind.set(qn('w:leftChars'),'300');ind.set(qn('w:hangingChars'),'100');ind.attrib.pop(qn('w:firstLineChars'),None)
+        elif s.startswith(('注：','注:')):
+            # 模板：图注/表注「注」字加粗，左缩进两个汉字符，续行缩进至「注」后
+            p.alignment=A.LEFT;f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0)
+            f.left_indent=Pt(31.5);f.first_line_indent=Pt(-10.5)
+            ind=p._p.get_or_add_pPr().find(qn('w:ind'))
+            if ind is not None:
+                ind.set(qn('w:leftChars'),'300');ind.set(qn('w:hangingChars'),'100');ind.attrib.pop(qn('w:firstLineChars'),None)
+            bold_note_mark(p)
+            for run in p.runs:typography(run,'宋体',10.5)
+        elif not has_math and re.search(r'[（(]\s*\d+\s?[-－]\s?\d+\s*[）)]\s*$',s) and len(s)<300 and not re.match(r'^(?:附?[图表]|Figure|Table)',s):
+            # 第6章的公式为纯文本段（第3、4章为 OMML，已在上方跳过），按模板排为
+            # 居中 + 编号右顶格：公式段落样式、宋体/TNR 五号、中心与右制表位
+            if '公式段落' in [st.name for st in doc.styles]:
+                p.style='公式段落'
+            f.alignment=A.LEFT;f.first_line_indent=Pt(0);f.left_indent=Pt(0);f.line_spacing=1.25;f.space_before=Pt(6);f.space_after=Pt(6)
+            f.tab_stops.clear_all()
+            f.tab_stops.add_tab_stop(Cm(7.33),WD_TAB_ALIGNMENT.CENTER)
+            f.tab_stops.add_tab_stop(Cm(14.66),WD_TAB_ALIGNMENT.RIGHT)
+            body,num=s.rsplit('\t',1) if '\t' in s else (re.sub(r'\s*[（(]\s*\d+\s?[-－]\s?\d+\s*[）)]\s*$','',s),s[len(re.sub(r'\s*[（(]\s*\d+\s?[-－]\s?\d+\s*[）)]\s*$','',s)):].strip())
+            setxt(p,'\t'+body.strip()+'\t'+num.strip())
             for run in p.runs:typography(run,'宋体',10.5)
         elif not re.match(r'^\s*[（(][1-7]-\d+[）)]\s*$',s):
             p.style='Normal';f.alignment=A.JUSTIFY;f.line_spacing=1.25;f.first_line_indent=Pt(24);f.space_before=Pt(0);f.space_after=Pt(0);f.widow_control=True
@@ -255,7 +334,9 @@ def section(doc,label=None,num=None,start=None,odd=False):
     return s
 
 def centered(doc,text,size=14):
-    p=doc.add_paragraph();p.alignment=A.CENTER;p.paragraph_format.first_line_indent=Pt(0);typography(p.add_run(text),'黑体',size,True);return p
+    # 模板：摘要/Abstract/目录/图表目录/符号说明等标题为黑体四号加粗居中，段前24磅、段后18磅
+    p=doc.add_paragraph();p.alignment=A.CENTER;f=p.paragraph_format;f.first_line_indent=Pt(0);f.space_before=Pt(24);f.space_after=Pt(18);f.line_spacing=1
+    typography(p.add_run(text),'黑体',size,True);return p
 
 def front(doc):
     template=Document(TEMPLATE)
@@ -359,20 +440,8 @@ def build():
         section(doc,title,'decimal',1 if i==1 else None,odd=(i==1));
         if i in numeric:convert(c,i)
         normalize(c,i)
-        if i==2:
-            translations=['Framework for building the water–electricity cascade database and knowledge graph','Literature screening (PRISMA 2020) and corpus construction','Ontology of the water–electricity cascade knowledge graph (v1.1)','Entity-type clusters in the cross-document consensus core of the water–electricity cascade knowledge graph','Core topology and frequent nodes in theory and methods (THY and MTH)','Empirical cascade subgraph: cross-domain links between electricity and water facilities','Simplified cyber–physical topology of the cooling-water circuit (CHAIN-1)','Disaster–impact subgraph and gaps in research coverage','Case-study adjacency subgraph and neighbor types','Core topology of resilience strategies and optimization methods','Resilience strategy categories and gaps in domain coverage (GAP-1)','Recall benchmark and error breakdown']
-            for cp in list(c.paragraphs):
-                m=re.match(r'^图\s*2-(\d+)　',cp.text)
-                if not m or cp.style.name!='Caption':continue
-                k=int(m[1]);en=c.add_paragraph(style='Caption');en.alignment=A.CENTER
-                fmt=en.paragraph_format;fmt.first_line_indent=Pt(0);fmt.line_spacing=1.25;fmt.space_before=Pt(0);fmt.space_after=Pt(12);fmt.keep_together=True
-                typography(en.add_run(f'Figure 2-{k}  {translations[k-1]}'),'宋体',10.5,True);cp._p.addnext(en._p)
-        if i==6:
-            translations=['Study area','Framework for estimating impacts on residential activities','From cooling-water shortage to activity interruption under passive response','Activity-driven residential electricity use and participation','Activity interruptions by warning clock time','Activity interruption intensity by population group','Simulated passive response compared with historical outages','Electricity supply and residential activity outcomes of warning-driven dispatch']
-            for cp in list(c.paragraphs):
-                m=re.match(r'^图6-([1-8])\s',cp.text)
-                if not m or cp.style.name!='Caption':continue
-                k=int(m[1]); en=c.add_paragraph(style='Caption');en.alignment=A.CENTER;fmt=en.paragraph_format;fmt.first_line_indent=Pt(0);fmt.line_spacing=1.25;fmt.space_before=Pt(0);fmt.space_after=Pt(12);typography(en.add_run(f'Figure 6-{k}  {translations[k-1]}'),'宋体',10.5,True);cp._p.addnext(en._p)
+        # 第2/6章英文图题已在源稿补齐（图表英文题注_源稿_20261218.py），不再硬编码插入
+        # 第2/6章英文图题已在源稿补齐（图表英文题注_源稿_20261218.py），不再硬编码插入
         comp.append(c)
     section(doc,'参考文献','decimal',odd=True);p=doc.add_heading('参考文献',1);p.alignment=A.CENTER
     for key,text in sorted(entries.items(),key=lambda kv:bibliography_sort_key(kv[1])):
