@@ -1,0 +1,18 @@
+﻿margin,level,n,shelby_target,atus_before,atus_after
+sex_age,Female_15-44,24,0.2665,0.1714,0.2665
+sex_age,Female_45-64,34,0.1591,0.1917,0.1591
+sex_age,Female_65+,39,0.1086,0.1516,0.1086
+sex_age,Male_15-44,17,0.2475,0.1677,0.2475
+sex_age,Male_45-64,35,0.1391,0.2098,0.1391
+sex_age,Male_65+,27,0.0791,0.1079,0.0791
+lives_alone,alone,55,0.1852,0.1887,0.1852
+lives_alone,not_alone,121,0.8148,0.8113,0.8148
+day_type,weekday,87,0.6801,0.6801,0.6801
+day_type,weekend,89,0.3199,0.3199,0.3199
+sex(由 sex_age 推得),Female,97,0.5342,0.5147,0.5342
+sex(由 sex_age 推得),Male,79,0.4658,0.4853,0.4658
+age3(由 sex_age 推得),15-44,41,0.514,0.3391,0.514
+age3(由 sex_age 推得),45-64,69,0.2982,0.4015,0.2982
+age3(由 sex_age 推得),65+,66,0.1877,0.2595,0.1877
+state_fips(参考),28,37,0.0,0.2544,0.254
+state_fips(参考),47,139,1.0,0.7456,0.746

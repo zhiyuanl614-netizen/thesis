@@ -1,0 +1,5 @@
+﻿component,rho_weekend_weekday,weekday_weight_share,raw_Wh_weekday,raw_Wh_weekend,robust_Wh_weekday,robust_Wh_weekend,all_days_Wh(不变),method
+laundry,1.4,0.6801,340.1,3021.8,1062.1,1486.9,1198.0,bls_sparse
+dishwasher,1.0571,0.6801,182.0,646.6,324.7,343.2,330.6,bls_sparse
+hot_water,0.9381,0.6801,1662.7,1130.9,1522.7,1428.5,1492.6,south_daytype
+cooking,1.0571,0.6801,1177.8,1066.1,1121.6,1185.6,1142.1,south_daytype

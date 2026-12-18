@@ -1,0 +1,9 @@
+﻿enduse_group,atus_min_per_person_day,energy_Wh_per_person_day,Wh_per_activity_min,equiv_W_if_concurrent,expected_rated_W(Table9×普及率),implied_usage_factor_u,tail_after_end_min(M3),method
+grooming,43.55,1492.5,34.27,2056.0,2925.0,0.703,10,RECS 能量标定
+cooking,31.4,1142.1,36.37,2182.0,1694.0,1.288,0,RECS 能量标定
+kitchen_cleanup,3.69,330.6,89.63,5378.0,827.0,6.502,120,RECS 能量标定
+laundry,6.38,1198.0,187.82,11269.0,1578.0,7.14,60,RECS 能量标定
+tv,191.21,327.0,1.71,102.6,102.6,1.0,0,Table 9 额定功率
+computer(leisure+work+shopping),79.46,185.5,2.335,140.1,140.1,1.0,0,Table 9 额定功率
+audio,2.96,1.7,0.588,35.3,35.3,1.0,0,Table 9 额定功率
+lighting_indoor（1–6 类居家清醒时间）,512.6,944.2,,205.3,,,0,RECS 照明×0.85，夜间 205.3 W/人、白天 ×0.25

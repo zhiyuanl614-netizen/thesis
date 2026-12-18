@@ -1,0 +1,70 @@
+{
+  "Shelby": {
+    "T_s": 18000,
+    "alarm_s": 11261,
+    "rho": 0.2,
+    "affected_generator_index": 1,
+    "healthy_rate_pmax_per_min": 0.007,
+    "results": {
+      "passive": {
+        "initial_p_max_difference_MW": 0.0,
+        "pre_warning_max_initial_difference_MW": 0.0,
+        "demand_MW": 1434.0000031,
+        "ens_from_power_MWh": 62.26693772698602,
+        "ens_reported_MWh": 62.26692661865316,
+        "ens_abs_difference_MWh": 1.1108332863329906e-05,
+        "ens_from_shed_series_MWh": 62.26692661865315,
+        "max_power_balance_shed_gap_MW": 3.099999958067201e-06,
+        "max_healthy_up_ramp_excess_MW_per_s": 5.264538804894414e-14,
+        "max_healthy_down_MW_per_s": 8.526512829121202e-14,
+        "affected_rated_limit_excess_MW": 0.0,
+        "trip_s": 12900,
+        "reason": "backpressure_protection",
+        "healthy_movement_before_or_at_trip_MW": 0.0,
+        "passive_network_residuals": {
+          "max_nodal_residual_mw": 9.194423000735696e-12,
+          "max_dc_equation_residual_mw": 1.0516032489249483e-12,
+          "max_line_limit_violation_mw": 0.0
+        }
+      },
+      "static": {
+        "initial_p_max_difference_MW": 0.0,
+        "pre_warning_max_initial_difference_MW": 0.0,
+        "demand_MW": 1434.0000031,
+        "ens_from_power_MWh": 0.8114861513614386,
+        "ens_reported_MWh": 0.8114861513614386,
+        "ens_abs_difference_MWh": 0.0,
+        "ens_from_shed_series_MWh": 0.8114861513614386,
+        "max_power_balance_shed_gap_MW": 9.094947017729282e-13,
+        "max_healthy_up_ramp_excess_MW_per_s": 5.264538804894414e-14,
+        "max_healthy_down_MW_per_s": 2.842170943040401e-14,
+        "affected_rated_limit_excess_MW": 0.0,
+        "trip_s": 12796,
+        "reason": "scheduled_shutdown",
+        "capability_violation_count": 0,
+        "low_pmin_samples": 559,
+        "saved_total_weighted_cost": 1118.1712931677303,
+        "generation_cost_plus_ens": 1118.1712931677303
+      },
+      "dynamic": {
+        "initial_p_max_difference_MW": 0.0,
+        "pre_warning_max_initial_difference_MW": 0.0,
+        "demand_MW": 1434.0000031,
+        "ens_from_power_MWh": 0.10359237162226577,
+        "ens_reported_MWh": 0.10359237162226577,
+        "ens_abs_difference_MWh": 0.0,
+        "ens_from_shed_series_MWh": 0.10359237162226577,
+        "max_power_balance_shed_gap_MW": 9.094947017729282e-13,
+        "max_healthy_up_ramp_excess_MW_per_s": 5.264538804894414e-14,
+        "max_healthy_down_MW_per_s": 5.684341886080802e-14,
+        "affected_rated_limit_excess_MW": 0.0,
+        "trip_s": 14363,
+        "reason": "scheduled_shutdown",
+        "capability_violation_count": 0,
+        "low_pmin_samples": 1755,
+        "saved_total_weighted_cost": 1114.3945728886713,
+        "generation_cost_plus_ens": 1114.3945728886713
+      }
+    }
+  }
+}

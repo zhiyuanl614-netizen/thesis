@@ -1,0 +1,285 @@
+{
+ "name": "第2章 全语料汇总图（v8.5）",
+ "scale": {
+  "nodes": 22629,
+  "edges": 24203
+ },
+ "node_types": {
+  "FAC": [
+   7866,
+   34.8
+  ],
+  "MTH": [
+   4284,
+   18.9
+  ],
+  "SYS": [
+   2916,
+   12.9
+  ],
+  "CAS": [
+   1636,
+   7.2
+  ],
+  "DIS": [
+   1625,
+   7.2
+  ],
+  "IND": [
+   1540,
+   6.8
+  ],
+  "SRC": [
+   1112,
+   4.9
+  ],
+  "STR": [
+   879,
+   3.9
+  ],
+  "THY": [
+   550,
+   2.4
+  ],
+  "IMP": [
+   221,
+   1.0
+  ]
+ },
+ "subsystems": {
+  "COUPLED": [
+   7346,
+   32.5
+  ],
+  "POWER": [
+   6764,
+   29.9
+  ],
+  "WATER": [
+   5466,
+   24.2
+  ],
+  "UNKNOWN": [
+   1993,
+   8.8
+  ],
+  "CYBER": [
+   1060,
+   4.7
+  ]
+ },
+ "type_x_subsystem": {
+  "CAS": {
+   "POWER": 391,
+   "WATER": 324,
+   "COUPLED": 843,
+   "UNKNOWN": 75,
+   "CYBER": 3
+  },
+  "DIS": {
+   "UNKNOWN": 486,
+   "WATER": 290,
+   "COUPLED": 440,
+   "POWER": 341,
+   "CYBER": 68
+  },
+  "FAC": {
+   "COUPLED": 1129,
+   "POWER": 3445,
+   "WATER": 2768,
+   "UNKNOWN": 250,
+   "CYBER": 274
+  },
+  "IMP": {
+   "UNKNOWN": 18,
+   "COUPLED": 114,
+   "WATER": 34,
+   "POWER": 53,
+   "CYBER": 2
+  },
+  "IND": {
+   "COUPLED": 687,
+   "POWER": 451,
+   "WATER": 310,
+   "UNKNOWN": 74,
+   "CYBER": 18
+  },
+  "MTH": {
+   "WATER": 611,
+   "POWER": 568,
+   "UNKNOWN": 372,
+   "COUPLED": 2339,
+   "CYBER": 394
+  },
+  "SRC": {
+   "UNKNOWN": 545,
+   "CYBER": 159,
+   "COUPLED": 79,
+   "WATER": 144,
+   "POWER": 185
+  },
+  "STR": {
+   "COUPLED": 442,
+   "POWER": 239,
+   "WATER": 151,
+   "CYBER": 28,
+   "UNKNOWN": 19
+  },
+  "SYS": {
+   "POWER": 1036,
+   "UNKNOWN": 108,
+   "WATER": 685,
+   "COUPLED": 987,
+   "CYBER": 100
+  },
+  "THY": {
+   "WATER": 149,
+   "UNKNOWN": 46,
+   "COUPLED": 286,
+   "POWER": 55,
+   "CYBER": 14
+  }
+ },
+ "relations": {
+  "SUPPLIES_OR_AFFECTS": [
+   4202,
+   17.4
+  ],
+  "AFFECTS_FACILITY": [
+   3373,
+   13.9
+  ],
+  "MODELS_FACILITY": [
+   2859,
+   11.8
+  ],
+  "MEASURED_BY_METRIC": [
+   1568,
+   6.5
+  ],
+  "LOCATED_IN_REGION": [
+   1374,
+   5.7
+  ],
+  "DERIVED_FROM": [
+   1366,
+   5.6
+  ],
+  "USES_MODEL_APP": [
+   1348,
+   5.6
+  ],
+  "APPLIES_MODEL": [
+   1239,
+   5.1
+  ],
+  "CAUSES_FAILURE_MODE": [
+   1193,
+   4.9
+  ],
+  "USES_BENCHMARK": [
+   957,
+   4.0
+  ],
+  "MITIGATES_PHASE": [
+   760,
+   3.1
+  ],
+  "TRIGGERED_BY": [
+   561,
+   2.3
+  ],
+  "HAS_SOURCE_NODE": [
+   549,
+   2.3
+  ],
+  "IMPLEMENTS_MODEL": [
+   528,
+   2.2
+  ],
+  "EVALUATES_STRATEGY": [
+   503,
+   2.1
+  ],
+  "OBSERVES_CASCADE": [
+   496,
+   2.0
+  ],
+  "GROUNDED_IN_THEORY": [
+   387,
+   1.6
+  ],
+  "PROPAGATES_TO": [
+   330,
+   1.4
+  ],
+  "MODEL_COUPLED_WITH": [
+   287,
+   1.2
+  ],
+  "TARGETS_FACILITY": [
+   166,
+   0.7
+  ],
+  "TESTS_STRATEGY": [
+   92,
+   0.4
+  ],
+  "HAS_TARGET_NODE": [
+   65,
+   0.3
+  ]
+ },
+ "cross_domain_all": {
+  "cross": 5372,
+  "total": 24203,
+  "pct": 22.2
+ },
+ "facility_level": {
+  "fac_sys_edges": 7106,
+  "cross": 2691,
+  "pct": 37.9
+ },
+ "structure": {
+  "nodes": 22629,
+  "edges": 24203,
+  "avg_degree": 2.139,
+  "isolated_nodes": 5617,
+  "isolated_pct": 24.82,
+  "largest_wcc_nodes": 13115,
+  "largest_wcc_pct": 57.96
+ },
+ "manual_dir_verified_false": 24203,
+ "l1_counts": {
+  "journal_entities": 40298,
+  "grey_entities": 2174,
+  "pooled_entities": 42472,
+  "journal_edges": 23898,
+  "grey_edges": 967,
+  "pooled_edges": 24865
+ },
+ "layer_overlap": {
+  "nodes_both": 182,
+  "nodes_journal_only": 21046,
+  "nodes_grey_only": 1401,
+  "edges_both": 1,
+  "edges_journal_only": 23238,
+  "edges_grey_only": 964
+ },
+ "layers": {
+  "journal": {
+   "nodes": 21228,
+   "edges": 23239
+  },
+  "grey": {
+   "nodes": 1583,
+   "edges": 965
+  }
+ },
+ "validate": {
+  "nodes_journal_match": true,
+  "nodes_grey_match": true,
+  "edges_journal_match": true,
+  "edges_grey_match": true
+ }
+}

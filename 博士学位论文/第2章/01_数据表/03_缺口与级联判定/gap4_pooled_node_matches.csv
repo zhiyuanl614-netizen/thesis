@@ -1,0 +1,24 @@
+﻿chain,node,n_inst,sample
+CHAIN-1,makeup,1,FAC::makeup water micro-filtration system
+CHAIN-1,basin,3,FAC::cooling pond|FAC::cooling ponds|FAC::cooling water basins
+CHAIN-1,cwp,1,FAC::circulation pump with a frequency inverter
+CHAIN-1,cond,7,FAC::air condensers|FAC::air-cooled condensers|FAC::condenser|FAC::condenser coil|FAC::condenser heat exchanger|FAC::condensers|FAC::steam condenser
+CHAIN-1,turb,55,"FAC::1,000 mw natural gas-fired generating unit|FAC::22 mw natural gas-fired generating unit|FAC::262 mw natural gas-fired generating unit|FAC::325 mw natural gas-fired generating unit|FAC::350 mw natural gas-fired generating unit|FAC::511 mw natural gas-fired generating unit|FAC::551 mw natural gas-fired generating unit|FAC::568 mw natural gas-fired generating unit|FAC::749 mw natural gas-fired generating unit|FAC::899 mw natural gas-fired generating unit"
+CHAIN-1,grid,110,FAC::distribution power network|FAC::electrical grid|FAC::main grid substation|FAC::main grid substation (p5)|FAC::power grid|FAC::power network|FAC::power network nodes|FAC::primary transmission line in power network|FAC::saudi arabian power grid|FAC::traction power network
+CHAIN-1,tower,13,FAC::cooling tower|FAC::cooling tower system|FAC::cooling towers|FAC::dry cooling towers|FAC::freshwater cooling tower|FAC::natural draft cooling tower system|FAC::natural draft cooling towers|FAC::residual heat removal cooling towers|FAC::water cooling towers|FAC::wet cooling tower
+CHAIN-1,intake,11,FAC::intake facilities|FAC::intake gates|FAC::intake pump|FAC::intake structures|FAC::sfip intake|FAC::sfip intake point|FAC::sfip intake point (vs4)|FAC::water intake|FAC::water intake facilities|FAC::water intake pipes
+CHAIN-1,dcs,1,FAC::集散控制系统 (dcs)
+CHAIN-1,ncs,0,
+CHAIN-1,ems,16,FAC::central energy management system (cems)|FAC::community energy management system (cems)|FAC::local energy management system (lems)|SYS::central energy management system|SYS::closed-loop energy management system|SYS::cmg-ems|SYS::community energy management system|SYS::ems|SYS::ems system|SYS::energy management system
+CHAIN-2,src,301,FAC::149 reservoirs|FAC::155 particularly strategic reservoirs|FAC::164 storage reservoirs|FAC::30 major reservoirs in texas|FAC::45 water reservoirs|FAC::500 reservoirs|FAC::6 river reservoirs|FAC::74 run of river (ror) dams|FAC::9 water sources|FAC::950 reservoirs
+CHAIN-2,intake,2,FAC::intake pump|FAC::water intake pump
+CHAIN-2,wtp,41,FAC::a water treatment plant|FAC::a-city waterworks headquarters|FAC::bansbari water treatment plant|FAC::carroll water treatment plant|FAC::conventional water treatment plant|FAC::dedicated line for water treatment plant no. 4|FAC::dedicated transformer for water treatment plant no. 10|FAC::desalination and conventional water treatment plant|FAC::drinking water treatment|FAC::drinking water treatment plant
+CHAIN-2,boost,10,FAC::booster pump|FAC::booster pump sets|FAC::booster pump station|FAC::booster pump unit|FAC::boosters|FAC::pressure booster pump|FAC::secondary booster pump|FAC::water booster pressure system|FAC::water booster pressure system (wbps)|FAC::水厂液氯消毒及加压站
+CHAIN-2,junc,24,FAC::165 junction nodes|FAC::channel junctions|FAC::clear water reservoir wall-roof junctions|FAC::inlet junction|FAC::junction 50|FAC::junction 51|FAC::junction 52|FAC::junction 53|FAC::junction elevation|FAC::junction node 1
+CHAIN-2,dem,25,FAC::1st-level customer 3|FAC::1st-level customer 6|FAC::2nd-level customer 1|FAC::34 demand nodes|FAC::candidate power demand node|FAC::customer 3|FAC::customers|FAC::demand node|FAC::demand nodes|FAC::demand nodes a and b
+CHAIN-2,tank,79,FAC::23 storage tanks|FAC::30 surface storage tanks|FAC::6 elevated storage tanks|FAC::a storage tank|FAC::clean water tank|FAC::clear water tank|FAC::demineralized water tanks|FAC::drinking water storage tanks|FAC::elevated storage tanks (∼2 mgd)|FAC::elevated tanks
+CHAIN-2,sub,176,FAC::10 kv substations|FAC::10 substations|FAC::110 (66) kv public substations|FAC::110 (66) kv substations|FAC::110 kv substation|FAC::110 kv substations|FAC::12 kv substation|FAC::12 kv substations|FAC::12-kv electric substation|FAC::125 service substations
+CHAIN-2,scada,17,FAC::SCADA|FAC::central scada system|FAC::e and w scada system|FAC::scada|FAC::scada controls|FAC::scada system|FAC::scada-dedicated wired communication network|FAC::supervisory control and data acquisition (scada) center|FAC::supervisory control and data acquisition (scada) centers|FAC::supervisory control and data acquisition (scada) system
+CHAIN-2,plc,3,FAC::plcs|FAC::programmable logic controllers|FAC::可编程控制器 (plc)
+CHAIN-2,ncs,0,
+CHAIN-2,ems,16,FAC::central energy management system (cems)|FAC::community energy management system (cems)|FAC::local energy management system (lems)|SYS::central energy management system|SYS::closed-loop energy management system|SYS::cmg-ems|SYS::community energy management system|SYS::ems|SYS::ems system|SYS::energy management system

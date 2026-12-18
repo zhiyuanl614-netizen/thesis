@@ -1,0 +1,96 @@
+{
+  "orig_l2": {
+    "nodes": 22629,
+    "edges": 24203,
+    "by_type": {
+      "FAC": 7866,
+      "MTH": 4284,
+      "SYS": 2916,
+      "CAS": 1636,
+      "DIS": 1625,
+      "IND": 1540,
+      "SRC": 1112,
+      "STR": 879,
+      "THY": 550,
+      "IMP": 221
+    }
+  },
+  "audit_actions": {
+    "DROPPED_NOISE": 40,
+    "KEEP": 13270,
+    "NORMALIZED_SINGLETON": 7385,
+    "MERGED_ALIAS": 256,
+    "MERGED_NORM": 1397,
+    "DROPPED_PLACEHOLDER": 277,
+    "RENAMED_ALIAS_SINGLETON": 4
+  },
+  "merged_groups_count": 1118,
+  "dropped_edges_noise_endpoint": 591,
+  "dropped_edges_self_loop": 318,
+  "l2_clean": {
+    "nodes": 20853,
+    "edges": 22927,
+    "by_type": {
+      "FAC": 7009,
+      "MTH": 4045,
+      "SYS": 2690,
+      "CAS": 1544,
+      "DIS": 1471,
+      "IND": 1446,
+      "SRC": 1089,
+      "STR": 833,
+      "THY": 517,
+      "IMP": 209
+    },
+    "sum_raw_mentions": 41809
+  },
+  "l2_clean_raw2": {
+    "nodes": 4696,
+    "edges": 8982,
+    "by_type": {
+      "FAC": 1741,
+      "MTH": 805,
+      "SYS": 749,
+      "DIS": 371,
+      "CAS": 343,
+      "IND": 280,
+      "SRC": 197,
+      "STR": 105,
+      "THY": 84,
+      "IMP": 21
+    }
+  },
+  "l2_clean_doc2_lb": {
+    "nodes": 1841,
+    "edges": 4403,
+    "by_type": {
+      "FAC": 684,
+      "SYS": 303,
+      "MTH": 301,
+      "DIS": 168,
+      "IND": 100,
+      "SRC": 98,
+      "CAS": 95,
+      "THY": 49,
+      "STR": 31,
+      "IMP": 12
+    }
+  },
+  "l2_clean_doc3_lb": {
+    "nodes": 791,
+    "edges": 2846,
+    "by_type": {
+      "FAC": 328,
+      "SYS": 147,
+      "MTH": 102,
+      "DIS": 79,
+      "IND": 41,
+      "SRC": 32,
+      "CAS": 25,
+      "THY": 25,
+      "STR": 9,
+      "IMP": 3
+    }
+  },
+  "note": "doc_count_lb = conservative exact max() lower bound across merged rows because chunk-level p1_entities.jsonl is not in this workspace archive; doc_count_ub = min(248, sum())."
+}

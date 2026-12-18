@@ -1,0 +1,144 @@
+# WPN-ResilienceKG Controlled Vocabulary & Alignment Policy (v8.1 → v1.1 attributes, 2026-12-16)
+
+# v1.1 attribute keys (29 → 32): A1 fuel_type, A3 share + demand
+# Rationale: 200-item cross-doc unbiased audit found fuel-form words mis-typed as entities,
+# and generation share / peak demand forced into frequency / power_output (FP-type).
+attribute_keys:
+  # physical / engineering (12)
+  - capacity          # 额定/装机容量
+  - power_output      # 实际出力（≠需求）
+  - flow              # 流量
+  - head              # 水头
+  - diameter          # 管径
+  - length            # 长度
+  - voltage           # 电压等级
+  - area              # 面积/流域面积
+  - population        # 人口
+  - year_built        # 建成年份（≠运行状态年）
+  - efficiency        # 效率
+  - energy_intensity  # 单位产出能耗
+  # scale / temporal (5)
+  - storage           # 库容/储能
+  - cost              # 成本
+  - lead_time         # 前置期
+  - duration          # 持续时长
+  - frequency         # 频次/Hz（≠百分比份额）
+  # scope / threshold (5)
+  - coverage          # 覆盖范围
+  - temperature       # 温度
+  - magnitude         # 量级
+  - threshold         # 阈值
+  - linearity         # 线性度
+  # model-semantic (7)
+  - assumptions       # 仅模型/方法假设
+  - baseline          # 参照基准
+  - improvement       # 改善幅度
+  - resilience_phase  # 韧性阶段
+  - decision_var      # 决策变量
+  - cost_level        # 成本水平
+  - formula           # 公式
+  # v1.1 added (3)
+  - fuel_type         # 燃料/能源形式（coal/gas/hydro/nuclear/biomass…；词汇不再作实体）
+  - share             # 占比/份额（发电占比、电源结构；≠frequency）
+  - demand            # 需求/负荷（峰值需求；≠power_output）
+
+pillars_mapping:
+  foundation_theory: "THY (toggleable as MTH.subtype=theory via config.yaml)"
+  methods_and_models: "MTH"
+  systems_and_facilities: "SYS, FAC, DIS"
+  resilience_strategies: "STR, IND"
+  research_cases: "CAS, IMP, SRC"
+
+node_types:
+  THY: "基础理论（渗流理论、韧性曲线/4R框架、物理耦合机理、级联失效动力学等）"
+  MTH: "方法模型（拓扑/复杂网络、EPANET/WNTR+OPF、贝叶斯/Petri、MILP/RO/DRO、DRL/GNN 等）"
+  SYS: "系统/子系统（电力系统、供水系统、排水系统、冷却水系统、信息控制/SCADA）"
+  FAC: "场站节点/设备（电厂、变电站、开关站、取水口、净水厂、加压泵站、蓄水池、管网等）"
+  DIS: "灾害与故障扰动（暴雨内涝、台风、地震、极端高温干旱、极寒冰冻、网络/物理攻击等）"
+  STR: "韧性优化/提升策略（防灾加固、双回路/移动电源、高位水池、微网孤岛、联合黑启动、抢修预置等）"
+  IND: "评价指标（R(t)损失面积、失负荷ENS、缺水WSI、巨连通片、恢复时长MTTR、投资成本等）"
+  CAS: "研究案例（真实城市灾情 vs IEEE/城市合成测试算例，必须标 is_real_case）"
+  IMP: "影响评价（停水停电人口、经济损失、社会行为响应、治理/预案影响）"
+  SRC: "知识来源（论文、专利、标准规范、技术手册、事故报告）"
+
+# Locked 22 controlled relation predicates (prevents KG-FM 100k relation explosion)
+controlled_relations:
+  # Theory & Model (4)
+  - GROUNDED_IN_THEORY
+  - IMPLEMENTS_MODEL
+  - MODEL_COUPLED_WITH
+  - USES_BENCHMARK
+  # Hazard & Facility Coupling (6)
+  - MODELS_FACILITY
+  - TRIGGERED_BY
+  - AFFECTS_FACILITY
+  - SUPPLIES_OR_AFFECTS
+  - TARGETS_FACILITY
+  - HAS_SOURCE_NODE
+  # Cascade Mechanism (3)
+  - HAS_TARGET_NODE
+  - CAUSES_FAILURE_MODE
+  - PROPAGATES_TO
+  # Case / Metric / Strategy / Provenance (9)
+  - OBSERVES_CASCADE
+  - USES_MODEL_APP
+  - APPLIES_MODEL
+  - MEASURED_BY_METRIC
+  - EVALUATES_STRATEGY
+  - TESTS_STRATEGY
+  - MITIGATES_PHASE
+  - LOCATED_IN_REGION
+  - DERIVED_FROM
+
+enums:
+  domain: ["water_power", "gas_power", "power", "water", "multi_energy", "general"]
+  lens: ["technical_physical", "economic_optimization", "human_behavior", "policy_governance", "unknown"]
+  category: ["journal_article", "review_article", "conference", "thesis", "patent", "standard", "manual", "incident_report", "dataset"]
+  sector: ["WATER", "POWER", "COUPLED", "CYBER", "UNKNOWN"]
+  direction: ["POWER_TO_WATER", "WATER_TO_POWER", "BIDIRECTIONAL", "CO_LOCATED", "INTRA_SECTOR", "UNKNOWN"]
+  resilience_phase: ["PREPAREDNESS", "ABSORPTION", "ADAPTATION", "RECOVERY", "UNKNOWN"]
+  extraction_mode: ["DIRECT", "INFERRED", "UNKNOWN"]
+  model_family:
+    - "TOPOLOGY_COMPLEX_NET"
+    - "PHYSICS_COUPLED_FLOW"
+    - "PROB_STOCHASTIC"
+    - "AGENT_BASED"
+    - "OPTIMIZATION_MATH"
+    - "AI_DATA_DRIVEN"
+    - "HYBRID"
+    - "UNKNOWN"
+  hazard_class:
+    - "FLOOD_PLUVIAL"
+    - "TYPHOON_HURRICANE"
+    - "EARTHQUAKE"
+    - "EXTREME_HEAT"
+    - "EXTREME_COLD"
+    - "EQUIPMENT_FAULT"
+    - "CYBER_PHYSICAL"
+    - "COMPOUND"
+    - "UNKNOWN"
+
+# Seed alias dictionary (expand iteratively from open_candidate_terms monthly review pool)
+aliases:
+  "WTP": "water treatment plant"
+  "净水厂": "water treatment plant"
+  "自来水厂": "water treatment plant"
+  "SWTP": "wastewater treatment plant"
+  "污水处理厂": "wastewater treatment plant"
+  "substation": "power substation"
+  "变电站": "power substation"
+  "pump station": "pumping station"
+  "加压泵站": "booster pumping station"
+  "SCADA system": "SCADA"
+  "EPANET 2.2": "EPANET"
+
+# Protected-modifier whitelist: NEVER merge nodes that differ on these tokens!
+# Prevents destroying benchmark/voltage/unit granularity (e.g., IEEE 39-bus vs IEEE 118-bus).
+protected_modifier_patterns:
+  - '\bieee\s*\d+[\-\s]?bus\b'
+  - '\b\d+\s*kv\b'
+  - '\b\d+\s*mw\b'
+  - '\bc[- ]?town\b'
+  - '\bnet\s*[123]\b'
+  - '\bshelby\s+county\b'
+  - '\b\d{4}\b'   # specific event year, e.g., 2021 Uri vs 2012 Sandy

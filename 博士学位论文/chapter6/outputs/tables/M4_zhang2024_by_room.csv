@@ -1,0 +1,11 @@
+﻿day_type,room,P_room_W,min_per_person_day,kwh_per_person_day
+weekday,bathroom,1086.2,49.6,0.897
+weekday,bedroom,20.0,511.9,0.171
+weekday,kitchen,734.2,37.6,0.46
+weekday,living,80.5,397.4,0.533
+weekday,outdoor,0.0,443.5,0.0
+all_days,bathroom,1086.2,47.7,0.863
+all_days,bedroom,20.0,531.8,0.177
+all_days,kitchen,734.2,39.3,0.481
+all_days,living,80.5,437.8,0.588
+all_days,outdoor,0.0,383.4,0.0

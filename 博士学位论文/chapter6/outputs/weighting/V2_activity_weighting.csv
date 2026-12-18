@@ -1,0 +1,6 @@
+﻿scheme,Tw_PR,Tw_SPD,Tw_DPD,R_SPD_pct,R_DPD_pct,R_DPD_vs_SPD_pct,PR_worst_clock,PR_best_clock,PR_worst_best_ratio,PR_share_of_W0,spearman_PR_clock_rank_vs_W0,R_SPD_by_period_min_pct,R_SPD_by_period_max_pct
+W0 Equal weights (main),11202.51,145.9936,18.6357,98.6968,99.8336,87.2353,19:45,01:50,90.6001,1.0,1.0,98.5521,98.7916
+W1 Time value x electricity dependence,4271.5354,55.6676,7.1058,98.6968,99.8336,87.2353,19:20,02:05,76.2276,0.3813,0.9741,98.5544,98.7751
+W2 Basic-needs priority,5717.3642,74.51,9.511,98.6968,99.8336,87.2353,17:15,01:45,98.912,0.5104,0.9486,98.5646,98.8284
+W3 Daylight-conditioned lighting,9582.7273,124.7727,15.923,98.6979,99.8338,87.2384,19:50,01:50,90.3632,0.8554,0.9629,98.5521,98.7915
+W4 Screen and work only,5963.6718,77.7199,9.9207,98.6968,99.8336,87.2353,20:10,02:40,73.2455,0.5324,0.9408,98.5524,98.7707

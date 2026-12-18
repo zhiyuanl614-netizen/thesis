@@ -1,0 +1,1584 @@
+﻿l2_node_id,type,canon_name,unique_doc_count,raw_mentions
+FAC::pumping station,FAC,pumping station,1,2
+FAC::emergency generator(s),FAC,emergency generator(s),1,1
+SYS::treatment processes,SYS,treatment processes,1,1
+FAC::wastewater pumping station,FAC,wastewater pumping station,1,1
+FAC::south monmouth regional sewerage authority,FAC,south monmouth regional sewerage authority,1,1
+DIS::hurricanes irene and sandy,DIS,hurricanes irene and sandy,1,1
+FAC::service authority department operations center,FAC,service authority department operations center,1,1
+FAC::prince william county emergency operations center,FAC,prince william county emergency operations center,1,1
+FAC::service authority's advanced water reclamation facility,FAC,service authority's advanced water reclamation facility,1,1
+FAC::primary repeater sites,FAC,primary repeater sites,1,1
+FAC::antennas,FAC,antennas,1,1
+FAC::water towers,FAC,water towers,1,1
+FAC::generators,FAC,generators,4,7
+FAC::eoc,FAC,eoc,1,2
+FAC::emergency management agency,FAC,emergency management agency,1,1
+SYS::scada,SYS,scada,2,2
+FAC::wells,FAC,wells,1,1
+FAC::boosters,FAC,boosters,1,1
+FAC::motors,FAC,motors,1,1
+FAC::portable generator,FAC,portable generator,2,2
+FAC::wastewater treatment plant,FAC,wastewater treatment plant,1,6
+FAC::operations building,FAC,operations building,1,1
+FAC::remote terminal unit (rtu),FAC,remote terminal unit (rtu),1,1
+FAC::influent pump station,FAC,influent pump station,1,2
+FAC::motor control center room,FAC,motor control center room,1,1
+FAC::wastewater treatment (wwtp) plant,FAC,wastewater treatment (wwtp) plant,1,1
+SYS::dissolved oxygen control system,SYS,dissolved oxygen control system,1,1
+FAC::variable frequency drives (vfds),FAC,variable frequency drives (vfds),1,1
+FAC::aeration blowers,FAC,aeration blowers,1,1
+FAC::pump,FAC,pump,3,3
+FAC::blower,FAC,blower,1,1
+FAC::sequencing batch reactor (sbr) activated sludge plant,FAC,sequencing batch reactor (sbr) activated sludge plant,1,1
+FAC::aeration basin,FAC,aeration basin,1,2
+FAC::digester,FAC,digester,1,1
+FAC::inland empire utilities agency,FAC,inland empire utilities agency,1,1
+FAC::five mw of solar facilities,FAC,five mw of solar facilities,1,1
+FAC::one mw wind turbine,FAC,one mw wind turbine,1,1
+FAC::four mw of battery energy storage,FAC,four mw of battery energy storage,1,1
+SYS::microgrid,SYS,microgrid,1,4
+FAC::lift and pump station,FAC,lift and pump station,1,1
+FAC::natural gas lines,FAC,natural gas lines,1,1
+FAC::natural gas pipes,FAC,natural gas pipes,1,1
+DIS::earthquake,DIS,earthquake,2,3
+FAC::diesel generators,FAC,diesel generators,1,2
+FAC::gasoline powered generators,FAC,gasoline powered generators,1,1
+FAC::bi-fuel generators,FAC,bi-fuel generators,1,1
+FAC::natural gas generators,FAC,natural gas generators,1,3
+FAC::hoover dam,FAC,hoover dam,2,2
+FAC::san gabriel valley water company (sgvwc),FAC,san gabriel valley water company (sgvwc),1,1
+FAC::sandhill,FAC,sandhill,1,1
+FAC::dual-turbine array of pump-as-turbine powerhouse,FAC,dual-turbine array of pump-as-turbine powerhouse,1,1
+FAC::blue lake rancheria tribe's main campus,FAC,blue lake rancheria tribe's main campus,1,1
+FAC::the rancheria's gas station,FAC,the rancheria's gas station,1,1
+FAC::babcock ranch,FAC,babcock ranch,1,1
+FAC::town of windsor,FAC,town of windsor,1,1
+FAC::recycled water ponds,FAC,recycled water ponds,1,1
+SYS::municipal water and sewage system,SYS,municipal water and sewage system,1,1
+SYS::solar microgrid,SYS,solar microgrid,1,1
+FAC::p.o. hoffer water treatment facility,FAC,p.o. hoffer water treatment facility,1,1
+FAC::cross creek water reclamation facility,FAC,cross creek water reclamation facility,1,1
+FAC::cleanfields renewable energy demonstration park,FAC,cleanfields renewable energy demonstration park,1,1
+FAC::bergen county utilities authority (bcua),FAC,bergen county utilities authority (bcua),1,1
+FAC::2.8 mw reciprocating engine chp system,FAC,2.8 mw reciprocating engine chp system,1,1
+FAC::two biogas fueled reciprocating engine generator sets,FAC,two biogas fueled reciprocating engine generator sets,1,1
+SYS::public service electric and gas co. (pse&g) electrical distribution system,SYS,public service electric and gas co. (pse&g) electrical distribution system,1,1
+DIS::superstorm sandy,DIS,superstorm sandy,1,2
+DIS::momentary controlled blackout,DIS,momentary controlled blackout,1,1
+FAC::independent backup power system,FAC,independent backup power system,1,1
+FAC::bay park sewage treatment plant,FAC,bay park sewage treatment plant,1,1
+FAC::carthage wwtp,FAC,carthage wwtp,1,1
+FAC::first digester,FAC,first digester,1,1
+FAC::second digester,FAC,second digester,1,1
+FAC::aerator,FAC,aerator,1,1
+FAC::clarifier,FAC,clarifier,1,1
+FAC::two aerobic digesters,FAC,two aerobic digesters,1,1
+FAC::timer,FAC,timer,1,1
+"FAC::wastewater treatment center, becker, minnesota",FAC,"wastewater treatment center, becker, minnesota",1,1
+FAC::704-kw solar system,FAC,704-kw solar system,1,1
+"FAC::1,900 solar panels",FAC,"1,900 solar panels",1,1
+FAC::four power system inverters,FAC,four power system inverters,1,1
+FAC::single axis tracking,FAC,single axis tracking,1,1
+"FAC::drinking water plant, stockbridge, massachusetts",FAC,"drinking water plant, stockbridge, massachusetts",1,1
+"FAC::openloop, water-source heat pump",FAC,"openloop, water-source heat pump",1,1
+FAC::electric resistance heating system,FAC,electric resistance heating system,1,1
+FAC::plant filters,FAC,plant filters,1,1
+FAC::hydropower resource,FAC,hydropower resource,1,1
+FAC::energy storage (such as batteries),FAC,energy storage (such as batteries),1,1
+FAC::163 large-scale battery storage system,FAC,163 large-scale battery storage system,1,1
+FAC::university area joint authority (uaja),FAC,university area joint authority (uaja),1,1
+FAC::phase ii solar array,FAC,phase ii solar array,1,1
+FAC::500 kva battery,FAC,500 kva battery,1,1
+FAC::municipal sewage treatment plant,FAC,municipal sewage treatment plant,1,1
+FAC::anaerobic digesters,FAC,anaerobic digesters,1,1
+FAC::sewage treatment facilities,FAC,sewage treatment facilities,1,1
+"FAC::industrial, commercial, and institutional facilities",FAC,"industrial, commercial, and institutional facilities",1,1
+FAC::albany county sewage district's (acsd) north plant,FAC,albany county sewage district's (acsd) north plant,1,1
+FAC::35 million gallons per day (mgd) wastewater treatment plant,FAC,35 million gallons per day (mgd) wastewater treatment plant,1,1
+FAC::multiple-hearth incineration,FAC,multiple-hearth incineration,1,1
+FAC::whp system,FAC,whp system,1,1
+FAC::incinerators,FAC,incinerators,1,1
+FAC::atlantic county utilities authority (acua),FAC,atlantic county utilities authority (acua),1,1
+FAC::jersey atlantic windfarm,FAC,jersey atlantic windfarm,1,1
+FAC::500-kw of solar onsite,FAC,500-kw of solar onsite,1,1
+FAC::one mw battery energy storage,FAC,one mw battery energy storage,1,1
+SYS::frequency regulation market,SYS,frequency regulation market,1,1
+FAC::northeast water purification plant (newpp),FAC,northeast water purification plant (newpp),1,1
+FAC::30 mw microgrid,FAC,30 mw microgrid,1,1
+FAC::solar photovoltaics,FAC,solar photovoltaics,1,1
+FAC::wind turbines,FAC,wind turbines,3,5
+FAC::biogas,FAC,biogas,1,1
+FAC::battery banks,FAC,battery banks,1,1
+FAC::wet cooling tower,FAC,wet cooling tower,1,1
+FAC::natural draft cooling towers,FAC,natural draft cooling towers,1,1
+FAC::mechanical draft,FAC,mechanical draft,1,1
+FAC::splash fill,FAC,splash fill,1,1
+FAC::film fill,FAC,film fill,1,1
+FAC::electric utility,FAC,electric utility,1,2
+SYS::water or wastewater system,SYS,water or wastewater system,1,1
+FAC::treatment facility,FAC,treatment facility,1,1
+FAC::individual pumping station,FAC,individual pumping station,1,1
+FAC::distribution feeders,FAC,distribution feeders,1,1
+FAC::substations,FAC,substations,1,1
+SYS::electric grid infrastructure,SYS,electric grid infrastructure,1,1
+FAC::mass care facilities,FAC,mass care facilities,1,1
+FAC::911 centers,FAC,911 centers,1,1
+SYS::emergency services sector,SYS,emergency services sector,1,1
+FAC::fire department,FAC,fire department,1,1
+FAC::two-way radios,FAC,two-way radios,1,1
+FAC::satellite phones,FAC,satellite phones,1,1
+FAC::landlines,FAC,landlines,1,1
+FAC::cellular phones,FAC,cellular phones,1,1
+SYS::water and wastewater agency response network,SYS,water and wastewater agency response network,1,1
+FAC::gas utility,FAC,gas utility,1,1
+SYS::transportation sector,SYS,transportation sector,1,1
+FAC::greater lawrence sanitary district,FAC,greater lawrence sanitary district,1,1
+FAC::combined heat and power (chp) fuel source digestion facilities,FAC,combined heat and power (chp) fuel source digestion facilities,1,1
+FAC::52 mgd treatment plant,FAC,52 mgd treatment plant,1,1
+FAC::off-site pumping station,FAC,off-site pumping station,1,1
+FAC::waste management core® facility,FAC,waste management core® facility,1,1
+FAC::cogeneration engines,FAC,cogeneration engines,1,1
+FAC::backup diesel generators,FAC,backup diesel generators,1,1
+FAC::rialto water services,FAC,rialto water services,1,1
+FAC::$8 million microgrid,FAC,$8 million microgrid,1,1
+FAC::reciprocating engine,FAC,reciprocating engine,1,1
+FAC::small-scale solar power installation,FAC,small-scale solar power installation,1,1
+FAC::lithium-ion batteries,FAC,lithium-ion batteries,1,1
+FAC::high-cost peaking plant,FAC,high-cost peaking plant,1,1
+FAC::steam power plant,FAC,steam power plant,1,1
+FAC::coal-fired power plant,FAC,coal-fired power plant,2,2
+FAC::nuclear plant,FAC,nuclear plant,2,4
+FAC::boiler,FAC,boiler,3,3
+FAC::turbine,FAC,turbine,2,2
+FAC::steam condenser,FAC,steam condenser,1,1
+FAC::transmission station,FAC,transmission station,1,4
+FAC::transmission substations,FAC,transmission substations,1,2
+FAC::primary control centers,FAC,primary control centers,1,2
+FAC::once-through cooling,FAC,once-through cooling,1,1
+FAC::closed-cycle wet cooling,FAC,closed-cycle wet cooling,1,1
+FAC::cooling pond,FAC,cooling pond,1,1
+FAC::dry cooling,FAC,dry cooling,1,1
+FAC::hybrid cooling,FAC,hybrid cooling,1,1
+FAC::wet cooling towers,FAC,wet cooling towers,1,1
+FAC::transmission station(s),FAC,transmission station(s),1,2
+FAC::transmission substation(s),FAC,transmission substation(s),1,2
+FAC::primary control center(s),FAC,primary control center(s),1,2
+FAC::power plant,FAC,power plant,3,5
+SYS::SCADA,SYS,SCADA,2,3
+FAC::transmission facilities,FAC,transmission facilities,2,4
+FAC::station,FAC,station,1,1
+FAC::power substation,FAC,power substation,2,2
+FAC::bes transmission line,FAC,bes transmission line,1,1
+FAC::generation plant,FAC,generation plant,1,1
+FAC::collector bus,FAC,collector bus,1,1
+FAC::generation interconnection facility,FAC,generation interconnection facility,1,1
+FAC::hatch nuclear power plant,FAC,hatch nuclear power plant,1,1
+SYS::control system,SYS,control system,1,1
+SYS::safety system,SYS,safety system,1,1
+FAC::water reservoirs,FAC,water reservoirs,1,1
+FAC::pacific power,FAC,pacific power,1,1
+FAC::portland general electric (pge),FAC,portland general electric (pge),1,1
+FAC::oregon public utility commission (opuc),FAC,oregon public utility commission (opuc),1,1
+FAC::energy trust of oregon,FAC,energy trust of oregon,1,1
+FAC::mckinleyville special community district (mscd),FAC,mckinleyville special community district (mscd),1,1
+FAC::580-kw solar array,FAC,580-kw solar array,1,1
+FAC::500-kw battery energy storage system,FAC,500-kw battery energy storage system,1,1
+FAC::diesel generator,FAC,diesel generator,1,1
+FAC::ramey water pump station,FAC,ramey water pump station,1,1
+FAC::fischer wastewater lift station,FAC,fischer wastewater lift station,1,1
+FAC::san juan generating station,FAC,san juan generating station,1,1
+FAC::cooling towers,FAC,cooling towers,2,2
+FAC::ash system,FAC,ash system,1,1
+FAC::brine concentrators,FAC,brine concentrators,1,1
+FAC::fgds,FAC,fgds,1,1
+FAC::evaporation ponds,FAC,evaporation ponds,1,1
+FAC::limestone prep,FAC,limestone prep,1,1
+FAC::san juan river,FAC,san juan river,1,1
+FAC::process wastewater ponds,FAC,process wastewater ponds,1,1
+FAC::boiler make-up,FAC,boiler make-up,1,1
+FAC::generator step-up transformer,FAC,generator step-up transformer,1,1
+FAC::transmission substation,FAC,transmission substation,1,1
+FAC::gasoline pipeline,FAC,gasoline pipeline,1,1
+SYS::train signaling system,SYS,train signaling system,1,1
+FAC::plcs,FAC,plcs,1,1
+FAC::water pump,FAC,water pump,1,1
+SYS::ethernet network,SYS,ethernet network,1,1
+FAC::firewalls,FAC,firewalls,1,1
+FAC::unidirectional gateway,FAC,unidirectional gateway,1,1
+FAC::data diode,FAC,data diode,1,1
+FAC::routers,FAC,routers,1,1
+FAC::gateways,FAC,gateways,1,1
+FAC::switches,FAC,switches,1,1
+FAC::servers,FAC,servers,1,1
+FAC::workstations,FAC,workstations,1,1
+FAC::centralized log management platform,FAC,centralized log management platform,1,1
+SYS::cyber-informed engineering (cie) framework,SYS,cyber-informed engineering (cie) framework,1,1
+SYS::consequence-driven cyber-informed engineering (cce),SYS,consequence-driven cyber-informed engineering (cce),1,1
+SYS::linking the oil and gas industry to improve cybersecurity (logiic) program,SYS,linking the oil and gas industry to improve cybersecurity (logiic) program,1,1
+SYS::nist cyber-physical system and internet of things program,SYS,nist cyber-physical system and internet of things program,1,1
+SYS::smart grid and cyber-physical system program office,SYS,smart grid and cyber-physical system program office,1,1
+SYS::ukrainian power grid,SYS,ukrainian power grid,1,1
+FAC::regional substations,FAC,regional substations,1,1
+FAC::windows-based hmi,FAC,windows-based hmi,1,1
+FAC::serial-to-ethernet devices,FAC,serial-to-ethernet devices,1,1
+FAC::substation outside of kyiv,FAC,substation outside of kyiv,1,1
+SYS::industrial sis,SYS,industrial sis,1,1
+FAC::petrochemical facility,FAC,petrochemical facility,1,1
+FAC::triple-redundant processors,FAC,triple-redundant processors,1,1
+FAC::colonial pipeline,FAC,colonial pipeline,1,1
+SYS::legacy vpn profile,SYS,legacy vpn profile,1,1
+FAC::颗粒活性炭吸附池,FAC,颗粒活性炭吸附池,1,1
+FAC::排泥池,FAC,排泥池,1,2
+FAC::排水池,FAC,排水池,1,4
+FAC::综合排泥池,FAC,综合排泥池,1,3
+FAC::应急水源,FAC,应急水源,1,1
+SYS::原水输水管道系统,SYS,原水输水管道系统,1,1
+SYS::给水系统,SYS,给水系统,1,3
+FAC::调节水池,FAC,调节水池,1,1
+FAC::增压泵站,FAC,增压泵站,1,1
+FAC::输水管路,FAC,输水管路,1,1
+DIS::fukushima daiichi nuclear disaster,DIS,fukushima daiichi nuclear disaster,1,1
+DIS::the great east japan earthquake,DIS,the great east japan earthquake,1,1
+DIS::massive tsunami,DIS,massive tsunami,1,1
+DIS::hydrogen gas ... large explosions,DIS,hydrogen gas ... large explosions,1,1
+DIS::large-scale radiation leakage,DIS,large-scale radiation leakage,1,1
+DIS::vulnerability scanner incidents,DIS,vulnerability scanner incidents,1,1
+DIS::ping sweep,DIS,ping sweep,1,1
+DIS::system ... hang,DIS,system ... hang,1,1
+DIS::penetration testing incident,DIS,penetration testing incident,1,1
+DIS::cybersecurity violations,DIS,cybersecurity violations,1,1
+DIS::nasa fire,DIS,nasa fire,1,1
+FAC::沉淀池,FAC,沉淀池,1,4
+FAC::澄清池,FAC,澄清池,1,2
+FAC::机械化排泥装置,FAC,机械化排泥装置,1,1
+FAC::紫外线水消毒设备,FAC,紫外线水消毒设备,1,5
+FAC::ultraviolet(uv) reactor,FAC,ultraviolet(uv) reactor,1,1
+FAC::紫外灯,FAC,紫外灯,1,2
+FAC::石英套管,FAC,石英套管,1,2
+FAC::镇流器,FAC,镇流器,1,1
+FAC::紫外线强度传感器,FAC,紫外线强度传感器,1,1
+FAC::清洗系统,FAC,清洗系统,1,2
+FAC::平流沉淀池,FAC,平流沉淀池,1,1
+FAC::上向流斜管沉淀池,FAC,上向流斜管沉淀池,1,1
+FAC::水冷却的泵房,FAC,水冷却的泵房,1,1
+SYS::冷却水供水系统,SYS,冷却水供水系统,1,1
+FAC::大型重要泵房,FAC,大型重要泵房,1,1
+SYS::冷却水供应系统,SYS,冷却水供应系统,1,1
+SYS::闭式循环系统,SYS,闭式循环系统,1,1
+SYS::north american electric reliability corporation,SYS,north american electric reliability corporation,3,5
+SYS::bulk power system,SYS,bulk power system,3,3
+SYS::bulk electric system,SYS,bulk electric system,2,6
+FAC::electrical generation resources,FAC,electrical generation resources,1,1
+FAC::high-voltage transmission systems above 100 kv,FAC,high-voltage transmission systems above 100 kv,1,1
+SYS::balancing authorities,SYS,balancing authorities,2,3
+SYS::reliability coordinators,SYS,reliability coordinators,2,2
+SYS::interchange authorities,SYS,interchange authorities,1,1
+SYS::transmission providers,SYS,transmission providers,1,1
+SYS::transmission owners,SYS,transmission owners,1,1
+SYS::transmission operators,SYS,transmission operators,1,1
+SYS::generation owners,SYS,generation owners,1,1
+SYS::generation operators,SYS,generation operators,1,1
+SYS::load serving entities,SYS,load serving entities,1,1
+SYS::cip-002,SYS,cip-002,1,1
+SYS::cip-003,SYS,cip-003,1,1
+SYS::cip-004,SYS,cip-004,1,1
+SYS::cip-005,SYS,cip-005,1,1
+SYS::cip-006,SYS,cip-006,1,1
+SYS::cip-007,SYS,cip-007,1,1
+FAC::进水自流管,FAC,进水自流管,1,1
+FAC::前池,FAC,前池,1,3
+FAC::吸水池 (井),FAC,吸水池 (井),1,1
+FAC::水泵机组,FAC,水泵机组,1,2
+FAC::泵房,FAC,泵房,1,5
+SYS::单管 (渠) 输水系统,SYS,单管 (渠) 输水系统,1,1
+FAC::事故调蓄水池,FAC,事故调蓄水池,1,1
+FAC::调蓄池,FAC,调蓄池,1,2
+FAC::补充消毒的设施,FAC,补充消毒的设施,1,1
+FAC::机械搅拌澄清池,FAC,机械搅拌澄清池,1,1
+FAC::机械刮泥装置,FAC,机械刮泥装置,1,1
+FAC::脉冲澄清池,FAC,脉冲澄清池,1,2
+FAC::次氯酸钠发生系统,FAC,次氯酸钠发生系统,1,1
+FAC::盐水,FAC,盐水,1,1
+FAC::翻板滤池,FAC,翻板滤池,1,2
+FAC::水泵,FAC,水泵,1,3
+FAC::高位水箱,FAC,高位水箱,1,2
+FAC::冲洗水调节池,FAC,冲洗水调节池,1,1
+FAC::备用机组,FAC,备用机组,1,1
+FAC::高位水箱 (塔),FAC,高位水箱 (塔),1,1
+FAC::出水管路,FAC,出水管路,1,1
+FAC::调节冲洗水量的设施,FAC,调节冲洗水量的设施,1,1
+FAC::二氧化氯消毒系统,FAC,二氧化氯消毒系统,1,1
+FAC::二氧化氯发生,FAC,二氧化氯发生,1,1
+FAC::投加设备,FAC,投加设备,1,2
+FAC::储罐,FAC,储罐,1,1
+FAC::发生设备,FAC,发生设备,1,1
+FAC::管材,FAC,管材,1,1
+FAC::臭氧发生装置,FAC,臭氧发生装置,1,4
+FAC::臭氧发生器,FAC,臭氧发生器,1,1
+FAC::供电及控制设备,FAC,供电及控制设备,1,1
+FAC::冷却设备,FAC,冷却设备,1,1
+FAC::臭氧和氧气泄漏探测及报警设备,FAC,臭氧和氧气泄漏探测及报警设备,1,1
+FAC::废水池,FAC,废水池,1,1
+SYS::水厂排泥水系统,SYS,水厂排泥水系统,1,1
+SYS::压力式膜处理工艺,SYS,压力式膜处理工艺,1,1
+FAC::臭氧氧化工艺设施,FAC,臭氧氧化工艺设施,1,2
+FAC::气源装置,FAC,气源装置,1,1
+FAC::臭氧气体输送管道,FAC,臭氧气体输送管道,1,1
+FAC::臭氧接触池,FAC,臭氧接触池,1,3
+FAC::臭氧尾气消除装置,FAC,臭氧尾气消除装置,1,3
+FAC::化学处理池,FAC,化学处理池,1,1
+FAC::膜处理设施,FAC,膜处理设施,1,1
+SYS::排水系统,SYS,排水系统,1,2
+FAC::膜池,FAC,膜池,1,4
+FAC::排水管,FAC,排水管,1,1
+FAC::闸 (阀),FAC,闸 (阀),1,1
+FAC::排水总渠 (管),FAC,排水总渠 (管),1,1
+FAC::反渗透装置,FAC,反渗透装置,1,1
+FAC::保安过滤器,FAC,保安过滤器,1,1
+FAC::高压泵,FAC,高压泵,1,1
+FAC::反渗透膜组件,FAC,反渗透膜组件,1,1
+FAC::控制系统,FAC,控制系统,1,1
+SYS::臭氧发生器内循环水冷却系统,SYS,臭氧发生器内循环水冷却系统,1,1
+FAC::冷却水泵,FAC,冷却水泵,1,1
+FAC::热交换器,FAC,热交换器,1,2
+FAC::压力平衡水箱,FAC,压力平衡水箱,1,1
+SYS::外部冷却水,SYS,外部冷却水,1,1
+SYS::厂自用水管道,SYS,厂自用水管道,1,1
+FAC::吸水井,FAC,吸水井,1,3
+FAC::供水泵,FAC,供水泵,1,1
+FAC::预过滤器,FAC,预过滤器,1,2
+FAC::进水母管,FAC,进水母管,1,1
+FAC::阀门,FAC,阀门,1,2
+FAC::平衡池,FAC,平衡池,1,2
+SYS::排泥水处理系统,SYS,排泥水处理系统,1,3
+FAC::上清液集水井,FAC,上清液集水井,1,1
+FAC::提升泵,FAC,提升泵,1,1
+FAC::排水泵,FAC,排水泵,1,4
+SYS::水厂生产系统,SYS,水厂生产系统,1,1
+FAC::净水处理设施,FAC,净水处理设施,1,1
+FAC::备用泵,FAC,备用泵,1,1
+FAC::水厂,FAC,水厂,1,5
+FAC::大型泵站,FAC,大型泵站,1,2
+FAC::门禁系统,FAC,门禁系统,1,1
+FAC::water treatment plant,FAC,water treatment plant,1,1
+FAC::泵站,FAC,泵站,1,2
+SYS::供水信息系统,SYS,供水信息系统,1,1
+SYS::城市供水,SYS,城市供水,1,1
+SYS::气浮工艺系统,SYS,气浮工艺系统,1,1
+FAC::尾气输送管,FAC,尾气输送管,1,1
+FAC::尾气中臭氧浓度监测仪,FAC,尾气中臭氧浓度监测仪,1,1
+FAC::尾气除湿器,FAC,尾气除湿器,1,1
+FAC::抽气风机,FAC,抽气风机,1,1
+FAC::剩余臭氧消除器,FAC,剩余臭氧消除器,1,1
+FAC::排放气体臭氧浓度监测仪,FAC,排放气体臭氧浓度监测仪,1,1
+IND::原水调度,IND,原水调度,1,1
+IND::清水调度,IND,清水调度,1,1
+IND::应急净水,IND,应急净水,1,1
+SYS::城镇配水管网系统,SYS,城镇配水管网系统,1,1
+FAC::取水构筑物,FAC,取水构筑物,1,2
+FAC::岸边式取水构筑物,FAC,岸边式取水构筑物,1,1
+FAC::河床式取水构筑物,FAC,河床式取水构筑物,1,1
+FAC::拦河坝,FAC,拦河坝,1,1
+FAC::成都六水厂,FAC,成都六水厂,1,1
+FAC::拦河闸,FAC,拦河闸,1,2
+FAC::进水闸,FAC,进水闸,1,2
+FAC::冲沙闸,FAC,冲沙闸,1,2
+SYS::输配水系统,SYS,输配水系统,1,1
+SYS::膜处理系统的监控系统,SYS,膜处理系统的监控系统,1,1
+SYS::工艺检测与自动控制子系统,SYS,工艺检测与自动控制子系统,1,1
+SYS::膜处理系统的自动控制系统,SYS,膜处理系统的自动控制系统,1,1
+SYS::水厂总体监控系统,SYS,水厂总体监控系统,1,1
+SYS::膜系统自动控制系统,SYS,膜系统自动控制系统,1,1
+FAC::可编程控制器 (plc),FAC,可编程控制器 (plc),1,1
+FAC::集散控制系统 (dcs),FAC,集散控制系统 (dcs),1,1
+SYS::进水系统,SYS,进水系统,1,1
+SYS::出水系统,SYS,出水系统,1,2
+SYS::物理清洗系统,SYS,物理清洗系统,1,1
+SYS::化学清洗系统,SYS,化学清洗系统,1,1
+SYS::真空系统,SYS,真空系统,1,1
+FAC::取水口,FAC,取水口,1,2
+FAC::拦阻浮油的围栏,FAC,拦阻浮油的围栏,1,2
+FAC::吸油装置,FAC,吸油装置,1,1
+FAC::粉末活性炭投加装置,FAC,粉末活性炭投加装置,1,1
+FAC::低坝,FAC,低坝,1,1
+FAC::活动坝,FAC,活动坝,1,1
+FAC::固定坝,FAC,固定坝,1,1
+FAC::橡胶坝,FAC,橡胶坝,1,1
+FAC::浮体闸,FAC,浮体闸,1,1
+FAC::水力自动翻板闸,FAC,水力自动翻板闸,1,1
+FAC::底栏栅取水形式,FAC,底栏栅取水形式,1,1
+SYS::电力系统,SYS,电力系统,1,1
+FAC::水冷却泵房,FAC,水冷却泵房,1,1
+FAC::膜箱,FAC,膜箱,1,2
+FAC::膜组件,FAC,膜组件,1,2
+FAC::集水支管,FAC,集水支管,1,1
+FAC::集水总管,FAC,集水总管,1,1
+FAC::出水泵,FAC,出水泵,1,1
+FAC::出水总渠,FAC,出水总渠,1,1
+FAC::出水总渠 (管),FAC,出水总渠 (管),1,1
+FAC::膜池集水总管,FAC,膜池集水总管,1,1
+FAC::水厂清水池,FAC,水厂清水池,1,1
+FAC::管井,FAC,管井,1,1
+FAC::大口井,FAC,大口井,1,1
+FAC::渗渠,FAC,渗渠,1,1
+FAC::复合井,FAC,复合井,1,1
+FAC::泉室,FAC,泉室,1,1
+FAC::吉林新中国糖厂,FAC,吉林新中国糖厂,1,1
+FAC::桦甸热电厂,FAC,桦甸热电厂,1,1
+FAC::井壁进水,FAC,井壁进水,1,1
+FAC::井底进水,FAC,井底进水,1,1
+FAC::管井过滤器,FAC,管井过滤器,1,1
+FAC::南京城北水厂,FAC,南京城北水厂,1,1
+FAC::湘潭一水厂,FAC,湘潭一水厂,1,1
+FAC::水利系统排灌泵站,FAC,水利系统排灌泵站,1,1
+SYS::《泵站设计规范》gb 50265-2010,SYS,《泵站设计规范》gb 50265-2010,1,1
+FAC::岸边格栅,FAC,岸边格栅,1,1
+FAC::水泵叶轮,FAC,水泵叶轮,1,1
+FAC::浙江省大塘港水库,FAC,浙江省大塘港水库,1,1
+FAC::香港的船湾淡水湖,FAC,香港的船湾淡水湖,1,1
+FAC::杭州的珊瑚沙水库,FAC,杭州的珊瑚沙水库,1,1
+FAC::上海宝山钢铁厂的宝山湖水库,FAC,上海宝山钢铁厂的宝山湖水库,1,1
+FAC::上海长江引水工程的陈行水库,FAC,上海长江引水工程的陈行水库,1,1
+FAC::青草沙水库,FAC,青草沙水库,1,1
+SYS::回用水系统,SYS,回用水系统,1,1
+FAC::清水池,FAC,清水池,1,2
+FAC::中空纤维微滤,FAC,中空纤维微滤,1,1
+FAC::超滤膜过滤,FAC,超滤膜过滤,1,1
+FAC::进水总管 (渠),FAC,进水总管 (渠),1,1
+FAC::出水总管 (渠),FAC,出水总管 (渠),1,1
+FAC::排水总管,FAC,排水总管,1,1
+FAC::冲洗用气或用水总管,FAC,冲洗用气或用水总管,1,1
+FAC::膜组,FAC,膜组,1,1
+SYS::长距离输水管道系统,SYS,长距离输水管道系统,1,1
+FAC::泄流降压设施,FAC,泄流降压设施,1,1
+FAC::水锤综合防护装置,FAC,水锤综合防护装置,1,1
+FAC::消火栓,FAC,消火栓,1,1
+FAC::空气阀,FAC,空气阀,1,1
+FAC::阀门井设施,FAC,阀门井设施,1,1
+FAC::全自动真空加氯系统,FAC,全自动真空加氯系统,1,2
+FAC::氯瓶岐管,FAC,氯瓶岐管,1,1
+FAC::工作和待命氯瓶岐管切换装置,FAC,工作和待命氯瓶岐管切换装置,1,1
+FAC::蒸发器,FAC,蒸发器,1,2
+FAC::真空调节器,FAC,真空调节器,1,2
+FAC::真空加氯机,FAC,真空加氯机,1,1
+FAC::氯气输送管道,FAC,氯气输送管道,1,1
+FAC::投加水射器,FAC,投加水射器,1,1
+FAC::水射器动力水系统,FAC,水射器动力水系统,1,1
+FAC::在线工作氯瓶,FAC,在线工作氯瓶,1,1
+FAC::在线待命氯瓶,FAC,在线待命氯瓶,1,1
+FAC::氯库,FAC,氯库,1,2
+FAC::蒸发器间,FAC,蒸发器间,1,1
+FAC::专用泵,FAC,专用泵,1,2
+FAC::厂用水管网,FAC,厂用水管网,1,1
+FAC::出厂总管,FAC,出厂总管,1,1
+FAC::絮凝池,FAC,絮凝池,1,1
+FAC::排水调节池,FAC,排水调节池,1,1
+SYS::城镇排水体系,SYS,城镇排水体系,1,1
+FAC::滤池,FAC,滤池,1,1
+FAC::水塔,FAC,水塔,1,1
+FAC::水厂工艺设施,FAC,水厂工艺设施,1,1
+FAC::接闪器,FAC,接闪器,1,1
+FAC::引下线,FAC,引下线,1,1
+FAC::接地装置,FAC,接地装置,1,1
+FAC::外部防雷装置,FAC,外部防雷装置,1,1
+FAC::气水反冲洗滤池,FAC,气水反冲洗滤池,1,1
+FAC::反冲洗空气总管,FAC,反冲洗空气总管,1,1
+FAC::风机,FAC,风机,1,1
+FAC::安徽马鞍山二水厂,FAC,安徽马鞍山二水厂,1,1
+FAC::接触式曝气塔,FAC,接触式曝气塔,1,1
+FAC::填料层,FAC,填料层,1,1
+FAC::射流曝气装置,FAC,射流曝气装置,1,1
+FAC::取水头部,FAC,取水头部,1,1
+FAC::引水管,FAC,引水管,1,1
+FAC::进水间,FAC,进水间,1,1
+FAC::取水口拦污栅,FAC,取水口拦污栅,1,1
+FAC::导凌设施,FAC,导凌设施,1,1
+FAC::橡木格栅,FAC,橡木格栅,1,1
+FAC::蒸汽或电热进水格栅,FAC,蒸汽或电热进水格栅,1,1
+FAC::取水塔,FAC,取水塔,1,1
+FAC::泵房进水间,FAC,泵房进水间,1,1
+FAC::双向斗槽式取水构筑物,FAC,双向斗槽式取水构筑物,1,1
+FAC::进水总渠,FAC,进水总渠,1,1
+FAC::堰板,FAC,堰板,1,1
+FAC::ⅴ型滤池,FAC,ⅴ型滤池,1,2
+FAC::萧山自来水公司的滤池,FAC,萧山自来水公司的滤池,1,1
+FAC::上海大场水厂,FAC,上海大场水厂,1,1
+FAC::全自动真空加氨系统,FAC,全自动真空加氨系统,1,1
+FAC::上海罗泾水厂,FAC,上海罗泾水厂,1,1
+FAC::包头画匠营子一期,FAC,包头画匠营子一期,1,1
+FAC::天津凌庄水厂,FAC,天津凌庄水厂,1,1
+FAC::法国超脉冲澄清池,FAC,法国超脉冲澄清池,1,1
+FAC::低压灯,FAC,低压灯,1,1
+FAC::低压高强灯,FAC,低压高强灯,1,1
+FAC::中压灯,FAC,中压灯,1,1
+FAC::中小型水厂,FAC,中小型水厂,1,1
+FAC::大中型规模水厂,FAC,大中型规模水厂,1,1
+FAC::冲洗水泵,FAC,冲洗水泵,1,1
+FAC::冲洗水调蓄水池,FAC,冲洗水调蓄水池,1,1
+FAC::灯管,FAC,灯管,1,1
+FAC::紫外灯管,FAC,紫外灯管,1,1
+SYS::《城市给排水紫外线消毒设备》gb/t 19837,SYS,《城市给排水紫外线消毒设备》gb/t 19837,1,1
+IND::臭氧接触池的个数,IND,臭氧接触池的个数,1,1
+IND::能够单独排空的分格数,IND,能够单独排空的分格数,1,1
+SYS::次氯酸钠发生系统,SYS,次氯酸钠发生系统,1,1
+FAC::盐水调配装置,FAC,盐水调配装置,1,1
+FAC::次氯酸钠发生器,FAC,次氯酸钠发生器,1,1
+FAC::储液箱,FAC,储液箱,1,1
+FAC::辅助设备,FAC,辅助设备,1,1
+FAC::臭氧氧化设施,FAC,臭氧氧化设施,1,1
+FAC::ⅴ型进水槽,FAC,ⅴ型进水槽,1,1
+FAC::中央排水槽,FAC,中央排水槽,1,1
+SYS::《滤池气水冲洗设计规程》cecs 50,SYS,《滤池气水冲洗设计规程》cecs 50,1,1
+FAC::排水槽,FAC,排水槽,1,1
+FAC::排水堰,FAC,排水堰,1,1
+FAC::广东某水厂,FAC,广东某水厂,1,1
+FAC::海口某水厂,FAC,海口某水厂,1,1
+FAC::中山小榄镇水厂,FAC,中山小榄镇水厂,1,1
+FAC::吉林二水厂,FAC,吉林二水厂,1,1
+FAC::内循环水冷却系统,FAC,内循环水冷却系统,1,1
+SYS::水厂自用水系统,SYS,水厂自用水系统,1,1
+FAC::浅床水库,FAC,浅床水库,1,1
+FAC::湖泊,FAC,湖泊,1,1
+FAC::长距离自流进水管,FAC,长距离自流进水管,1,1
+FAC::进水池,FAC,进水池,1,1
+FAC::最大水泵机组,FAC,最大水泵机组,1,1
+FAC::上海青草沙原水工程的首部泵站,FAC,上海青草沙原水工程的首部泵站,1,1
+FAC::上海青草沙原水工程的首部泵站自流进水管,FAC,上海青草沙原水工程的首部泵站自流进水管,1,1
+FAC::溢流设施,FAC,溢流设施,1,1
+FAC::苏州某太湖长距离自流进水泵站,FAC,苏州某太湖长距离自流进水泵站,1,1
+FAC::其他水泵,FAC,其他水泵,1,1
+DIS::泵站事故失电,DIS,泵站事故失电,1,1
+DIS::泵站全部失电,DIS,泵站全部失电,1,1
+DIS::一半机组失电,DIS,一半机组失电,1,1
+FAC::底栏栅式取水构筑物,FAC,底栏栅式取水构筑物,1,1
+FAC::溢流坝,FAC,溢流坝,1,1
+FAC::进水栏栅,FAC,进水栏栅,1,1
+FAC::引水廊道,FAC,引水廊道,1,1
+FAC::底栏栅坝,FAC,底栏栅坝,1,1
+FAC::导沙坎,FAC,导沙坎,1,1
+FAC::冲沙廊道,FAC,冲沙廊道,1,1
+SYS::泄洪冲沙系统,SYS,泄洪冲沙系统,1,1
+SYS::沉沙系统,SYS,沉沙系统,1,1
+FAC::栅条,FAC,栅条,1,1
+FAC::沉沙池,FAC,沉沙池,1,1
+FAC::集水井,FAC,集水井,1,2
+FAC::管式消毒设备,FAC,管式消毒设备,1,1
+FAC::隔离阀门,FAC,隔离阀门,1,1
+FAC::排气阀,FAC,排气阀,1,1
+FAC::流量计,FAC,流量计,1,1
+FAC::在线紫外光穿透率传感器,FAC,在线紫外光穿透率传感器,1,1
+FAC::紫外线消毒设备,FAC,紫外线消毒设备,1,1
+FAC::起重设备,FAC,起重设备,1,1
+FAC::通风设施,FAC,通风设施,1,1
+FAC::加氯间,FAC,加氯间,1,1
+FAC::设备间,FAC,设备间,1,1
+FAC::二氧化氯气体泄漏检测仪,FAC,二氧化氯气体泄漏检测仪,1,1
+FAC::报警设施,FAC,报警设施,1,1
+FAC::通风装置,FAC,通风装置,1,1
+FAC::二氧化氯发生装置,FAC,二氧化氯发生装置,1,1
+FAC::喷淋设施,FAC,喷淋设施,1,1
+FAC::排泥水处理构筑物,FAC,排泥水处理构筑物,1,1
+FAC::尾气排放管,FAC,尾气排放管,1,1
+FAC::自动气压释放阀,FAC,自动气压释放阀,1,1
+FAC::后续处理设施,FAC,后续处理设施,1,1
+FAC::尾气消除装置,FAC,尾气消除装置,1,1
+FAC::离心脱水机,FAC,离心脱水机,1,1
+FAC::卧式离心沉降脱水机,FAC,卧式离心沉降脱水机,1,1
+FAC::转筒式离心脱水机,FAC,转筒式离心脱水机,1,1
+SYS::全自动真空加氯系统,SYS,全自动真空加氯系统,1,1
+SYS::压力加氯系统,SYS,压力加氯系统,1,1
+FAC::水厂液氯消毒及加压站,FAC,水厂液氯消毒及加压站,1,1
+FAC::氯瓶歧管切换装置,FAC,氯瓶歧管切换装置,1,1
+FAC::吨级氯瓶,FAC,吨级氯瓶,1,1
+FAC::液氯蒸发器,FAC,液氯蒸发器,1,1
+FAC::专用蒸发器间,FAC,专用蒸发器间,1,1
+FAC::加氯机,FAC,加氯机,1,1
+FAC::水射器,FAC,水射器,1,1
+FAC::后臭氧接触池,FAC,后臭氧接触池,1,1
+FAC::接触室,FAC,接触室,1,1
+FAC::布气区,FAC,布气区,1,1
+FAC::后续反应区,FAC,后续反应区,1,1
+FAC::竖向导流隔板,FAC,竖向导流隔板,1,1
+FAC::微孔曝气装置,FAC,微孔曝气装置,1,1
+FAC::微孔曝气盘,FAC,微孔曝气盘,1,1
+FAC::曝气盘,FAC,曝气盘,1,1
+FAC::尾气收集管,FAC,尾气收集管,1,1
+FAC::脱水机房,FAC,脱水机房,1,1
+FAC::浓缩池,FAC,浓缩池,1,3
+FAC::板框压滤机,FAC,板框压滤机,1,1
+FAC::压力式膜处理工艺系统,FAC,压力式膜处理工艺系统,1,1
+FAC::水厂清水库池,FAC,水厂清水库池,1,1
+FAC::膜系统,FAC,膜系统,1,1
+FAC::出水总管,FAC,出水总管,1,1
+FAC::稳定背压的堰,FAC,稳定背压的堰,1,1
+SYS::排泥水回用系统,SYS,排泥水回用系统,1,1
+FAC::应急排放设施,FAC,应急排放设施,1,1
+FAC::水厂处理设施,FAC,水厂处理设施,1,1
+FAC::小型水厂,FAC,小型水厂,1,1
+FAC::大、中型水厂,FAC,大、中型水厂,1,1
+FAC::浮动槽排泥池,FAC,浮动槽排泥池,1,2
+FAC::浮动槽,FAC,浮动槽,1,1
+FAC::重力式浓缩池,FAC,重力式浓缩池,1,1
+FAC::北京市第九水厂,FAC,北京市第九水厂,1,2
+FAC::深圳市笔架山水厂,FAC,深圳市笔架山水厂,1,1
+FAC::固定式溢流设施,FAC,固定式溢流设施,1,1
+FAC::泵房前池,FAC,泵房前池,1,1
+FAC::出水井,FAC,出水井,1,1
+FAC::调蓄水池,FAC,调蓄水池,1,1
+FAC::水厂配水井,FAC,水厂配水井,1,1
+FAC::化学清洗池,FAC,化学清洗池,1,1
+FAC::围栏,FAC,围栏,1,1
+FAC::警示标志,FAC,警示标志,1,1
+FAC::防护设备,FAC,防护设备,1,1
+FAC::冲洗与洗眼设施,FAC,冲洗与洗眼设施,1,1
+FAC::氯,FAC,氯,1,1
+FAC::二氧化氯,FAC,二氧化氯,1,1
+FAC::消毒工艺设施,FAC,消毒工艺设施,1,1
+FAC::常规处理工艺水厂,FAC,常规处理工艺水厂,1,1
+FAC::深度处理工艺水厂,FAC,深度处理工艺水厂,1,1
+SYS::膜处理系统,SYS,膜处理系统,1,1
+FAC::进水调节池,FAC,进水调节池,1,1
+FAC::主流程排泥泵,FAC,主流程排泥泵,1,1
+FAC::脱水设备,FAC,脱水设备,1,1
+FAC::重力浓缩池,FAC,重力浓缩池,1,1
+FAC::斜板浓缩,FAC,斜板浓缩,1,1
+FAC::离心浓缩,FAC,离心浓缩,1,1
+FAC::净水厂排泥水处理设施,FAC,净水厂排泥水处理设施,1,1
+FAC::调节池,FAC,调节池,1,1
+FAC::匀质、调量调节池,FAC,匀质、调量调节池,1,1
+FAC::调量调节池,FAC,调量调节池,1,1
+FAC::扰流设施,FAC,扰流设施,1,1
+FAC::潜水搅拌器,FAC,潜水搅拌器,1,1
+FAC::沉泥取出设施,FAC,沉泥取出设施,1,1
+FAC::刮泥机,FAC,刮泥机,1,1
+FAC::泥斗,FAC,泥斗,1,1
+SYS::配水管网,SYS,配水管网,1,1
+FAC::管网泵站,FAC,管网泵站,1,1
+FAC::余氯检测仪表,FAC,余氯检测仪表,1,1
+FAC::浊度检测仪表,FAC,浊度检测仪表,1,1
+FAC::source reservoir,FAC,source reservoir,1,1
+FAC::treatment plant clearwell,FAC,treatment plant clearwell,1,1
+SYS::two-loop pipe network,SYS,two-loop pipe network,1,1
+FAC::storage tank,FAC,storage tank,1,1
+FAC::pump (link 9),FAC,pump (link 9),1,1
+FAC::tank (node 8),FAC,tank (node 8),1,1
+FAC::black canyon,FAC,black canyon,1,1
+FAC::albeni falls,FAC,albeni falls,1,1
+FAC::lookout point,FAC,lookout point,1,1
+SYS::epanet,SYS,epanet,1,1
+FAC::pipes,FAC,pipes,1,1
+FAC::nodes (pipe junctions),FAC,nodes (pipe junctions),1,1
+FAC::valves,FAC,valves,1,1
+FAC::storage tanks,FAC,storage tanks,1,1
+FAC::reservoirs,FAC,reservoirs,2,2
+FAC::canyon ferry,FAC,canyon ferry,1,1
+FAC::green peter,FAC,green peter,1,1
+FAC::usace,FAC,usace,1,4
+FAC::conventional hydro,FAC,conventional hydro,1,3
+FAC::fort peck,FAC,fort peck,1,1
+FAC::the dalles,FAC,the dalles,1,1
+FAC::green springs,FAC,green springs,1,1
+SYS::federal columbia river power system,SYS,federal columbia river power system,1,2
+DIS::bpa-4 cascade mountains,DIS,bpa-4 cascade mountains,1,1
+FAC::heart mountain reclamation conventional hydro,FAC,heart mountain reclamation conventional hydro,1,1
+FAC::big bend,FAC,big bend,1,1
+FAC::grand coulee,FAC,grand coulee,1,1
+FAC::hungry horse,FAC,hungry horse,1,1
+FAC::southwestern power administration (swpa),FAC,southwestern power administration (swpa),1,2
+SYS::continuing fund,SYS,continuing fund,1,1
+IND::palmer drought severity index,IND,palmer drought severity index,1,1
+FAC::southeastern power administration (sepa),FAC,southeastern power administration (sepa),1,2
+FAC::fort randall,FAC,fort randall,1,1
+FAC::garrison,FAC,garrison,1,1
+FAC::dworshak,FAC,dworshak,1,1
+FAC::ice harbor,FAC,ice harbor,1,1
+FAC::little goose,FAC,little goose,1,1
+FAC::lower granite,FAC,lower granite,1,1
+FAC::lower monumental,FAC,lower monumental,1,1
+FAC::chandler,FAC,chandler,1,1
+SYS::federal columbia river power system (fcrps),SYS,federal columbia river power system (fcrps),1,1
+FAC::guernsey reclamation,FAC,guernsey reclamation,1,1
+SYS::wapa-3 upper colorado,SYS,wapa-3 upper colorado,1,1
+FAC::blue mesa,FAC,blue mesa,1,1
+FAC::salt lake city,FAC,salt lake city,1,1
+FAC::reclamation,FAC,reclamation,1,1
+IND::conventional hydro,IND,conventional hydro,1,1
+FAC::davis dam,FAC,davis dam,1,1
+FAC::clarence cannon,FAC,clarence cannon,1,1
+FAC::morrow point,FAC,morrow point,1,1
+FAC::table rock,FAC,table rock,1,1
+FAC::greers ferry,FAC,greers ferry,1,1
+FAC::harry s truman,FAC,harry s truman,1,1
+FAC::federal hydropower facilities,FAC,federal hydropower facilities,1,1
+FAC::132 u.s. federal hydropower plant,FAC,132 u.s. federal hydropower plant,1,1
+SYS::four power marketing administrations,SYS,four power marketing administrations,1,1
+FAC::federal hydropower reservoirs,FAC,federal hydropower reservoirs,1,1
+FAC::run-of-river facilities,FAC,run-of-river facilities,1,1
+FAC::jones bluff,FAC,jones bluff,1,1
+FAC::sam rayburn,FAC,sam rayburn,1,1
+SYS::bpa,SYS,bpa,1,1
+SYS::wapa,SYS,wapa,1,1
+SYS::swpa,SYS,swpa,1,1
+SYS::sepa,SYS,sepa,1,1
+SYS::colorado river basin,SYS,colorado river basin,1,1
+SYS::western u.s.,SYS,western u.s.,1,1
+SYS::federal hydropower system,SYS,federal hydropower system,1,1
+FAC::western area power administration,FAC,western area power administration,1,1
+FAC::transmission lines,FAC,transmission lines,2,2
+FAC::reservoir,FAC,reservoir,1,1
+FAC::national renewable electricity lab,FAC,national renewable electricity lab,1,1
+FAC::argonne national lab,FAC,argonne national lab,1,1
+FAC::lower colorado river,FAC,lower colorado river,1,1
+SYS::dsw region,SYS,dsw region,1,1
+FAC::dale hollow,FAC,dale hollow,1,1
+"SYS::swpa-3 ouachita, red, and brazos",SYS,"swpa-3 ouachita, red, and brazos",1,1
+FAC::blakely mountain,FAC,blakely mountain,1,1
+FAC::jim woodruff,FAC,jim woodruff,1,1
+FAC::natural gas supply chain equipment,FAC,natural gas supply chain equipment,1,1
+FAC::pipelines,FAC,pipelines,2,2
+FAC::generating unit,FAC,generating unit,2,4
+"FAC::production, gathering, processing and pipeline facilities",FAC,"production, gathering, processing and pipeline facilities",1,1
+SYS::power system,SYS,power system,4,5
+FAC::infrastructure,FAC,infrastructure,1,1
+DIS::2017 hurricane harvey,DIS,2017 hurricane harvey,1,1
+DIS::extreme drought events,DIS,extreme drought events,1,1
+SYS::water supply,SYS,water supply,1,1
+SYS::hydropower generation,SYS,hydropower generation,1,1
+SYS::reservoir management,SYS,reservoir management,1,1
+FAC::345 kv transmission circuit,FAC,345 kv transmission circuit,1,2
+FAC::solar generation,FAC,solar generation,1,1
+FAC::inverters,FAC,inverters,1,1
+SYS::eastern interconnection,SYS,eastern interconnection,2,16
+FAC::yellowtail plant,FAC,yellowtail plant,1,1
+FAC::cannon,FAC,cannon,1,1
+FAC::harry s. truman,FAC,harry s. truman,1,1
+FAC::broken bow,FAC,broken bow,1,1
+SYS::pick-sloan-eastern division,SYS,pick-sloan-eastern division,1,1
+SYS::loveland area projects,SYS,loveland area projects,1,1
+SYS::swpa-2,SYS,swpa-2,1,1
+SYS::red river basin,SYS,red river basin,1,1
+FAC::ac circuit,FAC,ac circuit,1,1
+FAC::transmission elements,FAC,transmission elements,1,1
+SYS::transmission capacity (mva),SYS,transmission capacity (mva),1,1
+DIS::winter storm,DIS,winter storm,2,2
+DIS::galloping,DIS,galloping,1,1
+SYS::transmission system,SYS,transmission system,3,5
+SYS::eagle-i,SYS,eagle-i,1,1
+DIS::winter storm and tornado event,DIS,winter storm and tornado event,1,1
+SYS::ercot,SYS,ercot,4,81
+DIS::winter storm elliot,DIS,winter storm elliot,1,1
+DIS::june heatwave,DIS,june heatwave,1,1
+DIS::february cold weather event,DIS,february cold weather event,1,1
+DIS::california wildfires,DIS,california wildfires,1,1
+DIS::hurricane laura,DIS,hurricane laura,1,1
+DIS::california heatwave,DIS,california heatwave,1,1
+SYS::remedial action scheme (ras),SYS,remedial action scheme (ras),1,1
+FAC::high-voltage direct current (hvdc) facilities,FAC,high-voltage direct current (hvdc) facilities,1,1
+"SYS::independent system operator new england, inc. (iso-ne)",SYS,"independent system operator new england, inc. (iso-ne)",1,1
+SYS::new york independent system operator (nyiso),SYS,new york independent system operator (nyiso),1,1
+SYS::independent electricity system operator (ieso),SYS,independent electricity system operator (ieso),1,1
+SYS::new brunswick power system operator (nbp-so),SYS,new brunswick power system operator (nbp-so),1,1
+IND::severity risk index (sri),IND,severity risk index (sri),1,1
+IND::transmission outage severity (tos),IND,transmission outage severity (tos),1,1
+SYS::supervisory control and data acquisition (scada),SYS,supervisory control and data acquisition (scada),1,1
+FAC::138 kv transmission lines,FAC,138 kv transmission lines,1,1
+SYS::western interconnection,SYS,western interconnection,2,5
+SYS::québec interconnection,SYS,québec interconnection,1,3
+SYS::texas interconnection,SYS,texas interconnection,2,5
+DIS::wildfire events,DIS,wildfire events,1,1
+FAC::generating facilities,FAC,generating facilities,1,1
+SYS::eastern–québec interconnections,SYS,eastern–québec interconnections,1,1
+SYS::gads,SYS,gads,1,1
+IND::wefor,IND,wefor,1,1
+SYS::state estimator (se),SYS,state estimator (se),1,1
+SYS::real-time contingency analysis (rtca),SYS,real-time contingency analysis (rtca),1,1
+SYS::automatic generation control,SYS,automatic generation control,1,1
+SYS::inter-control center protocol (iccp),SYS,inter-control center protocol (iccp),1,1
+FAC::remote terminal units (rtu),FAC,remote terminal units (rtu),1,1
+SYS::bps,SYS,bps,2,4
+SYS::bas,SYS,bas,2,2
+SYS::tops,SYS,tops,2,7
+SYS::rcs,SYS,rcs,1,1
+SYS::eastern interconnection–canada and québec interconnection,SYS,eastern interconnection–canada and québec interconnection,1,1
+SYS::manitoba hydro,SYS,manitoba hydro,1,1
+SYS::saskpower,SYS,saskpower,1,1
+SYS::southwest power pool (spp),SYS,southwest power pool (spp),2,2
+SYS::midcontinent independent system operator (miso),SYS,midcontinent independent system operator (miso),1,1
+SYS::pjm,SYS,pjm,2,2
+SYS::nyiso,SYS,nyiso,1,1
+SYS::iso-ne,SYS,iso-ne,2,4
+FAC::pumped storage hydropower plant,FAC,pumped storage hydropower plant,1,1
+FAC::u.s. army corps of engineers (usace),FAC,u.s. army corps of engineers (usace),1,1
+FAC::u.s. bureau of reclamation (reclamation),FAC,u.s. bureau of reclamation (reclamation),1,1
+FAC::tennessee valley authority (tva),FAC,tennessee valley authority (tva),1,1
+FAC::international boundary and water commission (ibwc),FAC,international boundary and water commission (ibwc),1,1
+FAC::federal energy regulatory commission (ferc),FAC,federal energy regulatory commission (ferc),1,1
+SYS::power marketing administrations (pma),SYS,power marketing administrations (pma),1,1
+FAC::department of energy (doe),FAC,department of energy (doe),1,1
+FAC::bonneville power administration (bpa),FAC,bonneville power administration (bpa),1,1
+FAC::western area power administration (wapa),FAC,western area power administration (wapa),1,1
+FAC::multipurpose reservoirs,FAC,multipurpose reservoirs,1,1
+DIS::hurricane,DIS,hurricane,2,3
+DIS::tornado,DIS,tornado,1,1
+DIS::fire,DIS,fire,1,1
+DIS::winter weather,DIS,winter weather,1,1
+DIS::hurricanes,DIS,hurricanes,3,3
+SYS::eastern interconnections,SYS,eastern interconnections,2,2
+SYS::western interconnections,SYS,western interconnections,2,3
+IND::reserve margin,IND,reserve margin,2,2
+IND::loss of load,IND,loss of load,1,1
+IND::system voltage performance,IND,system voltage performance,1,1
+IND::interconnection frequency response,IND,interconnection frequency response,1,1
+IND::inertia and rate-of-change-of-frequency,IND,inertia and rate-of-change-of-frequency,1,1
+IND::under frequency load shedding,IND,under frequency load shedding,1,1
+IND::disturbance control standard failures,IND,disturbance control standard failures,1,1
+IND::interconnection reliability operating limit (irol) exceedance,IND,interconnection reliability operating limit (irol) exceedance,1,1
+IND::protection system misoperations rate,IND,protection system misoperations rate,1,1
+IND::transmission constraint mitigation,IND,transmission constraint mitigation,1,1
+IND::energy emergency alerts,IND,energy emergency alerts,1,1
+IND::automatic ac transmission outages initiated by failed protection system equipment,IND,automatic ac transmission outages initiated by failed protection system equipment,1,1
+IND::automatic ac transmission outages initiated by human error,IND,automatic ac transmission outages initiated by human error,1,1
+IND::automatic ac transmission outages initiated by failed ac substation equipment,IND,automatic ac transmission outages initiated by failed ac substation equipment,1,1
+SYS::ercot system,SYS,ercot system,2,2
+SYS::alberta's system,SYS,alberta's system,1,1
+SYS::the bc-hydro system,SYS,the bc-hydro system,1,1
+SYS::caiso,SYS,caiso,1,1
+SYS::cenace bas,SYS,cenace bas,1,1
+SYS::miso,SYS,miso,3,40
+SYS::mro-manitoba hydro,SYS,mro-manitoba hydro,1,1
+SYS::mro-saskpower,SYS,mro-saskpower,1,1
+SYS::mro-spp,SYS,mro-spp,1,1
+SYS::under-frequency load shedding (ufls),SYS,under-frequency load shedding (ufls),1,1
+IND::interconnection frequency response obligation (ifro),IND,interconnection frequency response obligation (ifro),1,1
+IND::resource loss protection criteria (rlpc),IND,resource loss protection criteria (rlpc),1,1
+IND::rate-of-change-of-frequency (rocof),IND,rate-of-change-of-frequency (rocof),1,1
+IND::m-15: automatic ac transmission outages initiated by failed ac circuit equipment,IND,m-15: automatic ac transmission outages initiated by failed ac circuit equipment,1,1
+IND::m-16: transmission element availability percentage and unavailability percentage,IND,m-16: transmission element availability percentage and unavailability percentage,1,1
+IND::m-17: transmission outage severity,IND,m-17: transmission outage severity,1,1
+SYS::natural gas,SYS,natural gas,1,1
+SYS::electric industries,SYS,electric industries,1,1
+FAC::generator,FAC,generator,3,3
+FAC::pipeline,FAC,pipeline,1,1
+FAC::gas production facilities,FAC,gas production facilities,2,2
+SYS::balancing areas,SYS,balancing areas,1,1
+SYS::interconnected electric–gas energy delivery system,SYS,interconnected electric–gas energy delivery system,1,1
+DIS::extreme cold weather,DIS,extreme cold weather,1,1
+DIS::winter storm elliott,DIS,winter storm elliott,1,2
+IND::electrical energy deficiencies,IND,electrical energy deficiencies,1,1
+IND::load shedding,IND,load shedding,1,1
+SYS::bes,SYS,bes,2,12
+IND::severity risk index,IND,severity risk index,1,1
+DIS::hurricane helene,DIS,hurricane helene,1,2
+SYS::caiso battery energy storage system (bess),SYS,caiso battery energy storage system (bess),1,1
+FAC::694 mw natural gas unit,FAC,694 mw natural gas unit,1,1
+FAC::124 mw bess,FAC,124 mw bess,1,1
+FAC::220 kv bus,FAC,220 kv bus,1,1
+FAC::circuit breaker,FAC,circuit breaker,1,1
+FAC::hydro-québec,FAC,hydro-québec,1,1
+SYS::provincial power grid,SYS,provincial power grid,1,1
+FAC::transmission power line,FAC,transmission power line,1,1
+FAC::protection system,FAC,protection system,1,1
+FAC::critical generating and transmission facilities,FAC,critical generating and transmission facilities,1,1
+DIS::québec wildfires,DIS,québec wildfires,1,1
+DIS::load-shedding,DIS,load-shedding,1,1
+SYS::electric grid,SYS,electric grid,1,1
+IND::performance indicators,IND,performance indicators,1,1
+FAC::natural gas storage,FAC,natural gas storage,1,1
+FAC::electric generators,FAC,electric generators,2,2
+FAC::electric energy storage,FAC,electric energy storage,1,1
+FAC::natural gas wellhead,FAC,natural gas wellhead,1,1
+FAC::gathering,FAC,gathering,1,1
+FAC::processing,FAC,processing,1,1
+FAC::transportation infrastructure,FAC,transportation infrastructure,1,1
+SYS::6 ghz spectrum,SYS,6 ghz spectrum,1,1
+SYS::bps communications,SYS,bps communications,1,1
+SYS::6 ghz microwave link,SYS,6 ghz microwave link,1,1
+SYS::power generation,SYS,power generation,1,1
+SYS::transmission,SYS,transmission,2,2
+SYS::distribution assets,SYS,distribution assets,1,1
+SYS::automated tools and system,SYS,automated tools and system,1,1
+FAC::modern relays,FAC,modern relays,1,1
+FAC::tripping circuits,FAC,tripping circuits,1,1
+FAC::ibrs,FAC,ibrs,1,1
+SYS::generation,SYS,generation,1,1
+SYS::distribution,SYS,distribution,1,1
+IND::loss of load probability (lolp),IND,loss of load probability (lolp),1,2
+IND::capacity outage probability table (copt),IND,capacity outage probability table (copt),1,2
+IND::forced outage rates (for),IND,forced outage rates (for),1,1
+DIS::terrorist incident,DIS,terrorist incident,1,1
+DIS::new madrid seismic zone,DIS,new madrid seismic zone,1,1
+DIS::new madrid seismic zone (nmsz),DIS,new madrid seismic zone (nmsz),1,1
+SYS::distribution system,SYS,distribution system,1,1
+FAC::transmission element,FAC,transmission element,1,1
+FAC::transmission equipment,FAC,transmission equipment,1,1
+DIS::winter storms gerri and heather,DIS,winter storms gerri and heather,1,1
+DIS::category 4 hurricanes,DIS,category 4 hurricanes,1,1
+FAC::nerc,FAC,nerc,1,1
+IND::unserved energy,IND,unserved energy,1,1
+DIS::load shedding,DIS,load shedding,1,1
+DIS::brownouts,DIS,brownouts,1,1
+DIS::blackouts,DIS,blackouts,1,1
+IND::outage costs,IND,outage costs,1,1
+FAC::circuit breakers,FAC,circuit breakers,1,1
+IND::system average interruption frequency index,IND,system average interruption frequency index,1,1
+IND::system average interruption duration index,IND,system average interruption duration index,2,2
+IND::customer average interruption duration index,IND,customer average interruption duration index,1,1
+IND::average service availability index,IND,average service availability index,1,1
+SYS::ieee 118 bus test case,SYS,ieee 118 bus test case,1,2
+SYS::electricity grid,SYS,electricity grid,2,2
+DIS::category 2 hurricane,DIS,category 2 hurricane,1,1
+FAC::industrial facilities,FAC,industrial facilities,1,1
+SYS::security-constrained unit commitment model,SYS,security-constrained unit commitment model,1,1
+SYS::dc optimal power flow model,SYS,dc optimal power flow model,1,1
+SYS::mixed-integer linear optimization model,SYS,mixed-integer linear optimization model,1,1
+IND::capacity unavailable to serve load,IND,capacity unavailable to serve load,1,1
+IND::increase in cost of operation,IND,increase in cost of operation,1,1
+IND::decrease in labor hours by the public,IND,decrease in labor hours by the public,1,1
+IND::unavailable supply,IND,unavailable supply,1,1
+IND::increase in operation cost,IND,increase in operation cost,1,1
+IND::decrease in labor hours,IND,decrease in labor hours,1,1
+SYS::physical grid,SYS,physical grid,1,1
+SYS::economics of grid operations,SYS,economics of grid operations,1,1
+SYS::118 bus test case,SYS,118 bus test case,1,1
+FAC::line,FAC,line,1,1
+FAC::11 affected generators,FAC,11 affected generators,1,1
+FAC::high-capacity lines,FAC,high-capacity lines,1,1
+SYS::southern california natural gas infrastructure,SYS,southern california natural gas infrastructure,1,1
+FAC::natural gas storage facility,FAC,natural gas storage facility,1,1
+DIS::san andreas fault,DIS,san andreas fault,1,2
+IND::saidi,IND,saidi,1,3
+IND::saifi,IND,saifi,1,2
+FAC::battery energy storage system,FAC,battery energy storage system,1,1
+FAC::bess installations,FAC,bess installations,1,1
+IND::reliability standard bal-001-tre-2 bess,IND,reliability standard bal-001-tre-2 bess,1,1
+IND::frequency regulation services,IND,frequency regulation services,1,1
+IND::responsive reserve services,IND,responsive reserve services,1,1
+IND::fast frequency response,IND,fast frequency response,1,1
+IND::contingency reserve services,IND,contingency reserve services,1,1
+IND::non-spinning reserves,IND,non-spinning reserves,1,1
+IND::under-frequency load shedding,IND,under-frequency load shedding,1,1
+IND::lolp,IND,lolp,1,1
+IND::loss of load expectation (lole),IND,loss of load expectation (lole),1,1
+IND::lole,IND,lole,1,1
+IND::expected unserved energy (eue),IND,expected unserved energy (eue),1,1
+IND::loss of energy expectation (loee),IND,loss of energy expectation (loee),1,1
+IND::eue,IND,eue,1,1
+IND::effective load carrying capability (elcc),IND,effective load carrying capability (elcc),1,1
+IND::elcc,IND,elcc,1,1
+IND::forced outage rates (fors),IND,forced outage rates (fors),1,1
+IND::copt,IND,copt,1,1
+FAC::wind plant,FAC,wind plant,1,1
+FAC::critical substations,FAC,critical substations,1,1
+FAC::critical feeders,FAC,critical feeders,1,1
+FAC::aliso canyon storage facility,FAC,aliso canyon storage facility,1,1
+SYS::natural gas infrastructure,SYS,natural gas infrastructure,2,4
+DIS::natural gas fuel shortages,DIS,natural gas fuel shortages,1,1
+FAC::generator owners,FAC,generator owners,1,1
+FAC::transmission operators,FAC,transmission operators,1,1
+FAC::transmission operator,FAC,transmission operator,1,1
+FAC::regional reliability organizations,FAC,regional reliability organizations,1,1
+FAC::system operators,FAC,system operators,1,1
+FAC::bulk electric system element,FAC,bulk electric system element,1,1
+IND::n-1 planning,IND,n-1 planning,1,1
+DIS::loss of a single bulk electric system element,DIS,loss of a single bulk electric system element,1,1
+DIS::loss of two or more bulk electric system elements,DIS,loss of two or more bulk electric system elements,1,1
+DIS::extreme conditions,DIS,extreme conditions,1,1
+SYS::nuclear fleet,SYS,nuclear fleet,1,2
+FAC::natural gas plant,FAC,natural gas plant,1,4
+FAC::coal plant,FAC,coal plant,2,3
+FAC::concentrating solar power plant,FAC,concentrating solar power plant,1,1
+FAC::wind farms,FAC,wind farms,1,1
+FAC::catawba rivers,FAC,catawba rivers,1,1
+FAC::seneca rivers,FAC,seneca rivers,1,1
+FAC::nuclear power plant,FAC,nuclear power plant,1,2
+FAC::oil-fired power plant,FAC,oil-fired power plant,1,1
+FAC::four damaged pipelines,FAC,four damaged pipelines,1,1
+SYS::network model,SYS,network model,1,1
+SYS::consequence model,SYS,consequence model,1,1
+SYS::repair model,SYS,repair model,1,1
+DIS::scenario earthquake,DIS,scenario earthquake,1,1
+IND::resilience metric,IND,resilience metric,1,1
+IND::added fuel cost,IND,added fuel cost,1,1
+IND::performance indicator,IND,performance indicator,1,1
+FAC::distribution terminal,FAC,distribution terminal,1,1
+FAC::browns ferry nuclear plant,FAC,browns ferry nuclear plant,1,2
+SYS::lower colorado river administration,SYS,lower colorado river administration,1,1
+FAC::coal-fired plant,FAC,coal-fired plant,1,1
+FAC::water-cooled coal and natural gas power plant,FAC,water-cooled coal and natural gas power plant,1,1
+FAC::photovoltaic panels,FAC,photovoltaic panels,1,2
+FAC::natural gas combined-cycle plant,FAC,natural gas combined-cycle plant,1,1
+FAC::btm solar pv + storage generator,FAC,btm solar pv + storage generator,1,1
+FAC::btm battery storage system (no solar pv),FAC,btm battery storage system (no solar pv),1,1
+FAC::btm natural gas generation,FAC,btm natural gas generation,1,1
+FAC::btm diesel generation,FAC,btm diesel generation,1,1
+FAC::btm propane generation,FAC,btm propane generation,1,1
+IND::caidi,IND,caidi,1,1
+IND::caifi,IND,caifi,1,1
+FAC::harrington station,FAC,harrington station,1,1
+FAC::plant yates,FAC,plant yates,1,1
+IND::tmed,IND,tmed,1,1
+DIS::hurricane maria,DIS,hurricane maria,1,1
+DIS::terrorist attack,DIS,terrorist attack,1,1
+DIS::electromagnetic pulse event,DIS,electromagnetic pulse event,1,1
+DIS::geomagnetic disturbance,DIS,geomagnetic disturbance,1,1
+DIS::earthquakes,DIS,earthquakes,1,1
+DIS::major storms,DIS,major storms,1,1
+DIS::cyberattacks,DIS,cyberattacks,1,1
+FAC::turbines,FAC,turbines,1,3
+FAC::once-through cooling system,FAC,once-through cooling system,1,1
+FAC::recirculating system,FAC,recirculating system,1,1
+SYS::water system,SYS,water system,1,1
+FAC::condenser,FAC,condenser,1,1
+FAC::cooling tower,FAC,cooling tower,1,1
+FAC::gas plant,FAC,gas plant,1,2
+FAC::29 coal plant,FAC,29 coal plant,1,1
+FAC::161 natural gas plant,FAC,161 natural gas plant,1,1
+FAC::381 freshwater plant,FAC,381 freshwater plant,1,1
+FAC::lake lanier,FAC,lake lanier,1,1
+FAC::chattahoochee river,FAC,chattahoochee river,1,1
+FAC::joseph m. farley nuclear power plant,FAC,joseph m. farley nuclear power plant,1,1
+FAC::herbert scholz coal-fired power plant,FAC,herbert scholz coal-fired power plant,1,1
+IND::southern company,IND,southern company,1,1
+FAC::palo verde nuclear power station,FAC,palo verde nuclear power station,1,1
+FAC::laramie river station,FAC,laramie river station,1,1
+FAC::grayrocks reservoir,FAC,grayrocks reservoir,1,1
+FAC::high plains aquifer,FAC,high plains aquifer,1,1
+FAC::wheatland irrigation district,FAC,wheatland irrigation district,1,1
+FAC::prairie island nuclear plant,FAC,prairie island nuclear plant,1,1
+FAC::quad cities reactors,FAC,quad cities reactors,1,1
+FAC::dresden nuclear plant,FAC,dresden nuclear plant,1,1
+FAC::monticello nuclear plant,FAC,monticello nuclear plant,1,1
+DIS::drought,DIS,drought,1,2
+DIS::heat wave,DIS,heat wave,1,2
+DIS::rolling blackouts,DIS,rolling blackouts,1,1
+FAC::g.g. allen coal-fired plant,FAC,g.g. allen coal-fired plant,1,1
+FAC::riverbend coal-fired plant,FAC,riverbend coal-fired plant,1,1
+FAC::mcguire nuclear station,FAC,mcguire nuclear station,1,1
+FAC::luminant plant,FAC,luminant plant,1,1
+IND::power generation,IND,power generation,1,1
+DIS::power cuts,DIS,power cuts,1,1
+FAC::prairie island plant,FAC,prairie island plant,1,1
+FAC::mississippi river,FAC,mississippi river,1,1
+FAC::indian point nuclear plant,FAC,indian point nuclear plant,1,1
+FAC::hudson river,FAC,hudson river,1,1
+FAC::g.g. allen coal plant,FAC,g.g. allen coal plant,1,1
+FAC::riverbend coal plant,FAC,riverbend coal plant,1,1
+FAC::catawba river,FAC,catawba river,1,1
+FAC::mcguire nuclear plant,FAC,mcguire nuclear plant,1,1
+FAC::tennessee river,FAC,tennessee river,1,1
+FAC::niagara falls,FAC,niagara falls,1,1
+FAC::las vegas,FAC,las vegas,1,1
+FAC::tucson,FAC,tucson,1,1
+FAC::apache generating station,FAC,apache generating station,1,1
+"FAC::storey county, nv",FAC,"storey county, nv",1,1
+"FAC::apache counties, az",FAC,"apache counties, az",1,1
+"FAC::navajo counties, az",FAC,"navajo counties, az",1,1
+FAC::southwest,FAC,southwest,1,1
+FAC::texas,FAC,texas,1,1
+FAC::u.s. power plant,FAC,u.s. power plant,1,1
+FAC::recirculating cooling system,FAC,recirculating cooling system,1,1
+FAC::water pumping station,FAC,water pumping station,1,1
+SYS::midcontinent independent system operator (miso) south,SYS,midcontinent independent system operator (miso) south,1,1
+SYS::ercot interconnection,SYS,ercot interconnection,1,5
+SYS::spp,SYS,spp,2,51
+SYS::miso south,SYS,miso south,2,25
+"SYS::pjm interconnection, llc",SYS,"pjm interconnection, llc",1,1
+FAC::plant washington,FAC,plant washington,1,1
+FAC::seneca river,FAC,seneca river,1,1
+FAC::pamunkey river,FAC,pamunkey river,1,1
+SYS::upper oconee river basin,SYS,upper oconee river basin,1,1
+FAC::dan river,FAC,dan river,1,1
+FAC::big cypress,FAC,big cypress,1,1
+FAC::sabine river,FAC,sabine river,1,1
+FAC::colorado river,FAC,colorado river,1,1
+SYS::bitter river basin,SYS,bitter river basin,1,1
+DIS::manual firm load shed,DIS,manual firm load shed,1,1
+DIS::generating unit outages,DIS,generating unit outages,1,1
+DIS::natural gas facility outages,DIS,natural gas facility outages,1,1
+DIS::emergency power grid conditions,DIS,emergency power grid conditions,1,1
+SYS::qualified scheduling entities (qses),SYS,qualified scheduling entities (qses),1,1
+FAC::natural gas wellheads,FAC,natural gas wellheads,1,3
+FAC::natural gas gathering and processing facilities,FAC,natural gas gathering and processing facilities,1,1
+FAC::natural gas-fired generating units,FAC,natural gas-fired generating units,1,15
+FAC::wind turbine,FAC,wind turbine,1,2
+SYS::spp ba,SYS,spp ba,1,2
+SYS::southern star gas,SYS,southern star gas,1,1
+SYS::miso baa,SYS,miso baa,1,1
+SYS::pcs,SYS,pcs,1,1
+SYS::rto/iso,SYS,rto/iso,1,1
+SYS::nerc,SYS,nerc,1,3
+SYS::north american bes,SYS,north american bes,1,1
+FAC::100 mw wind generation facility,FAC,100 mw wind generation facility,1,1
+IND::natural gas fuel issues,IND,natural gas fuel issues,1,1
+IND::firm load shed,IND,firm load shed,1,1
+DIS::eea 3,DIS,eea 3,1,1
+DIS::polar vortex,DIS,polar vortex,1,1
+SYS::qses,SYS,qses,1,2
+SYS::tos,SYS,tos,1,3
+FAC::generating units,FAC,generating units,2,12
+FAC::dc ties,FAC,dc ties,1,2
+FAC::wind generation,FAC,wind generation,1,1
+SYS::local resource zone,SYS,local resource zone,1,1
+FAC::wind fleet,FAC,wind fleet,1,1
+FAC::coastal wind resources,FAC,coastal wind resources,1,1
+FAC::panhandle wind resources,FAC,panhandle wind resources,1,1
+FAC::planned coastal wind,FAC,planned coastal wind,1,1
+FAC::planned other wind,FAC,planned other wind,1,1
+DIS::2021 texas electric grid blackouts,DIS,2021 texas electric grid blackouts,1,1
+FAC::thermoelectric power plant,FAC,thermoelectric power plant,1,1
+FAC::coal,FAC,coal,1,1
+FAC::brayton point power station,FAC,brayton point power station,1,1
+FAC::cooling ponds,FAC,cooling ponds,1,1
+FAC::intake structures,FAC,intake structures,1,1
+FAC::dry-cooled plant,FAC,dry-cooled plant,1,1
+FAC::hybrid cooling system,FAC,hybrid cooling system,1,1
+SYS::recirculating cooling system,SYS,recirculating cooling system,1,1
+SYS::once-through cooling system,SYS,once-through cooling system,1,1
+SYS::miso south region,SYS,miso south region,1,1
+FAC::natural gas infrastructure,FAC,natural gas infrastructure,1,5
+FAC::water facilities,FAC,water facilities,1,1
+SYS::reliability communication tool (rcomm),SYS,reliability communication tool (rcomm),1,1
+SYS::dps,SYS,dps,1,2
+SYS::lbas,SYS,lbas,1,1
+SYS::gos,SYS,gos,1,1
+SYS::gops,SYS,gops,1,2
+SYS::spp rc,SYS,spp rc,1,2
+FAC::ufls relays,FAC,ufls relays,1,2
+SYS::distribution provider-dsp-connected load,SYS,distribution provider-dsp-connected load,1,1
+SYS::transmission-level customer load,SYS,transmission-level customer load,1,1
+FAC::automatic underfrequency relays,FAC,automatic underfrequency relays,1,1
+SYS::ercot region,SYS,ercot region,1,1
+SYS::load serving entity,SYS,load serving entity,1,1
+FAC::generator underfrequency relays,FAC,generator underfrequency relays,1,4
+SYS::nerc reliability standard prc-024-2,SYS,nerc reliability standard prc-024-2,1,2
+SYS::ercot nodal protocols,SYS,ercot nodal protocols,1,1
+FAC::natural gas facility,FAC,natural gas facility,1,2
+SYS::power grid,SYS,power grid,1,2
+SYS::el paso electric,SYS,el paso electric,1,1
+SYS::salt river project,SYS,salt river project,1,1
+SYS::texas reliability entity,SYS,texas reliability entity,1,1
+SYS::ferc,SYS,ferc,1,1
+FAC::browns ferry nuclear power station,FAC,browns ferry nuclear power station,1,1
+FAC::plant harllee branch coal-fired power station,FAC,plant harllee branch coal-fired power station,1,1
+FAC::oyster creek nuclear generating station,FAC,oyster creek nuclear generating station,1,1
+SYS::tennessee valley authority,SYS,tennessee valley authority,1,1
+SYS::georgia power,SYS,georgia power,1,1
+FAC::wind units,FAC,wind units,1,1
+FAC::solar units,FAC,solar units,1,1
+FAC::natural gas-fired units,FAC,natural gas-fired units,1,1
+FAC::emergency response team,FAC,emergency response team,1,1
+FAC::nuclear unit,FAC,nuclear unit,1,3
+FAC::natural gas-fired generating unit,FAC,natural gas-fired generating unit,1,5
+FAC::transmission line,FAC,transmission line,1,3
+SYS::outage coordination group,SYS,outage coordination group,1,1
+SYS::ercot outage coordination staff,SYS,ercot outage coordination staff,1,1
+SYS::transmission entities,SYS,transmission entities,1,1
+DIS::transmission outages,DIS,transmission outages,1,1
+DIS::planned outages,DIS,planned outages,1,1
+DIS::unplanned outages,DIS,unplanned outages,1,1
+SYS::natural gas supply trading,SYS,natural gas supply trading,1,1
+SYS::pipeline transportation nominations,SYS,pipeline transportation nominations,1,1
+FAC::production facilities,FAC,production facilities,1,1
+FAC::saltwater disposal wells,FAC,saltwater disposal wells,1,2
+FAC::water transfer system,FAC,water transfer system,1,1
+SYS::water gathering system,SYS,water gathering system,1,1
+FAC::dual-fuel units,FAC,dual-fuel units,1,1
+FAC::condensate system,FAC,condensate system,1,1
+FAC::portable generators,FAC,portable generators,1,1
+FAC::lube oil cooling water pump,FAC,lube oil cooling water pump,1,1
+FAC::inlet air chiller coils,FAC,inlet air chiller coils,1,1
+FAC::demineralized water tanks,FAC,demineralized water tanks,1,1
+FAC::black start diesel units,FAC,black start diesel units,1,1
+FAC::critical control valves,FAC,critical control valves,1,1
+FAC::fuel and storage tanks,FAC,fuel and storage tanks,1,1
+FAC::coal mills,FAC,coal mills,1,1
+FAC::auxiliary boilers,FAC,auxiliary boilers,1,1
+FAC::wind turbine generators,FAC,wind turbine generators,1,1
+SYS::electric and natural gas infrastructure,SYS,electric and natural gas infrastructure,1,1
+FAC::enable,FAC,enable,1,1
+FAC::mississippi river transmission,FAC,mississippi river transmission,1,1
+FAC::texas eastern transmission,FAC,texas eastern transmission,1,1
+FAC::atmos-pipeline texas,FAC,atmos-pipeline texas,1,2
+FAC::southern star,FAC,southern star,1,2
+SYS::ercot outage scheduler,SYS,ercot outage scheduler,1,1
+FAC::power lines,FAC,power lines,1,1
+FAC::gathering and processing facilities,FAC,gathering and processing facilities,1,1
+SYS::texas energy and ancillary services markets,SYS,texas energy and ancillary services markets,1,1
+FAC::natural gas-fired generators,FAC,natural gas-fired generators,1,3
+FAC::key delivery station,FAC,key delivery station,1,1
+FAC::compressor station,FAC,compressor station,1,3
+FAC::storage fields,FAC,storage fields,1,1
+FAC::emergency generators,FAC,emergency generators,1,1
+FAC::meter station,FAC,meter station,1,3
+SYS::reliability coordinator information system (rcis),SYS,reliability coordinator information system (rcis),1,1
+SYS::interchange distribution calculator (idc),SYS,interchange distribution calculator (idc),1,1
+FAC::switchable generating units,FAC,switchable generating units,1,1
+FAC::wind generating units,FAC,wind generating units,1,3
+FAC::frozen equipment,FAC,frozen equipment,1,1
+DIS::wind generation outages,DIS,wind generation outages,1,1
+SYS::southern spp,SYS,southern spp,1,1
+FAC::41 wind facilities,FAC,41 wind facilities,1,1
+FAC::four wind facilities,FAC,four wind facilities,1,1
+SYS::generator fuel and emissions surveys,SYS,generator fuel and emissions surveys,1,1
+SYS::op-21,SYS,op-21,1,1
+FAC::tops'local control centers (lccs),FAC,tops'local control centers (lccs),1,1
+SYS::interstate natural gas pipeline system,SYS,interstate natural gas pipeline system,1,1
+SYS::electrical transmission or distribution circuits,SYS,electrical transmission or distribution circuits,1,1
+SYS::natural gas critical infrastructure survey,SYS,natural gas critical infrastructure survey,1,1
+FAC::lng facilities,FAC,lng facilities,1,1
+FAC::new england's lccs,FAC,new england's lccs,1,1
+IND::dual-fuel resources,IND,dual-fuel resources,1,1
+FAC::wind generating unit,FAC,wind generating unit,1,1
+FAC::natural gas production,FAC,natural gas production,1,2
+FAC::heat tracing equipment,FAC,heat tracing equipment,1,1
+FAC::thermal insulation,FAC,thermal insulation,1,1
+FAC::wind breaks,FAC,wind breaks,1,1
+FAC::enclosures,FAC,enclosures,1,1
+FAC::gas production and transmission facilities,FAC,gas production and transmission facilities,1,1
+FAC::natural gas units,FAC,natural gas units,1,1
+DIS::february 2021 cold weather outages,DIS,february 2021 cold weather outages,1,3
+DIS::january 2014 polar vortex event,DIS,january 2014 polar vortex event,1,1
+SYS::natural gas supply,SYS,natural gas supply,1,1
+SYS::gut,SYS,gut,1,1
+FAC::regional liquid natural gas (lng) facilities,FAC,regional liquid natural gas (lng) facilities,1,1
+FAC::lng tankers,FAC,lng tankers,1,1
+SYS::marine traffic website,SYS,marine traffic website,1,1
+SYS::iso-ne's generation fleet,SYS,iso-ne's generation fleet,1,1
+"SYS::operating procedure no. 21 – operational surveys, energy forecasting & reporting and actions during an energy emergency (op-21)",SYS,"operating procedure no. 21 – operational surveys, energy forecasting & reporting and actions during an energy emergency (op-21)",1,1
+SYS::generator winter readiness survey,SYS,generator winter readiness survey,1,1
+IND::energy alerts,IND,energy alerts,1,1
+DIS::energy emergencies,DIS,energy emergencies,1,1
+FAC::natural gas infrastructure facilities,FAC,natural gas infrastructure facilities,1,1
+FAC::intrastate and interstate pipelines,FAC,intrastate and interstate pipelines,1,1
+FAC::wellhead,FAC,wellhead,1,1
+FAC::gathering facilities,FAC,gathering facilities,1,2
+FAC::processing facilities,FAC,processing facilities,1,2
+SYS::ercot ba,SYS,ercot ba,1,4
+FAC::gulf south gas pipeline,FAC,gulf south gas pipeline,1,1
+SYS::miso's transmission system,SYS,miso's transmission system,1,2
+FAC::fort worth basin,FAC,fort worth basin,1,1
+FAC::gulf coast basin,FAC,gulf coast basin,1,1
+FAC::anadarko basin,FAC,anadarko basin,1,1
+FAC::permian basin,FAC,permian basin,1,1
+FAC::eagle ford,FAC,eagle ford,1,1
+FAC::haynesville basin,FAC,haynesville basin,1,1
+DIS::natural gas fuel supply issues,DIS,natural gas fuel supply issues,1,3
+DIS::blade icing,DIS,blade icing,1,2
+DIS::extreme cold temperatures,DIS,extreme cold temperatures,1,1
+DIS::freezing rain,DIS,freezing rain,1,1
+FAC::southern star central gas pipeline,FAC,southern star central gas pipeline,1,1
+FAC::go/gop in spp,FAC,go/gop in spp,1,1
+DIS::cold weather outages,DIS,cold weather outages,1,3
+DIS::generation outages,DIS,generation outages,1,1
+DIS::freezing issues,DIS,freezing issues,1,1
+IND::eea,IND,eea,1,1
+IND::physical responsive capability,IND,physical responsive capability,1,2
+FAC::natural gas production facilities,FAC,natural gas production facilities,1,3
+FAC::interstate and two intrastate pipelines,FAC,interstate and two intrastate pipelines,1,1
+FAC::spp's ac tie-lines,FAC,spp's ac tie-lines,1,1
+SYS::miso transmission grid,SYS,miso transmission grid,1,1
+DIS::severe cold weather conditions,DIS,severe cold weather conditions,1,1
+SYS::ercot system operators,SYS,ercot system operators,1,1
+SYS::automatic generation control (agc) system,SYS,automatic generation control (agc) system,1,1
+FAC::dc converter station,FAC,dc converter station,1,1
+SYS::agc system,SYS,agc system,1,2
+SYS::ercot footprint,SYS,ercot footprint,1,1
+SYS::spp footprint,SYS,spp footprint,1,2
+SYS::miso south footprint,SYS,miso south footprint,1,1
+DIS::dallas,DIS,dallas,1,1
+FAC::345kv transmission facility,FAC,345kv transmission facility,1,1
+SYS::puct,SYS,puct,1,7
+SYS::entergy ar & ms,SYS,entergy ar & ms,1,1
+FAC::protective relays,FAC,protective relays,1,1
+FAC::demand-side load resources,FAC,demand-side load resources,1,1
+SYS::nerc reliability standards,SYS,nerc reliability standards,1,1
+IND::eea 3,IND,eea 3,1,1
+SYS::ers-30,SYS,ers-30,1,1
+SYS::ers-10,SYS,ers-10,1,1
+IND::eea level 1,IND,eea level 1,1,1
+IND::eea level 2,IND,eea level 2,1,1
+DIS::cold-weather-induced generating unit outages,DIS,cold-weather-induced generating unit outages,1,1
+FAC::500 kv line,FAC,500 kv line,1,1
+FAC::230 kv transmission lines,FAC,230 kv transmission lines,1,1
+FAC::storage facilities,FAC,storage facilities,1,2
+FAC::backup generators,FAC,backup generators,1,2
+FAC::batteries,FAC,batteries,1,2
+FAC::one compressor station,FAC,one compressor station,1,1
+FAC::storage facility,FAC,storage facility,1,1
+FAC::two compressor station,FAC,two compressor station,1,1
+FAC::glycol dehydration unit,FAC,glycol dehydration unit,1,1
+FAC::115 kv circuit,FAC,115 kv circuit,1,1
+DIS::firm load shed,DIS,firm load shed,1,2
+FAC::five generating units,FAC,five generating units,1,1
+FAC::five more generating units,FAC,five more generating units,1,1
+FAC::one unit,FAC,one unit,1,1
+FAC::another 41 mw,FAC,another 41 mw,1,1
+FAC::a generating unit,FAC,a generating unit,1,1
+DIS::local transmission emergency (lte),DIS,local transmission emergency (lte),1,1
+FAC::miso's transmission system,FAC,miso's transmission system,1,1
+SYS::miso ba (miso south),SYS,miso ba (miso south),1,1
+FAC::underfrequency relays,FAC,underfrequency relays,1,2
+SYS::louisiana,SYS,louisiana,1,1
+DIS::ice storm damage,DIS,ice storm damage,1,1
+FAC::power plant instrumentation,FAC,power plant instrumentation,1,1
+FAC::transmitters,FAC,transmitters,2,3
+FAC::sensing lines,FAC,sensing lines,2,3
+FAC::transducer,FAC,transducer,1,1
+FAC::plant's control system,FAC,plant's control system,1,1
+SYS::generating unit's system,SYS,generating unit's system,1,1
+SYS::miso rc,SYS,miso rc,1,1
+FAC::345kv transmission line,FAC,345kv transmission line,1,1
+SYS::tva,SYS,tva,1,1
+SYS::top,SYS,top,1,1
+DIS::eea 2,DIS,eea 2,1,1
+FAC::natural gas processing facilities,FAC,natural gas processing facilities,1,1
+FAC::open-frame generating units,FAC,open-frame generating units,1,2
+FAC::natural gas production infrastructure,FAC,natural gas production infrastructure,1,1
+FAC::coal generating unit,FAC,coal generating unit,1,1
+FAC::bes generating units,FAC,bes generating units,1,2
+FAC::natural gas production and processing facilities,FAC,natural gas production and processing facilities,1,3
+SYS::primary frequency response,SYS,primary frequency response,1,1
+SYS::pfr,SYS,pfr,1,1
+SYS::automatic generator governor response,SYS,automatic generator governor response,1,1
+SYS::load response,SYS,load response,1,1
+SYS::balancing authority,SYS,balancing authority,1,1
+SYS::demand response,SYS,demand response,1,1
+FAC::nuclear-powered unit,FAC,nuclear-powered unit,1,1
+SYS::automatic underfrequency load shedding,SYS,automatic underfrequency load shedding,1,1
+SYS::ufls,SYS,ufls,1,2
+DIS::wind turbine blade icing,DIS,wind turbine blade icing,1,1
+DIS::frozen transmitters,DIS,frozen transmitters,1,1
+DIS::frozen sensing lines,DIS,frozen sensing lines,1,1
+DIS::frozen instrumentation,DIS,frozen instrumentation,1,1
+DIS::frozen valves,DIS,frozen valves,1,1
+DIS::frozen inlet air system,DIS,frozen inlet air system,1,1
+FAC::932 mw coal generating unit,FAC,932 mw coal generating unit,1,1
+FAC::511 mw natural gas-fired generating unit,FAC,511 mw natural gas-fired generating unit,1,1
+FAC::568 mw natural gas-fired generating unit,FAC,568 mw natural gas-fired generating unit,1,1
+"FAC::1,000 mw natural gas-fired generating unit",FAC,"1,000 mw natural gas-fired generating unit",1,1
+FAC::899 mw natural gas-fired generating unit,FAC,899 mw natural gas-fired generating unit,1,1
+FAC::165 mw natural gas-fired unit,FAC,165 mw natural gas-fired unit,1,1
+FAC::94 mw wind generating unit,FAC,94 mw wind generating unit,1,1
+FAC::230 mw wind generating facility,FAC,230 mw wind generating facility,1,1
+FAC::enclosed generating units,FAC,enclosed generating units,1,1
+FAC::low-pressure natural gas lines,FAC,low-pressure natural gas lines,1,1
+SYS::the commission,SYS,the commission,1,1
+SYS::naruc,SYS,naruc,1,1
+FAC::262 mw natural gas-fired generating unit,FAC,262 mw natural gas-fired generating unit,1,1
+FAC::749 mw natural gas-fired generating unit,FAC,749 mw natural gas-fired generating unit,1,1
+FAC::two heat recovery steam generator units,FAC,two heat recovery steam generator units,1,1
+FAC::22 mw natural gas-fired generating unit,FAC,22 mw natural gas-fired generating unit,1,1
+FAC::natural gas-fired unit,FAC,natural gas-fired unit,1,1
+FAC::551 mw natural gas-fired generating unit,FAC,551 mw natural gas-fired generating unit,1,1
+FAC::heat recovery steam generator boiler piping system,FAC,heat recovery steam generator boiler piping system,1,1
+FAC::350 mw natural gas-fired generating unit,FAC,350 mw natural gas-fired generating unit,1,1
+FAC::makeup water micro-filtration system,FAC,makeup water micro-filtration system,1,1
+SYS::circulating water system,SYS,circulating water system,1,1
+SYS::condensate and boiler feedwater system,SYS,condensate and boiler feedwater system,1,1
+FAC::natural gas compressor station,FAC,natural gas compressor station,1,1
+FAC::gas control center,FAC,gas control center,1,1
+SYS::rrc,SYS,rrc,1,3
+FAC::400 mw wind generating facility,FAC,400 mw wind generating facility,1,1
+FAC::230 mw wind farm,FAC,230 mw wind farm,1,1
+FAC::32 wind generating units,FAC,32 wind generating units,1,1
+FAC::325 mw natural gas-fired generating unit,FAC,325 mw natural gas-fired generating unit,1,1
+FAC::268 mw gas-fired turbine,FAC,268 mw gas-fired turbine,1,1
+FAC::500 mw coal unit,FAC,500 mw coal unit,1,1
+FAC::reheat attemperation system,FAC,reheat attemperation system,1,1
+FAC::emissions system,FAC,emissions system,1,1
+FAC::feedwater system,FAC,feedwater system,1,1
+FAC::control air system,FAC,control air system,1,1
+FAC::lubricating oil system,FAC,lubricating oil system,1,1
+FAC::forced draft fan,FAC,forced draft fan,1,1
+FAC::compressor,FAC,compressor,1,1
+FAC::inlet filters,FAC,inlet filters,1,1
+FAC::remote-controlled distribution circuit load interrupting devices,FAC,remote-controlled distribution circuit load interrupting devices,1,1
+FAC::distribution line load break devices,FAC,distribution line load break devices,1,1
+SYS::advanced metering infrastructure,SYS,advanced metering infrastructure,1,1
+SYS::ercot ba system,SYS,ercot ba system,1,1
+FAC::metering station,FAC,metering station,1,1
+FAC::ufls circuits,FAC,ufls circuits,1,1
+FAC::block one,FAC,block one,1,1
+FAC::block two,FAC,block two,1,1
+FAC::block three,FAC,block three,1,1
+IND::top operators,IND,top operators,1,1
+IND::planning coordinators,IND,planning coordinators,1,1
+IND::tos,IND,tos,1,1
+IND::dps,IND,dps,1,1
+SYS::ba system,SYS,ba system,1,1
+FAC::miso rc,FAC,miso rc,1,1
+FAC::345 kv transmission line,FAC,345 kv transmission line,1,1
+FAC::hospitals,FAC,hospitals,1,2
+FAC::police station,FAC,police station,1,2
+SYS::nerc reliability standard prc-024,SYS,nerc reliability standard prc-024,1,1
+DIS::bes disturbances,DIS,bes disturbances,1,1
+SYS::operator training simulator,SYS,operator training simulator,1,1
+FAC::electric and natural gas infrastructure facilities,FAC,electric and natural gas infrastructure facilities,1,1
+SYS::bulk-power system,SYS,bulk-power system,1,1
+FAC::wellhead sites,FAC,wellhead sites,1,1
+FAC::scada controls,FAC,scada controls,1,1
+SYS::scada system,SYS,scada system,2,2
+FAC::turbine valves,FAC,turbine valves,1,1
+FAC::high pressure superheat tubes,FAC,high pressure superheat tubes,1,1
+FAC::automatic voltage regulator,FAC,automatic voltage regulator,1,1
+FAC::gas turbine inlet guide vanes,FAC,gas turbine inlet guide vanes,1,1
+FAC::boiler circulating water inlet,FAC,boiler circulating water inlet,1,1
+FAC::auxiliary bus,FAC,auxiliary bus,1,1
+FAC::933 mw coal unit,FAC,933 mw coal unit,1,2
+FAC::boiler controls,FAC,boiler controls,1,1
+FAC::protective relay settings,FAC,protective relay settings,1,1
+FAC::balance of plant relays,FAC,balance of plant relays,1,2
+DIS::low frequency excursion,DIS,low frequency excursion,1,1
+DIS::unplanned generation outages,DIS,unplanned generation outages,1,1
+"IND::1,769 mw of coal generation",IND,"1,769 mw of coal generation",1,1
+"IND::2,190 mw of gas generation",IND,"2,190 mw of gas generation",1,1
+SYS::mexican grid,SYS,mexican grid,1,1
+FAC::black start units,FAC,black start units,1,1
+SYS::natural gas system,SYS,natural gas system,1,2
+FAC::black start resources,FAC,black start resources,1,1
+FAC::black start generators,FAC,black start generators,1,1
+IND::ercot's system frequency,IND,ercot's system frequency,1,1
+IND::black start capacity,IND,black start capacity,1,1
+SYS::reliability standard eop-005-3,SYS,reliability standard eop-005-3,1,1
+DIS::freezing equipment issues,DIS,freezing equipment issues,1,1
+DIS::fuel limitations,DIS,fuel limitations,1,1
+FAC::generating units in ercot,FAC,generating units in ercot,1,1
+FAC::generating units in miso south,FAC,generating units in miso south,1,1
+FAC::lube oil pump,FAC,lube oil pump,1,1
+FAC::lube oil pressure switch,FAC,lube oil pressure switch,1,1
+FAC::boiler feed pump,FAC,boiler feed pump,1,1
+FAC::solenoid,FAC,solenoid,1,1
+FAC::purge vent valve solenoid,FAC,purge vent valve solenoid,1,1
+FAC::condensate and feedwater heating system,FAC,condensate and feedwater heating system,1,1
+FAC::steam traps,FAC,steam traps,1,1
+FAC::small-diameter drains,FAC,small-diameter drains,1,1
+FAC::water wall tube,FAC,water wall tube,1,1
+FAC::steam boilers,FAC,steam boilers,1,1
+FAC::vent and control valves,FAC,vent and control valves,1,1
+FAC::hydraulic control system,FAC,hydraulic control system,1,1
+FAC::gas supply chain facility,FAC,gas supply chain facility,1,1
+FAC::gas supply chain facility operator,FAC,gas supply chain facility operator,1,1
+DIS::clean air act,DIS,clean air act,1,1
+DIS::jones act,DIS,jones act,1,1
+IND::motor carrier safety administration,IND,motor carrier safety administration,1,1
+IND::department of energy,IND,department of energy,1,1
+DIS::federal power act section 202(c),DIS,federal power act section 202(c),1,1
+IND::reliability coordinators,IND,reliability coordinators,1,1
+IND::balancing authorities,IND,balancing authorities,1,1
+IND::transmission operators,IND,transmission operators,1,1
+IND::generator operators,IND,generator operators,1,1
+IND::doe,IND,doe,1,1
+IND::ercot,IND,ercot,1,1
+SYS::u.s. natural gas infrastructure,SYS,u.s. natural gas infrastructure,1,1
+SYS::retail electric provider,SYS,retail electric provider,1,1
+SYS::texas legislature,SYS,texas legislature,1,1
+DIS::cyber-security failures,DIS,cyber-security failures,1,1
+SYS::eastern and western interconnections,SYS,eastern and western interconnections,1,1
+FAC::coal generation,FAC,coal generation,1,1
+FAC::gas generation,FAC,gas generation,1,1
+SYS::ufls protection,SYS,ufls protection,1,1
+SYS::natural gas -electric reliability forum,SYS,natural gas -electric reliability forum,1,1
+FAC::critical natural gas infrastructure,FAC,critical natural gas infrastructure,1,1
+"SYS::mechanical, electrical system",SYS,"mechanical, electrical system",1,1
+FAC::ercot generators,FAC,ercot generators,1,1
+FAC::emergency response centers,FAC,emergency response centers,1,1
+FAC::ercot interconnection links,FAC,ercot interconnection links,1,1
+FAC::ercot black start unit,FAC,ercot black start unit,1,1
+"SYS::eastern, western interconnects",SYS,"eastern, western interconnects",1,1
+FAC::critical natural gas facility,FAC,critical natural gas facility,1,1
+SYS::federal energy regulatory commission,SYS,federal energy regulatory commission,2,4
+FAC::wind turbine blades,FAC,wind turbine blades,1,1
+FAC::critical natural gas infrastructure loads,FAC,critical natural gas infrastructure loads,1,1
+FAC::bes natural gas-fired generating units,FAC,bes natural gas-fired generating units,1,1
+"FAC::natural gas production, storage, and distribution facilities",FAC,"natural gas production, storage, and distribution facilities",1,1
+FAC::natural gas power plant,FAC,natural gas power plant,1,1
+FAC::natural gas equipment,FAC,natural gas equipment,1,1
+SYS::electric utilities,SYS,electric utilities,1,1
+SYS::distributed generation,SYS,distributed generation,1,1
+SYS::interconnecting transmission and distribution utility,SYS,interconnecting transmission and distribution utility,1,1
+SYS::ercot's emergency response program,SYS,ercot's emergency response program,1,1
+FAC::black-start unit,FAC,black-start unit,1,1
+FAC::utilities,FAC,utilities,1,1
+FAC::municipally owned utilities,FAC,municipally owned utilities,1,1
+FAC::electric cooperatives,FAC,electric cooperatives,1,1
+FAC::power generation companies,FAC,power generation companies,1,1
+FAC::exempt wholesale generators,FAC,exempt wholesale generators,1,1
+FAC::electric generation service provider,FAC,electric generation service provider,1,1
+IND::irols,IND,irols,1,1
+IND::real-time contingency analysis (rtca),IND,real-time contingency analysis (rtca),1,1
+SYS::miso ba,SYS,miso ba,1,1
+SYS::eastern,SYS,eastern,1,1
+SYS::western,SYS,western,1,1
+SYS::quebec,SYS,quebec,1,1
+FAC::dc tie-lines,FAC,dc tie-lines,1,1
+"SYS::electric reliability council of texas, inc.",SYS,"electric reliability council of texas, inc.",1,1
+SYS::midcontinent independent system operator,SYS,midcontinent independent system operator,1,1
+SYS::southwest power pool,SYS,southwest power pool,1,1
+SYS::independent system operators,SYS,independent system operators,1,1
+SYS::regional transmission organizations,SYS,regional transmission organizations,1,1
+SYS::midwest reliability organization,SYS,midwest reliability organization,1,1
+SYS::reliabilityfirst,SYS,reliabilityfirst,1,1
+SYS::serc reliability corporation,SYS,serc reliability corporation,1,1
+SYS::texas regional entity,SYS,texas regional entity,1,1
+FAC::frozen sensing lines,FAC,frozen sensing lines,1,1
+FAC::frozen transmitters,FAC,frozen transmitters,1,1
+FAC::frozen valves,FAC,frozen valves,1,1
+FAC::frozen water lines,FAC,frozen water lines,1,1
+FAC::wind turbine icing,FAC,wind turbine icing,1,1
+SYS::cwcc,SYS,cwcc,1,1
+FAC::transmitter assemblies,FAC,transmitter assemblies,1,1
+FAC::diaphragm-type sensor,FAC,diaphragm-type sensor,1,1
+FAC::plant's control room,FAC,plant's control room,1,1
+FAC::steam-powered generating units,FAC,steam-powered generating units,1,1
+FAC::boiler feedwater pump,FAC,boiler feedwater pump,1,1
+FAC::steam drum,FAC,steam drum,1,1
+FAC::feedwater heater tanks,FAC,feedwater heater tanks,1,1
+FAC::deaerator tank,FAC,deaerator tank,1,1
+SYS::generator stator cooling water flow,SYS,generator stator cooling water flow,1,1
+FAC::open reservoir,FAC,open reservoir,1,1
+FAC::tank,FAC,tank,1,1
+FAC::reference line,FAC,reference line,1,1
+SYS::sewage treatment system,SYS,sewage treatment system,1,1
+FAC::sewerage pumping station,FAC,sewerage pumping station,1,1
+FAC::blast furnace,FAC,blast furnace,1,1
+FAC::refineries,FAC,refineries,1,1
+FAC::bowman dam,FAC,bowman dam,1,1
+FAC::sluice gate,FAC,sluice gate,1,1
+SYS::public utility commission of texas,SYS,public utility commission of texas,1,2
+SYS::texas electricity supply chain security and mapping committee,SYS,texas electricity supply chain security and mapping committee,1,1
+FAC::gas pipeline facility,FAC,gas pipeline facility,1,2
+SYS::electric reliability council of texas,SYS,electric reliability council of texas,1,1
+FAC::gas turbine,FAC,gas turbine,1,1
+FAC::wind farm,FAC,wind farm,1,1
+SYS::thermoelectric power sector,SYS,thermoelectric power sector,1,1
+IND::power plant operators,IND,power plant operators,1,1
+FAC::water-cooled power plant,FAC,water-cooled power plant,1,1
+IND::national renewable energy laboratory,IND,national renewable energy laboratory,1,1
+FAC::watersheds,FAC,watersheds,1,1
+FAC::sub-basins,FAC,sub-basins,1,1
+SYS::power control areas,SYS,power control areas,1,1
+SYS::hydropower,SYS,hydropower,1,1
+SYS::hydroelectricity,SYS,hydroelectricity,1,1
+FAC::hydropower facilities,FAC,hydropower facilities,1,1
+FAC::dam,FAC,dam,1,1
+FAC::interstate natural gas pipelines,FAC,interstate natural gas pipelines,1,1
+FAC::iso-ne control room,FAC,iso-ne control room,1,1
+FAC::regional interstate pipeline control rooms,FAC,regional interstate pipeline control rooms,1,1
+SYS::gas utilization tool (gut),SYS,gas utilization tool (gut),1,1
+SYS::new england regional interstate pipeline system,SYS,new england regional interstate pipeline system,1,1
+SYS::cenace,SYS,cenace,1,1
+IND::transmission limits,IND,transmission limits,1,1
+DIS::local transmission emergencies (ltes),DIS,local transmission emergencies (ltes),1,1
+DIS::transmission system emergencies (tses),DIS,transmission system emergencies (tses),1,1
+DIS::freezing precipitation event,DIS,freezing precipitation event,1,1
+FAC::fire station,FAC,fire station,1,1
+FAC::critical water and wastewater facilities,FAC,critical water and wastewater facilities,1,1
+FAC::military facilities,FAC,military facilities,1,1
+FAC::facilities necessary to restore the electric utility system,FAC,facilities necessary to restore the electric utility system,1,1
+FAC::law enforcement organizations,FAC,law enforcement organizations,1,1
+FAC::facilities affecting public health,FAC,facilities affecting public health,1,1
+FAC::communication facilities,FAC,communication facilities,1,1
+SYS::transmission and delivery utility,SYS,transmission and delivery utility,1,1
+SYS::underfrequency load shedding,SYS,underfrequency load shedding,1,1
+SYS::undervoltage load shedding,SYS,undervoltage load shedding,1,1

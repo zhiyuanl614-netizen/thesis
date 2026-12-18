@@ -1,0 +1,1842 @@
+﻿l2_clean_id,type,canon_name,dominant_subsystem,doc_count_lb,doc_count_ub,raw_mentions,merged_from_n,corpus
+CAS::12 node tn,CAS,12 node tn,COUPLED,2,2,2,1,journal
+CAS::15 node test water distribution system,CAS,15 node test water distribution system,WATER,2,2,2,1,journal
+CAS::15-node water distribution system,CAS,15-node water distribution system,WATER,5,15,22,4,journal
+CAS::20 node gas system,CAS,20 node gas system,POWER,2,2,4,1,journal
+CAS::base case,CAS,base case,COUPLED,2,2,3,1,journal
+CAS::basin,CAS,basin,POWER,2,2,5,1,journal
+CAS::bhaktapur,CAS,bhaktapur,WATER,2,2,2,1,journal
+CAS::building portfolios,CAS,building portfolios,UNKNOWN,2,2,2,1,journal
+CAS::business as usual (bau) scenario,CAS,business as usual (bau) scenario,WATER,2,3,3,2,journal
+CAS::california,CAS,california,COUPLED,6,6,10,1,journal
+CAS::california's central valley,CAS,california's central valley,WATER,2,2,2,1,journal
+CAS::cambodia,CAS,cambodia,COUPLED,2,2,2,1,journal
+CAS::cambodian grid,CAS,cambodian grid,POWER,2,2,3,1,journal
+CAS::cascade,CAS,cascade,COUPLED,2,2,2,1,journal
+CAS::cascading effect,CAS,cascading effect,COUPLED,4,6,11,2,journal
+CAS::cascading failure,CAS,cascading failure,COUPLED,15,18,29,2,journal
+CAS::case study 2,CAS,case study 2,COUPLED,2,2,2,1,journal
+CAS::centerville,CAS,centerville,COUPLED,3,3,5,1,journal
+CAS::central,CAS,central,POWER,2,2,4,1,journal
+CAS::china,CAS,china,COUPLED,4,4,5,1,journal
+CAS::colorado,CAS,colorado,WATER,2,2,4,1,journal
+CAS::colorado river basin,CAS,colorado river basin,WATER,2,2,2,1,journal
+CAS::desert southwest,CAS,desert southwest,POWER,2,2,6,1,journal
+CAS::designed water network,CAS,designed water network,WATER,2,2,2,1,journal
+CAS::designed wdn,CAS,designed wdn,WATER,2,2,2,1,journal
+CAS::egypt,CAS,egypt,COUPLED,2,2,7,1,journal
+CAS::ercot,CAS,ercot,POWER,3,3,5,1,journal
+CAS::european union,CAS,european union,COUPLED,2,2,2,1,journal
+CAS::france,CAS,france,COUPLED,2,2,2,1,journal
+CAS::germany,CAS,germany,COUPLED,2,2,2,1,journal
+"CAS::harris county, texas",CAS,"harris county, texas",POWER,3,3,3,1,journal
+CAS::hospital,CAS,hospital,COUPLED,2,2,3,1,journal
+CAS::iberian peninsula,CAS,iberian peninsula,COUPLED,2,2,2,1,journal
+CAS::ieee 118-bus system,CAS,ieee 118-bus system,POWER,2,5,12,3,journal
+CAS::ieee 118-node network,CAS,ieee 118-node network,POWER,2,2,4,1,journal
+CAS::ieee 14-bus,CAS,ieee 14-bus,POWER,2,2,2,1,journal
+CAS::ieee 14-bus system,CAS,ieee 14-bus system,POWER,3,6,8,3,journal
+CAS::ieee 24-bus reliability test system,CAS,ieee 24-bus reliability test system,POWER,2,2,2,1,journal
+CAS::ieee 24-bus test system,CAS,ieee 24-bus test system,POWER,2,3,6,2,journal
+CAS::ieee 33-bus,CAS,ieee 33-bus,POWER,3,3,4,1,journal
+CAS::ieee 33-bus distribution system,CAS,ieee 33-bus distribution system,POWER,3,3,6,1,journal
+CAS::ieee 33-bus power distribution system,CAS,ieee 33-bus power distribution system,POWER,2,2,2,1,journal
+CAS::ieee 33-bus system,CAS,ieee 33-bus system,POWER,8,17,23,6,journal
+CAS::ieee 33-node distribution system,CAS,ieee 33-node distribution system,POWER,3,3,7,1,journal
+CAS::ieee 33-node pdn,CAS,ieee 33-node pdn,POWER,2,2,3,1,journal
+CAS::ieee 33-node system,CAS,ieee 33-node system,POWER,2,2,3,1,journal
+CAS::ieee 34-bus test distribution system,CAS,ieee 34-bus test distribution system,POWER,2,2,2,1,journal
+CAS::ieee 57-bus system,CAS,ieee 57-bus system,POWER,3,3,12,1,journal
+CAS::india,CAS,india,COUPLED,2,2,3,1,journal
+CAS::infrastructure system,CAS,infrastructure system,COUPLED,2,2,2,1,journal
+CAS::interdependent power and water network,CAS,interdependent power and water network,COUPLED,2,2,2,1,journal
+CAS::kuwait,CAS,kuwait,COUPLED,2,2,4,1,journal
+CAS::london,CAS,london,COUPLED,2,2,3,1,journal
+CAS::los angele,CAS,los angele,COUPLED,3,4,7,2,journal
+CAS::modified ieee 118-bus test system,CAS,modified ieee 118-bus test system,COUPLED,2,2,2,1,journal
+CAS::modified ieee 33-bus distribution system,CAS,modified ieee 33-bus distribution system,POWER,2,2,2,1,journal
+CAS::new england,CAS,new england,COUPLED,2,2,2,1,journal
+CAS::new york,CAS,new york,WATER,2,2,2,1,journal
+CAS::northern california,CAS,northern california,COUPLED,2,2,6,1,journal
+CAS::northwest,CAS,northwest,COUPLED,3,4,7,2,journal
+CAS::ny,CAS,ny,COUPLED,2,2,4,1,journal
+CAS::pacific northwest,CAS,pacific northwest,COUPLED,5,6,10,2,journal
+CAS::pakistan,CAS,pakistan,COUPLED,2,2,2,1,journal
+CAS::phoenix,CAS,phoenix,COUPLED,2,2,5,1,journal
+CAS::puerto rico,CAS,puerto rico,COUPLED,2,2,5,1,journal
+CAS::rcp 4.5,CAS,rcp 4.5,UNKNOWN,2,2,2,1,journal
+CAS::rcp 8.5,CAS,rcp 8.5,UNKNOWN,2,2,3,1,journal
+CAS::san francisco,CAS,san francisco,WATER,2,2,2,1,journal
+CAS::seattle,CAS,seattle,POWER,2,2,2,1,journal
+CAS::sendai microgrid,CAS,sendai microgrid,POWER,2,2,2,1,journal
+CAS::shanghai,CAS,shanghai,COUPLED,2,2,4,1,journal
+"CAS::shelby county, tennessee",CAS,"shelby county, tennessee",COUPLED,3,3,3,1,journal
+"CAS::shelby county, tn",CAS,"shelby county, tn",COUPLED,8,13,30,3,journal
+"CAS::shelby county, tn, usa",CAS,"shelby county, tn, usa",COUPLED,2,2,2,1,journal
+CAS::shenzhen,CAS,shenzhen,COUPLED,2,2,4,1,journal
+CAS::south korea,CAS,south korea,UNKNOWN,2,2,5,1,journal
+CAS::southern california,CAS,southern california,COUPLED,3,3,6,1,journal
+CAS::southwest,CAS,southwest,COUPLED,2,2,3,1,journal
+CAS::spain,CAS,spain,COUPLED,3,3,6,1,journal
+CAS::st. kitt,CAS,st. kitt,COUPLED,2,2,5,1,journal
+CAS::sudan,CAS,sudan,POWER,2,2,3,1,journal
+CAS::switzerland,CAS,switzerland,COUPLED,2,2,2,1,journal
+CAS::test system,CAS,test system,POWER,2,2,2,1,journal
+CAS::texas,CAS,texas,POWER,2,2,2,1,journal
+CAS::three water network,CAS,three water network,WATER,2,2,2,1,journal
+CAS::united states,CAS,united states,POWER,4,5,5,2,journal
+CAS::water energy nexus,CAS,water energy nexus,COUPLED,2,3,3,2,journal
+CAS::wecc,CAS,wecc,POWER,2,2,2,1,journal
+CAS::wecc region,CAS,wecc region,COUPLED,3,4,7,2,journal
+CAS::western interconnection,CAS,western interconnection,POWER,2,2,2,1,journal
+CAS::western united states,CAS,western united states,COUPLED,5,6,8,2,journal
+CAS::western us,CAS,western us,COUPLED,3,3,3,1,journal
+CAS::white nile,CAS,white nile,WATER,2,2,2,1,journal
+CAS::yangtze river,CAS,yangtze river,WATER,2,2,2,1,journal
+CAS::zhengzhou city,CAS,zhengzhou city,COUPLED,2,2,3,1,journal
+DIS::1994 northridge earthquake,DIS,1994 northridge earthquake,UNKNOWN,4,4,5,1,journal
+DIS::2010 chile earthquake,DIS,2010 chile earthquake,UNKNOWN,2,2,2,1,journal
+DIS::2011 t ohoku earthquake,DIS,2011 t ohoku earthquake,COUPLED,2,2,3,1,journal
+DIS::2015 gorkha earthquake,DIS,2015 gorkha earthquake,UNKNOWN,2,2,8,1,journal
+DIS::2015 nepalese earthquake,DIS,2015 nepalese earthquake,UNKNOWN,2,2,2,1,journal
+DIS::2021 winter storm,DIS,2021 winter storm,COUPLED,3,3,3,1,journal
+DIS::accidental event,DIS,accidental event,UNKNOWN,2,2,2,1,journal
+DIS::aging,DIS,aging,POWER,2,2,2,1,journal
+DIS::blackout,DIS,blackout,POWER,5,9,14,2,both
+DIS::breakage,DIS,breakage,WATER,2,2,3,1,journal
+DIS::capacity based,DIS,capacity based,COUPLED,2,2,2,1,journal
+DIS::capacity based disruption,DIS,capacity based disruption,COUPLED,2,2,2,1,journal
+DIS::capacity based disruption scenarios,DIS,capacity based disruption scenarios,COUPLED,2,2,3,1,journal
+DIS::cascading failure,DIS,cascading failure,COUPLED,32,42,70,4,journal
+DIS::category 4 hurricane,DIS,category 4 hurricane,UNKNOWN,2,2,4,1,both
+DIS::category 5 hurricane,DIS,category 5 hurricane,POWER,2,3,3,2,journal
+DIS::climate change,DIS,climate change,UNKNOWN,20,21,25,2,journal
+DIS::climate change scenarios,DIS,climate change scenarios,UNKNOWN,4,4,5,1,journal
+DIS::coastal flooding,DIS,coastal flooding,UNKNOWN,2,2,7,1,journal
+DIS::common cause failure,DIS,common cause failure,COUPLED,2,3,4,2,journal
+DIS::component failure,DIS,component failure,UNKNOWN,5,6,6,2,journal
+DIS::congestion,DIS,congestion,POWER,2,2,2,1,journal
+DIS::contamination,DIS,contamination,WATER,3,3,3,1,journal
+DIS::cyber attack,DIS,cyber attack,CYBER,5,10,18,2,both
+DIS::degree based,DIS,degree based,COUPLED,2,2,2,1,journal
+DIS::degree based disruption,DIS,degree based disruption,COUPLED,2,2,3,1,journal
+DIS::degree based disruption scenarios,DIS,degree based disruption scenarios,COUPLED,2,2,3,1,journal
+DIS::deliberate attack,DIS,deliberate attack,UNKNOWN,4,5,5,2,journal
+DIS::design earthquake,DIS,design earthquake,UNKNOWN,2,2,2,1,journal
+DIS::disaster,DIS,disaster,UNKNOWN,3,4,4,2,journal
+DIS::disruption,DIS,disruption,COUPLED,4,4,4,1,journal
+DIS::disruptive event,DIS,disruptive event,COUPLED,6,7,9,2,journal
+DIS::drought,DIS,drought,WATER,20,42,65,3,both
+DIS::drought scenarios,DIS,drought scenarios,WATER,2,2,4,1,journal
+DIS::earthquake,DIS,earthquake,UNKNOWN,33,80,257,9,both
+DIS::earthquake disaster,DIS,earthquake disaster,UNKNOWN,2,3,3,2,journal
+DIS::earthquake magnitude,DIS,earthquake magnitude,POWER,3,3,4,1,journal
+DIS::earthquake scenarios,DIS,earthquake scenarios,UNKNOWN,7,7,20,1,journal
+DIS::electric grid failure,DIS,electric grid failure,POWER,2,2,4,1,journal
+DIS::equipment failure,DIS,equipment failure,COUPLED,2,4,5,2,journal
+DIS::explosion,DIS,explosion,UNKNOWN,2,4,4,2,journal
+DIS::extreme drought,DIS,extreme drought,WATER,3,5,8,2,journal
+DIS::extreme event,DIS,extreme event,UNKNOWN,7,12,13,2,journal
+DIS::extreme rainfall,DIS,extreme rainfall,COUPLED,2,2,2,1,journal
+DIS::extreme seismic event,DIS,extreme seismic event,UNKNOWN,2,2,3,1,journal
+DIS::extreme weather event,DIS,extreme weather event,UNKNOWN,9,12,15,3,journal
+DIS::extremely heavy rainfall,DIS,extremely heavy rainfall,COUPLED,2,2,2,1,journal
+DIS::false data injection,DIS,false data injection,CYBER,2,3,6,2,journal
+DIS::fdi,DIS,fdi,CYBER,2,2,4,1,journal
+DIS::fire,DIS,fire,UNKNOWN,4,5,5,2,both
+DIS::flood,DIS,flood,WATER,19,51,77,7,journal
+DIS::flood disaster,DIS,flood disaster,WATER,3,5,15,2,journal
+DIS::flood scenarios,DIS,flood scenarios,UNKNOWN,2,2,2,1,journal
+DIS::gas pipeline outage,DIS,gas pipeline outage,COUPLED,2,2,2,1,journal
+DIS::ground shaking,DIS,ground shaking,COUPLED,3,3,4,1,journal
+DIS::heat wave,DIS,heat wave,UNKNOWN,7,12,18,3,both
+DIS::heavy rainfall,DIS,heavy rainfall,COUPLED,5,6,6,2,journal
+DIS::high impact low probability (hilp) event,DIS,high impact low probability (hilp) event,COUPLED,2,2,2,1,journal
+DIS::high water temperature,DIS,high water temperature,WATER,2,2,2,1,journal
+DIS::high wind,DIS,high wind,UNKNOWN,2,2,2,1,journal
+DIS::hurricane,DIS,hurricane,UNKNOWN,26,48,115,2,both
+DIS::hurricane event,DIS,hurricane event,COUPLED,2,3,7,2,journal
+DIS::hurricane harvey,DIS,hurricane harvey,UNKNOWN,3,3,3,1,journal
+DIS::hurricane hazard,DIS,hurricane hazard,COUPLED,2,3,3,2,journal
+DIS::hurricane ike,DIS,hurricane ike,COUPLED,3,3,8,1,journal
+DIS::hurricane irma,DIS,hurricane irma,UNKNOWN,3,3,4,1,journal
+DIS::hurricane katrina,DIS,hurricane katrina,UNKNOWN,4,4,5,1,journal
+DIS::hurricane maria,DIS,hurricane maria,UNKNOWN,10,10,15,1,both
+DIS::hurricane sandy,DIS,hurricane sandy,COUPLED,10,10,10,1,journal
+DIS::hurricane scenario,DIS,hurricane scenario,COUPLED,2,2,2,1,journal
+DIS::ice storm,DIS,ice storm,POWER,2,2,2,1,journal
+DIS::irma,DIS,irma,UNKNOWN,3,3,3,1,journal
+DIS::landslide,DIS,landslide,UNKNOWN,4,6,7,2,journal
+DIS::leakage,DIS,leakage,WATER,5,7,10,2,journal
+DIS::lightning,DIS,lightning,POWER,2,2,2,1,journal
+DIS::line congestion,DIS,line congestion,POWER,2,2,3,1,journal
+DIS::line outage,DIS,line outage,POWER,4,6,6,2,journal
+DIS::liquefaction,DIS,liquefaction,UNKNOWN,6,6,12,1,journal
+DIS::load fluctuation,DIS,load fluctuation,COUPLED,2,3,4,2,journal
+DIS::load shedding,DIS,load shedding,POWER,6,8,11,2,both
+DIS::long term power outage,DIS,long term power outage,POWER,2,2,2,1,journal
+DIS::major storm,DIS,major storm,UNKNOWN,2,2,3,1,both
+DIS::malevolent attack,DIS,malevolent attack,COUPLED,2,2,3,1,journal
+DIS::malicious attack,DIS,malicious attack,COUPLED,2,3,3,2,journal
+DIS::march 2011 earthquake and tsunami in japan,DIS,march 2011 earthquake and tsunami in japan,UNKNOWN,2,2,2,1,journal
+DIS::maria,DIS,maria,POWER,2,2,2,1,journal
+DIS::mw 7.5 earthquake,DIS,mw 7.5 earthquake,UNKNOWN,2,2,4,1,journal
+DIS::mw 7.8 earthquake,DIS,mw 7.8 earthquake,UNKNOWN,2,2,2,1,journal
+DIS::natural disaster,DIS,natural disaster,UNKNOWN,17,22,41,2,journal
+DIS::natural hazard,DIS,natural hazard,UNKNOWN,3,3,3,1,journal
+DIS::new madrid seismic zone,DIS,new madrid seismic zone,UNKNOWN,4,6,8,2,both
+DIS::north tehran fault,DIS,north tehran fault,UNKNOWN,2,2,3,1,journal
+DIS::outage scenarios,DIS,outage scenarios,COUPLED,2,2,2,1,journal
+DIS::peak ground acceleration,DIS,peak ground acceleration,UNKNOWN,4,7,7,3,journal
+DIS::peak ground velocity,DIS,peak ground velocity,COUPLED,2,3,3,2,journal
+DIS::pga,DIS,pga,UNKNOWN,11,11,18,1,journal
+DIS::pgv,DIS,pgv,UNKNOWN,2,2,4,1,journal
+DIS::pipe damage,DIS,pipe damage,WATER,2,2,2,1,journal
+DIS::pipe failure,DIS,pipe failure,WATER,4,11,12,6,journal
+DIS::pipe leakage,DIS,pipe leakage,WATER,3,3,3,1,journal
+DIS::pipeline failure,DIS,pipeline failure,POWER,2,3,6,2,journal
+DIS::pluvial flooding,DIS,pluvial flooding,UNKNOWN,2,2,2,1,journal
+DIS::power interruption,DIS,power interruption,POWER,2,3,3,2,journal
+DIS::power line outage,DIS,power line outage,POWER,2,3,3,2,journal
+DIS::power outage,DIS,power outage,POWER,19,36,57,7,journal
+DIS::power outage areas,DIS,power outage areas,POWER,2,2,2,1,journal
+DIS::power shortage,DIS,power shortage,POWER,2,2,3,1,journal
+DIS::precipitation,DIS,precipitation,COUPLED,2,2,4,1,journal
+DIS::prolonged drought,DIS,prolonged drought,WATER,3,3,3,1,journal
+DIS::pump failure,DIS,pump failure,WATER,3,5,5,2,journal
+DIS::rainfall,DIS,rainfall,WATER,3,4,5,2,journal
+DIS::rainstorm,DIS,rainstorm,UNKNOWN,6,9,24,2,journal
+DIS::rainstorm disaster,DIS,rainstorm disaster,COUPLED,4,5,18,2,journal
+DIS::random,DIS,random,COUPLED,3,3,4,1,journal
+DIS::random attack,DIS,random attack,CYBER,3,3,9,1,journal
+DIS::random disruption,DIS,random disruption,COUPLED,2,2,3,1,journal
+DIS::random disruption scenario,DIS,random disruption scenario,COUPLED,2,2,2,1,journal
+DIS::random disruption scenarios,DIS,random disruption scenarios,COUPLED,2,2,3,1,journal
+DIS::random failure,DIS,random failure,COUPLED,5,5,18,1,journal
+DIS::rcp 4.5,DIS,rcp 4.5,COUPLED,3,3,7,1,journal
+DIS::rcp 8.5,DIS,rcp 8.5,COUPLED,4,4,9,1,journal
+DIS::rcp4.5,DIS,rcp4.5,UNKNOWN,3,3,5,1,journal
+DIS::rcp8.5,DIS,rcp8.5,COUPLED,4,4,10,1,journal
+DIS::rising temperature,DIS,rising temperature,UNKNOWN,2,2,3,1,journal
+DIS::rupture,DIS,rupture,POWER,2,3,4,2,journal
+DIS::scenario earthquake,DIS,scenario earthquake,UNKNOWN,2,2,2,1,both
+DIS::sea level rise,DIS,sea level rise,COUPLED,2,4,5,3,journal
+DIS::seismic,DIS,seismic,UNKNOWN,5,5,7,1,journal
+DIS::seismic action,DIS,seismic action,UNKNOWN,4,4,4,1,journal
+DIS::seismic damage,DIS,seismic damage,COUPLED,3,3,5,1,journal
+DIS::seismic fragility,DIS,seismic fragility,COUPLED,2,3,4,2,journal
+DIS::seismic hazard,DIS,seismic hazard,UNKNOWN,7,13,25,2,journal
+DIS::seismic intensity,DIS,seismic intensity,UNKNOWN,3,5,6,2,journal
+DIS::seismic risk,DIS,seismic risk,UNKNOWN,2,2,3,1,journal
+DIS::seismic scenarios,DIS,seismic scenarios,COUPLED,3,3,4,1,journal
+DIS::severe drought condition,DIS,severe drought condition,WATER,2,2,3,1,journal
+DIS::snowstorm,DIS,snowstorm,COUPLED,2,3,3,2,journal
+DIS::soil liquefaction,DIS,soil liquefaction,COUPLED,3,3,3,1,journal
+DIS::spatial disruption,DIS,spatial disruption,COUPLED,2,3,5,2,journal
+DIS::spatial disruption scenario,DIS,spatial disruption scenario,COUPLED,2,2,2,1,journal
+DIS::spatial disruption scenarios,DIS,spatial disruption scenarios,COUPLED,2,2,4,1,journal
+DIS::spatial failure,DIS,spatial failure,COUPLED,2,2,2,1,journal
+DIS::storm,DIS,storm,UNKNOWN,4,5,6,2,journal
+DIS::storm surge,DIS,storm surge,WATER,2,4,8,2,journal
+DIS::strong wind,DIS,strong wind,UNKNOWN,3,4,4,2,journal
+DIS::superstorm sandy,DIS,superstorm sandy,UNKNOWN,2,2,3,1,both
+DIS::targeted attack,DIS,targeted attack,CYBER,2,2,3,1,journal
+DIS::terrorism,DIS,terrorism,COUPLED,3,3,3,1,journal
+DIS::terrorist attack,DIS,terrorist attack,UNKNOWN,4,5,5,2,both
+DIS::thunderstorm,DIS,thunderstorm,COUPLED,2,2,2,1,journal
+DIS::tornado,DIS,tornado,UNKNOWN,3,3,12,1,both
+DIS::tornadoe,DIS,tornadoe,UNKNOWN,3,3,4,1,journal
+DIS::tornados,DIS,tornados,UNKNOWN,4,4,5,1,journal
+DIS::torrential rain,DIS,torrential rain,UNKNOWN,2,2,2,1,journal
+DIS::tsunami,DIS,tsunami,UNKNOWN,2,2,9,1,journal
+DIS::typhoon,DIS,typhoon,UNKNOWN,10,14,26,2,journal
+DIS::voltage violation,DIS,voltage violation,POWER,2,2,3,1,journal
+DIS::water leakage,DIS,water leakage,WATER,2,2,3,1,journal
+DIS::water outage,DIS,water outage,WATER,2,3,3,2,journal
+DIS::water scarcity,DIS,water scarcity,WATER,3,3,3,1,journal
+DIS::water shortage,DIS,water shortage,WATER,4,7,9,2,journal
+DIS::waterlogging disaster,DIS,waterlogging disaster,WATER,2,2,3,1,journal
+DIS::wildfire,DIS,wildfire,COUPLED,4,6,16,3,journal
+DIS::wind induced power outage,DIS,wind induced power outage,POWER,2,2,2,1,journal
+DIS::wind speed,DIS,wind speed,POWER,3,3,3,1,journal
+DIS::windstorm,DIS,windstorm,UNKNOWN,2,2,4,1,journal
+DIS::winter storm,DIS,winter storm,UNKNOWN,3,3,3,1,both
+DIS::zhengzhou 7.20 torrential rain,DIS,zhengzhou 7.20 torrential rain,COUPLED,2,2,2,1,journal
+FAC::110 kv substation,FAC,110 kv substation,POWER,2,3,6,2,journal
+FAC::12 kv substation,FAC,12 kv substation,POWER,2,3,3,2,journal
+FAC::14 transmission node,FAC,14 transmission node,POWER,2,2,2,1,journal
+FAC::23 kv substation,FAC,23 kv substation,POWER,3,4,5,2,journal
+FAC::230 kv transmission line,FAC,230 kv transmission line,POWER,2,2,2,1,both
+FAC::4 power plant,FAC,4 power plant,POWER,2,2,2,1,journal
+FAC::ac,FAC,ac,POWER,2,2,3,1,journal
+FAC::ac bus,FAC,ac bus,POWER,2,2,2,1,journal
+FAC::actionable valve,FAC,actionable valve,WATER,2,2,3,1,journal
+FAC::active pipeline,FAC,active pipeline,POWER,2,3,3,2,journal
+FAC::actuator,FAC,actuator,CYBER,2,2,3,1,journal
+FAC::aeration tank,FAC,aeration tank,WATER,2,2,6,1,journal
+FAC::aggregated photovoltaic (pv) plant,FAC,aggregated photovoltaic (pv) plant,POWER,2,2,3,1,journal
+FAC::airport,FAC,airport,UNKNOWN,2,2,3,1,journal
+FAC::aquifer,FAC,aquifer,WATER,2,2,2,1,journal
+FAC::arc,FAC,arc,COUPLED,2,2,2,1,journal
+FAC::atay,FAC,atay,COUPLED,2,2,4,1,journal
+FAC::back up generator,FAC,back up generator,POWER,4,4,8,1,journal
+FAC::backup diesel generator,FAC,backup diesel generator,POWER,2,3,3,2,both
+FAC::backup generation,FAC,backup generation,POWER,2,2,5,1,journal
+FAC::backup generator,FAC,backup generator,POWER,14,16,22,2,both
+FAC::backup power,FAC,backup power,POWER,2,2,2,1,journal
+FAC::backup power supply,FAC,backup power supply,POWER,3,4,7,2,journal
+FAC::base station,FAC,base station,CYBER,3,3,10,1,journal
+FAC::battery,FAC,battery,POWER,17,33,78,2,both
+FAC::battery bank,FAC,battery bank,POWER,2,3,4,2,both
+FAC::battery capacity,FAC,battery capacity,POWER,3,3,3,1,journal
+FAC::battery energy storage,FAC,battery energy storage,POWER,2,3,4,2,journal
+FAC::battery energy storage system,FAC,battery energy storage system,POWER,9,23,59,4,both
+FAC::battery storage,FAC,battery storage,POWER,12,13,20,2,journal
+FAC::battery storage facility,FAC,battery storage facility,POWER,2,2,3,1,journal
+FAC::battery storage system,FAC,battery storage system,POWER,5,5,10,1,journal
+FAC::battery storage unit,FAC,battery storage unit,POWER,2,3,4,2,journal
+FAC::battery system,FAC,battery system,POWER,4,4,6,1,journal
+FAC::bdg,FAC,bdg,POWER,3,4,13,2,journal
+FAC::bess system,FAC,bess system,POWER,2,2,2,1,journal
+FAC::bess unit,FAC,bess unit,POWER,2,2,3,1,journal
+FAC::besss,FAC,besss,POWER,3,3,6,1,journal
+FAC::bioenergy,FAC,bioenergy,POWER,2,2,7,1,journal
+FAC::biomass,FAC,biomass,POWER,5,5,5,1,journal
+FAC::blower,FAC,blower,WATER,3,4,8,2,both
+FAC::boiler,FAC,boiler,COUPLED,6,9,16,2,both
+FAC::booster pump,FAC,booster pump,WATER,4,4,10,1,journal
+FAC::booster pumping station,FAC,booster pumping station,WATER,2,2,5,1,journal
+FAC::bottled water,FAC,bottled water,WATER,2,2,2,1,journal
+FAC::branch,FAC,branch,POWER,2,3,3,2,journal
+FAC::bridge,FAC,bridge,UNKNOWN,6,7,10,2,journal
+FAC::building,FAC,building,UNKNOWN,6,7,12,2,journal
+FAC::building 1,FAC,building 1,COUPLED,2,2,3,1,journal
+FAC::buried cable,FAC,buried cable,POWER,2,2,3,1,journal
+FAC::buried pipeline,FAC,buried pipeline,WATER,3,4,10,2,journal
+FAC::bus,FAC,bus,POWER,3,3,3,1,journal
+FAC::buse,FAC,buse,POWER,5,5,5,1,journal
+FAC::bw,FAC,bw,WATER,2,2,4,1,journal
+FAC::cabinet,FAC,cabinet,CYBER,2,2,2,1,journal
+FAC::cable,FAC,cable,POWER,2,2,3,1,journal
+FAC::cameras,FAC,cameras,CYBER,2,2,2,1,journal
+FAC::canal,FAC,canal,WATER,5,9,10,2,journal
+FAC::carbon capture,FAC,carbon capture,COUPLED,2,2,3,1,journal
+FAC::central arizona project,FAC,central arizona project,WATER,2,3,4,2,journal
+FAC::central valley project,FAC,central valley project,WATER,2,2,2,1,journal
+FAC::cg unit,FAC,cg unit,POWER,2,3,4,2,journal
+FAC::charging station,FAC,charging station,POWER,6,7,26,2,journal
+FAC::chiller,FAC,chiller,POWER,2,2,14,1,journal
+FAC::chp system,FAC,chp system,COUPLED,2,2,3,1,journal
+FAC::circuit breaker,FAC,circuit breaker,POWER,5,7,7,2,both
+FAC::clear well,FAC,clear well,WATER,2,3,6,2,journal
+FAC::coal,FAC,coal,POWER,11,11,15,1,both
+FAC::coal fired plant,FAC,coal fired plant,POWER,4,4,7,1,both
+FAC::coal fired unit,FAC,coal fired unit,POWER,2,3,3,2,journal
+FAC::coal generator,FAC,coal generator,POWER,2,2,3,1,journal
+FAC::coal plant,FAC,coal plant,POWER,5,5,6,1,both
+FAC::coal power generation,FAC,coal power generation,POWER,2,2,2,1,journal
+FAC::coal power plant,FAC,coal power plant,POWER,7,8,13,2,both
+FAC::cogeneration facility,FAC,cogeneration facility,COUPLED,2,3,7,2,journal
+FAC::colorado river,FAC,colorado river,WATER,4,4,7,1,both
+FAC::colorado river aqueduct,FAC,colorado river aqueduct,WATER,3,3,3,1,journal
+FAC::columbia river,FAC,columbia river,WATER,3,3,3,1,journal
+FAC::combined cycle gas turbine,FAC,combined cycle gas turbine,POWER,4,11,13,7,journal
+FAC::combined cycle plant,FAC,combined cycle plant,POWER,2,3,3,2,journal
+FAC::combined cycle power plant,FAC,combined cycle power plant,POWER,2,3,5,2,journal
+FAC::combined heat and power,FAC,combined heat and power,COUPLED,10,31,85,8,journal
+FAC::combustion chamber,FAC,combustion chamber,POWER,2,2,3,1,journal
+FAC::combustion turbine,FAC,combustion turbine,POWER,4,5,6,2,journal
+FAC::commercial building,FAC,commercial building,COUPLED,2,3,4,2,journal
+FAC::commercial facility,FAC,commercial facility,COUPLED,2,3,9,2,journal
+FAC::communication facility,FAC,communication facility,CYBER,2,2,6,1,both
+FAC::communication infrastructure,FAC,communication infrastructure,CYBER,2,2,3,1,journal
+FAC::compressor,FAC,compressor,COUPLED,8,16,21,2,both
+FAC::compressor station,FAC,compressor station,POWER,3,3,6,1,both
+FAC::concentrated solar power,FAC,concentrated solar power,POWER,2,2,4,1,journal
+FAC::condenser,FAC,condenser,POWER,3,5,8,2,both
+FAC::conductor,FAC,conductor,POWER,5,6,9,2,journal
+FAC::conduit,FAC,conduit,WATER,2,2,4,1,journal
+FAC::control system,FAC,control system,CYBER,2,2,2,1,journal
+FAC::control unit,FAC,control unit,COUPLED,2,2,2,1,journal
+FAC::controller,FAC,controller,CYBER,2,3,5,2,journal
+FAC::conventional generation unit,FAC,conventional generation unit,POWER,2,4,5,3,journal
+FAC::conventional hydro,FAC,conventional hydro,POWER,2,2,4,1,both
+FAC::conventional power plant,FAC,conventional power plant,POWER,2,2,5,1,journal
+FAC::conventional steam power plant,FAC,conventional steam power plant,POWER,2,2,2,1,journal
+FAC::converter,FAC,converter,POWER,2,2,2,1,journal
+FAC::cooling system,FAC,cooling system,COUPLED,9,9,10,1,journal
+FAC::cooling tower,FAC,cooling tower,COUPLED,6,11,17,2,both
+FAC::coproduction plant,FAC,coproduction plant,COUPLED,2,2,3,1,journal
+FAC::critical component,FAC,critical component,COUPLED,2,3,3,2,journal
+FAC::critical facility,FAC,critical facility,COUPLED,2,2,2,1,journal
+FAC::cs,FAC,cs,POWER,2,2,7,1,journal
+FAC::csp,FAC,csp,POWER,2,2,5,1,journal
+FAC::css,FAC,css,POWER,2,2,4,1,journal
+FAC::dam,FAC,dam,WATER,15,24,43,2,both
+FAC::damaged line,FAC,damaged line,POWER,2,4,4,2,journal
+FAC::data center,FAC,data center,CYBER,5,6,8,2,journal
+FAC::dds,FAC,dds,COUPLED,2,2,3,1,journal
+FAC::demand node,FAC,demand node,WATER,9,11,13,2,journal
+FAC::depot,FAC,depot,COUPLED,2,3,5,2,journal
+FAC::des,FAC,des,WATER,3,3,9,1,journal
+FAC::desalination,FAC,desalination,WATER,18,18,37,1,journal
+FAC::desalination facility,FAC,desalination facility,WATER,5,5,5,1,journal
+FAC::desalination plant,FAC,desalination plant,WATER,20,21,104,2,journal
+FAC::desalination system,FAC,desalination system,WATER,4,4,9,1,journal
+FAC::desalination technology,FAC,desalination technology,WATER,2,3,3,2,journal
+FAC::desalination unit,FAC,desalination unit,WATER,9,14,21,2,journal
+FAC::desalinator,FAC,desalinator,WATER,2,3,8,2,journal
+FAC::dg unit,FAC,dg unit,POWER,5,7,11,2,journal
+FAC::dg1,FAC,dg1,POWER,2,2,3,1,journal
+FAC::dg2,FAC,dg2,POWER,3,3,5,1,journal
+FAC::dg3,FAC,dg3,POWER,2,2,2,1,journal
+FAC::dg4,FAC,dg4,POWER,2,2,2,1,journal
+FAC::diesel generation,FAC,diesel generation,POWER,2,3,3,2,journal
+FAC::diesel generator,FAC,diesel generator,POWER,17,26,41,4,both
+FAC::dispatchable generator,FAC,dispatchable generator,POWER,2,2,6,1,journal
+FAC::distributed energy resource,FAC,distributed energy resource,POWER,3,6,6,3,journal
+FAC::distributed generator,FAC,distributed generator,POWER,23,68,128,14,journal
+FAC::distribution circuit,FAC,distribution circuit,POWER,2,2,3,1,journal
+FAC::distribution component,FAC,distribution component,POWER,2,2,2,1,journal
+FAC::distribution feeder,FAC,distribution feeder,POWER,3,3,3,1,both
+FAC::distribution line,FAC,distribution line,POWER,15,23,35,4,journal
+FAC::distribution network,FAC,distribution network,WATER,6,6,9,1,journal
+FAC::distribution network line,FAC,distribution network line,POWER,3,3,3,1,journal
+FAC::distribution node,FAC,distribution node,POWER,3,4,4,2,journal
+FAC::distribution pipeline,FAC,distribution pipeline,WATER,3,3,3,1,journal
+FAC::distribution pole,FAC,distribution pole,POWER,2,3,4,2,journal
+FAC::distribution substation,FAC,distribution substation,POWER,6,14,31,5,journal
+FAC::distribution system,FAC,distribution system,POWER,3,3,3,1,journal
+FAC::drainage pipe,FAC,drainage pipe,WATER,2,2,4,1,journal
+FAC::drainage pump,FAC,drainage pump,WATER,4,4,23,1,journal
+FAC::drv,FAC,drv,WATER,2,3,20,2,journal
+FAC::dry cooling,FAC,dry cooling,POWER,5,6,8,2,both
+FAC::ductile iron,FAC,ductile iron,WATER,2,3,4,2,journal
+FAC::ductile iron pipe,FAC,ductile iron pipe,WATER,2,4,9,2,journal
+FAC::eb,FAC,eb,COUPLED,3,3,12,1,journal
+FAC::ec,FAC,ec,COUPLED,2,2,3,1,journal
+FAC::educational facility,FAC,educational facility,UNKNOWN,2,2,2,1,journal
+FAC::el,FAC,el,COUPLED,2,2,2,1,journal
+FAC::el unit,FAC,el unit,COUPLED,2,4,9,2,journal
+FAC::electric boiler,FAC,electric boiler,COUPLED,2,5,16,3,journal
+FAC::electric buse,FAC,electric buse,COUPLED,5,5,7,1,journal
+FAC::electric chiller,FAC,electric chiller,POWER,2,3,3,2,journal
+FAC::electric energy storage,FAC,electric energy storage,POWER,3,4,4,2,both
+FAC::electric generator,FAC,electric generator,POWER,2,2,2,1,grey
+FAC::electric heater,FAC,electric heater,COUPLED,2,2,2,1,journal
+FAC::electric power facility,FAC,electric power facility,POWER,2,2,2,1,journal
+FAC::electric pump,FAC,electric pump,COUPLED,4,4,5,1,journal
+FAC::electric transmission,FAC,electric transmission,POWER,2,2,3,1,journal
+FAC::electric vehicle,FAC,electric vehicle,COUPLED,4,8,8,3,journal
+FAC::electric water pump,FAC,electric water pump,COUPLED,2,2,4,1,journal
+FAC::electrical equipment,FAC,electrical equipment,POWER,2,2,2,1,journal
+FAC::electrical facility,FAC,electrical facility,POWER,3,3,3,1,journal
+FAC::electrical line,FAC,electrical line,POWER,2,2,2,1,journal
+FAC::electrical load,FAC,electrical load,POWER,2,2,3,1,journal
+FAC::electricity distribution line,FAC,electricity distribution line,POWER,2,2,3,1,journal
+FAC::electricity driven water pump,FAC,electricity driven water pump,WATER,2,2,3,1,journal
+FAC::electricity infrastructure,FAC,electricity infrastructure,POWER,2,2,2,1,journal
+FAC::electricity pole,FAC,electricity pole,POWER,2,2,2,1,journal
+FAC::electrolyser,FAC,electrolyser,COUPLED,3,3,5,1,journal
+FAC::electrolysis,FAC,electrolysis,COUPLED,4,4,9,1,journal
+FAC::electrolyzer,FAC,electrolyzer,COUPLED,5,9,30,2,journal
+FAC::emergency communication vehicle,FAC,emergency communication vehicle,CYBER,3,3,3,1,journal
+FAC::emergency generator,FAC,emergency generator,POWER,6,8,11,2,both
+FAC::energy hub,FAC,energy hub,COUPLED,2,3,3,2,journal
+FAC::energy storage,FAC,energy storage,POWER,10,13,14,3,journal
+FAC::energy storage device,FAC,energy storage device,POWER,2,2,2,1,journal
+FAC::energy storage facility,FAC,energy storage facility,POWER,2,2,3,1,journal
+FAC::energy storage system,FAC,energy storage system,POWER,10,15,17,3,journal
+FAC::energy storage unit,FAC,energy storage unit,POWER,6,8,9,2,journal
+FAC::ess,FAC,ess,POWER,6,6,19,1,journal
+FAC::ess unit,FAC,ess unit,POWER,3,5,6,2,journal
+FAC::esss,FAC,esss,POWER,3,3,6,1,journal
+FAC::ev,FAC,ev,POWER,2,2,3,1,journal
+FAC::ev charging station,FAC,ev charging station,COUPLED,4,4,6,1,journal
+FAC::evc,FAC,evc,COUPLED,2,2,8,1,journal
+FAC::evcss,FAC,evcss,POWER,2,2,10,1,journal
+FAC::evs,FAC,evs,COUPLED,4,4,8,1,journal
+FAC::fc,FAC,fc,POWER,2,2,2,1,journal
+FAC::fc unit,FAC,fc unit,COUPLED,2,4,10,2,journal
+FAC::fcss,FAC,fcss,COUPLED,3,3,4,1,journal
+FAC::feather river,FAC,feather river,WATER,2,2,3,1,journal
+FAC::feeder,FAC,feeder,POWER,2,3,3,2,journal
+FAC::filtration system,FAC,filtration system,WATER,2,2,5,1,journal
+FAC::fire department,FAC,fire department,COUPLED,3,3,3,1,both
+FAC::fire hydrant,FAC,fire hydrant,WATER,3,5,10,2,journal
+FAC::fire station,FAC,fire station,COUPLED,9,9,20,1,both
+FAC::fixed speed pump,FAC,fixed speed pump,WATER,3,4,4,2,journal
+FAC::flexible load,FAC,flexible load,COUPLED,2,2,2,1,journal
+FAC::freshwater,FAC,freshwater,WATER,2,2,2,1,journal
+FAC::freshwater reservoir,FAC,freshwater reservoir,WATER,2,4,8,2,journal
+FAC::fuel based generator,FAC,fuel based generator,POWER,2,2,3,1,journal
+FAC::fuel cell,FAC,fuel cell,POWER,6,11,22,4,journal
+FAC::fuel tank,FAC,fuel tank,POWER,2,3,3,2,journal
+FAC::g1,FAC,g1,POWER,3,3,5,1,journal
+FAC::g2,FAC,g2,POWER,3,3,3,1,journal
+FAC::g3,FAC,g3,POWER,2,2,2,1,journal
+FAC::gas,FAC,gas,POWER,5,5,5,1,journal
+FAC::gas compressor,FAC,gas compressor,UNKNOWN,4,6,23,2,journal
+FAC::gas fired generator,FAC,gas fired generator,POWER,2,3,6,2,journal
+FAC::gas fired unit,FAC,gas fired unit,POWER,3,3,7,1,journal
+FAC::gas generation,FAC,gas generation,POWER,2,2,3,1,both
+FAC::gas node,FAC,gas node,POWER,3,3,3,1,journal
+FAC::gas pipeline,FAC,gas pipeline,POWER,10,14,16,2,journal
+FAC::gas plant,FAC,gas plant,POWER,3,3,5,1,both
+FAC::gas power plant,FAC,gas power plant,POWER,5,8,14,3,journal
+FAC::gas production facility,FAC,gas production facility,COUPLED,2,2,2,1,grey
+FAC::gas source,FAC,gas source,POWER,2,4,5,3,journal
+FAC::gas station,FAC,gas station,UNKNOWN,2,3,5,2,journal
+FAC::gas storage,FAC,gas storage,POWER,2,3,7,2,journal
+FAC::gas turbine,FAC,gas turbine,POWER,5,11,33,4,both
+FAC::gas well,FAC,gas well,POWER,3,3,5,1,journal
+FAC::gate station,FAC,gate station,POWER,6,6,14,1,journal
+FAC::generating facility,FAC,generating facility,POWER,2,2,2,1,both
+FAC::generating unit,FAC,generating unit,POWER,4,7,20,3,both
+FAC::generation capacity,FAC,generation capacity,POWER,2,2,2,1,journal
+FAC::generation plant,FAC,generation plant,POWER,3,3,3,1,both
+FAC::generation unit,FAC,generation unit,POWER,3,5,5,2,journal
+FAC::generator,FAC,generator,POWER,32,50,67,2,both
+FAC::geothermal,FAC,geothermal,POWER,5,5,6,1,journal
+FAC::grid,FAC,grid,POWER,2,2,3,1,journal
+FAC::grid component,FAC,grid component,POWER,3,3,3,1,journal
+FAC::grid exit point,FAC,grid exit point,POWER,2,3,3,2,journal
+FAC::groundwater,FAC,groundwater,WATER,2,2,3,1,journal
+FAC::groundwater extraction,FAC,groundwater extraction,WATER,2,2,2,1,journal
+FAC::groundwater pumping,FAC,groundwater pumping,WATER,5,5,7,1,journal
+FAC::groundwater storage,FAC,groundwater storage,WATER,2,2,3,1,journal
+FAC::gs,FAC,gs,UNKNOWN,2,2,2,1,journal
+FAC::heat exchange station,FAC,heat exchange station,COUPLED,2,2,2,1,journal
+FAC::heat exchanger,FAC,heat exchanger,COUPLED,3,4,5,2,journal
+FAC::heat pump,FAC,heat pump,COUPLED,5,7,19,3,journal
+FAC::heat storage,FAC,heat storage,POWER,2,2,3,1,journal
+FAC::hess,FAC,hess,POWER,3,3,20,1,journal
+FAC::high pressure pump,FAC,high pressure pump,WATER,3,5,9,2,journal
+FAC::high voltage line,FAC,high voltage line,POWER,3,3,4,1,journal
+FAC::high voltage transmission line,FAC,high voltage transmission line,POWER,4,4,7,1,journal
+FAC::hmg1,FAC,hmg1,WATER,2,2,3,1,journal
+FAC::hoover dam,FAC,hoover dam,COUPLED,3,3,3,1,both
+FAC::hospital,FAC,hospital,COUPLED,15,22,33,2,both
+FAC::hp,FAC,hp,POWER,2,2,3,1,journal
+FAC::hss,FAC,hss,POWER,2,2,7,1,journal
+FAC::hydro,FAC,hydro,POWER,2,2,4,1,journal
+FAC::hydro generation,FAC,hydro generation,POWER,3,3,3,1,journal
+FAC::hydro infrastructure,FAC,hydro infrastructure,COUPLED,2,2,2,1,journal
+FAC::hydro plant,FAC,hydro plant,POWER,2,2,3,1,journal
+FAC::hydro power plant,FAC,hydro power plant,POWER,3,3,11,1,journal
+FAC::hydro reservoir,FAC,hydro reservoir,WATER,2,3,9,2,journal
+FAC::hydroelectric,FAC,hydroelectric,COUPLED,4,4,4,1,journal
+FAC::hydroelectric and thermal desalination plant,FAC,hydroelectric and thermal desalination plant,COUPLED,3,3,3,1,journal
+FAC::hydroelectric dam,FAC,hydroelectric dam,COUPLED,2,2,2,1,journal
+FAC::hydroelectric plant,FAC,hydroelectric plant,COUPLED,7,7,7,1,journal
+FAC::hydroelectric turbine,FAC,hydroelectric turbine,COUPLED,2,2,2,1,journal
+FAC::hydrogen energy storage system,FAC,hydrogen energy storage system,COUPLED,2,4,6,3,journal
+FAC::hydrogen production,FAC,hydrogen production,COUPLED,3,3,3,1,journal
+FAC::hydrogen refueling station,FAC,hydrogen refueling station,COUPLED,2,2,11,1,journal
+FAC::hydrogen storage,FAC,hydrogen storage,COUPLED,3,3,4,1,journal
+FAC::hydrogen storage system,FAC,hydrogen storage system,POWER,5,6,11,2,journal
+FAC::hydrogen storage tank,FAC,hydrogen storage tank,COUPLED,3,3,7,1,journal
+FAC::hydrogen tank,FAC,hydrogen tank,COUPLED,2,3,10,2,journal
+FAC::hydropower,FAC,hydropower,POWER,26,26,65,1,journal
+FAC::hydropower dam,FAC,hydropower dam,COUPLED,3,4,8,2,journal
+FAC::hydropower generation,FAC,hydropower generation,COUPLED,11,11,17,1,journal
+FAC::hydropower generator,FAC,hydropower generator,POWER,3,3,4,1,journal
+FAC::hydropower infrastructure,FAC,hydropower infrastructure,POWER,2,2,5,1,journal
+FAC::hydropower plant,FAC,hydropower plant,COUPLED,18,18,39,1,journal
+FAC::hydropower reservoir,FAC,hydropower reservoir,COUPLED,5,8,14,2,journal
+FAC::hydropower resource,FAC,hydropower resource,COUPLED,3,4,4,2,both
+FAC::infrastructure,FAC,infrastructure,WATER,2,2,2,1,both
+FAC::insulator,FAC,insulator,POWER,2,3,3,2,journal
+FAC::inverter,FAC,inverter,POWER,2,3,4,2,both
+FAC::irrigation system,FAC,irrigation system,WATER,2,2,3,1,journal
+FAC::junction,FAC,junction,WATER,10,10,17,1,journal
+FAC::junction node,FAC,junction node,WATER,3,3,4,1,journal
+FAC::kamchay,FAC,kamchay,WATER,2,2,6,1,journal
+FAC::kirirom i,FAC,kirirom i,COUPLED,2,2,4,1,journal
+FAC::kirirom iii,FAC,kirirom iii,COUPLED,2,2,4,1,journal
+FAC::l1,FAC,l1,POWER,2,2,2,1,journal
+FAC::lake,FAC,lake,WATER,2,4,4,3,journal
+FAC::lake powell,FAC,lake powell,WATER,2,2,2,1,journal
+FAC::landline,FAC,landline,CYBER,2,2,2,1,both
+FAC::large pump,FAC,large pump,WATER,3,3,4,1,journal
+FAC::large pumping station,FAC,large pumping station,WATER,2,2,2,1,journal
+FAC::levee,FAC,levee,WATER,3,3,3,1,journal
+FAC::lift pump,FAC,lift pump,WATER,2,2,9,1,journal
+FAC::line,FAC,line,POWER,10,12,12,2,both
+FAC::lines 4 5,FAC,lines 4 5,POWER,2,2,2,1,journal
+FAC::link,FAC,link,COUPLED,2,2,3,1,journal
+FAC::load,FAC,load,POWER,2,2,2,1,journal
+FAC::load 1,FAC,load 1,COUPLED,2,2,2,1,journal
+FAC::load bus,FAC,load bus,POWER,2,2,2,1,journal
+FAC::load node,FAC,load node,POWER,4,6,7,2,journal
+FAC::local river,FAC,local river,WATER,2,2,2,1,journal
+FAC::local substation,FAC,local substation,POWER,2,2,2,1,journal
+FAC::lower colorado river,FAC,lower colorado river,WATER,2,2,2,1,both
+FAC::lower reservoir,FAC,lower reservoir,WATER,2,2,6,1,journal
+FAC::lr chrum,FAC,lr chrum,COUPLED,2,2,4,1,journal
+FAC::main feeder,FAC,main feeder,POWER,2,2,2,1,journal
+FAC::main pipe,FAC,main pipe,WATER,4,5,5,2,journal
+FAC::main substation,FAC,main substation,POWER,4,5,7,2,journal
+FAC::manhole,FAC,manhole,WATER,3,6,8,2,journal
+FAC::med,FAC,med,WATER,2,2,6,1,journal
+FAC::meg,FAC,meg,POWER,3,4,23,2,journal
+FAC::memg,FAC,memg,COUPLED,2,4,8,2,journal
+FAC::mer,FAC,mer,POWER,3,3,6,1,journal
+FAC::mess,FAC,mess,POWER,2,2,13,1,journal
+FAC::methanation reactor,FAC,methanation reactor,COUPLED,2,3,15,2,journal
+FAC::mg,FAC,mg,POWER,3,3,8,1,journal
+FAC::mgs,FAC,mgs,POWER,2,2,10,1,journal
+FAC::microgrid,FAC,microgrid,POWER,9,13,22,2,journal
+FAC::microgrids type 1,FAC,microgrids type 1,POWER,2,2,2,1,journal
+FAC::microgrids type 2,FAC,microgrids type 2,POWER,2,2,2,1,journal
+FAC::military facility,FAC,military facility,UNKNOWN,2,2,2,1,both
+FAC::missouri river,FAC,missouri river,WATER,2,2,2,1,journal
+FAC::mobile emergency generator,FAC,mobile emergency generator,POWER,4,7,9,3,journal
+FAC::mobile emergency resource,FAC,mobile emergency resource,POWER,2,4,4,3,journal
+FAC::mobile energy source,FAC,mobile energy source,POWER,2,2,2,1,journal
+FAC::mobile energy storage system,FAC,mobile energy storage system,POWER,4,6,7,3,journal
+FAC::mobile power source,FAC,mobile power source,POWER,3,3,3,1,journal
+FAC::msf,FAC,msf,WATER,2,2,9,1,journal
+FAC::msf plant,FAC,msf plant,COUPLED,2,2,2,1,journal
+FAC::multipurpose reservoir,FAC,multipurpose reservoir,COUPLED,2,2,2,1,both
+FAC::natural gas,FAC,natural gas,POWER,6,9,10,2,journal
+FAC::natural gas compressor station,FAC,natural gas compressor station,POWER,3,3,3,1,both
+FAC::natural gas generator,FAC,natural gas generator,POWER,3,3,6,1,both
+FAC::natural gas pipeline,FAC,natural gas pipeline,UNKNOWN,3,5,5,2,journal
+FAC::natural gas power plant,FAC,natural gas power plant,POWER,2,2,2,1,both
+FAC::natural gas source,FAC,natural gas source,POWER,2,3,7,2,journal
+FAC::node,FAC,node,WATER,6,9,11,2,journal
+FAC::nuclear,FAC,nuclear,POWER,9,9,11,1,journal
+FAC::nuclear generation,FAC,nuclear generation,POWER,5,5,9,1,journal
+FAC::nuclear plant,FAC,nuclear plant,POWER,6,6,9,1,both
+FAC::nuclear power,FAC,nuclear power,POWER,4,4,4,1,journal
+FAC::nuclear power plant,FAC,nuclear power plant,POWER,10,10,21,1,both
+FAC::ocgt,FAC,ocgt,POWER,2,2,2,1,journal
+FAC::once through,FAC,once through,COUPLED,3,3,3,1,journal
+FAC::once through cooling,FAC,once through cooling,POWER,4,4,4,1,both
+FAC::once through cooling system,FAC,once through cooling system,COUPLED,4,4,6,1,both
+FAC::one reservoir (node 1),FAC,one reservoir (node 1),WATER,2,2,2,1,journal
+FAC::one water treatment plant,FAC,one water treatment plant,WATER,2,2,2,1,journal
+FAC::onshore wind,FAC,onshore wind,POWER,2,2,2,1,journal
+FAC::onshore wind turbine,FAC,onshore wind turbine,POWER,2,2,2,1,journal
+FAC::overcurrent relay,FAC,overcurrent relay,POWER,2,2,2,1,journal
+FAC::overhead line,FAC,overhead line,POWER,4,4,5,1,journal
+FAC::overhead power line,FAC,overhead power line,POWER,4,4,6,1,journal
+FAC::p2g,FAC,p2g,COUPLED,4,4,8,1,journal
+FAC::p2g facility,FAC,p2g facility,COUPLED,2,4,13,2,journal
+FAC::p2gs,FAC,p2gs,COUPLED,3,3,3,1,journal
+FAC::pat,FAC,pat,COUPLED,4,6,43,2,journal
+FAC::pdn component,FAC,pdn component,POWER,2,2,3,1,journal
+FAC::pdn node,FAC,pdn node,POWER,4,6,8,2,journal
+FAC::pdn pole,FAC,pdn pole,POWER,2,2,2,1,journal
+FAC::penstock,FAC,penstock,POWER,2,3,3,2,journal
+FAC::persian gulf,FAC,persian gulf,WATER,2,2,2,1,journal
+FAC::photovoltaic,FAC,photovoltaic,POWER,16,57,88,11,both
+FAC::photovoltaic (pv) panel,FAC,photovoltaic (pv) panel,POWER,3,3,3,1,journal
+FAC::photovoltaic (pv) plant,FAC,photovoltaic (pv) plant,POWER,2,2,2,1,journal
+FAC::photovoltaic (pv) system,FAC,photovoltaic (pv) system,POWER,2,2,2,1,journal
+FAC::photovoltaic generation,FAC,photovoltaic generation,POWER,4,5,6,2,journal
+FAC::photovoltaic panel,FAC,photovoltaic panel,POWER,4,4,6,1,both
+FAC::photovoltaic power generation,FAC,photovoltaic power generation,POWER,2,2,2,1,journal
+FAC::photovoltaic system,FAC,photovoltaic system,POWER,3,3,6,1,journal
+FAC::photovoltaic unit,FAC,photovoltaic unit,POWER,2,2,2,1,journal
+FAC::pipe,FAC,pipe,WATER,31,40,64,2,both
+FAC::pipe network,FAC,pipe network,WATER,4,4,5,1,journal
+FAC::pipe segment,FAC,pipe segment,WATER,2,3,3,2,journal
+FAC::pipe valve,FAC,pipe valve,WATER,2,2,3,1,journal
+FAC::pipeline,FAC,pipeline,WATER,38,59,87,2,both
+FAC::pipeline network,FAC,pipeline network,WATER,2,2,2,1,journal
+FAC::plant,FAC,plant,WATER,2,2,2,1,journal
+FAC::platte river,FAC,platte river,WATER,2,2,2,1,journal
+FAC::pn,FAC,pn,POWER,2,2,2,1,journal
+FAC::pole,FAC,pole,POWER,6,7,11,2,journal
+FAC::police station,FAC,police station,UNKNOWN,3,3,9,1,both
+FAC::portable generator,FAC,portable generator,POWER,2,4,4,2,both
+FAC::power,FAC,power,POWER,2,2,2,1,journal
+FAC::power cable,FAC,power cable,POWER,2,3,3,2,journal
+FAC::power distribution node,FAC,power distribution node,POWER,2,2,4,1,journal
+FAC::power driven drainage pump,FAC,power driven drainage pump,COUPLED,2,2,3,1,journal
+FAC::power gate station,FAC,power gate station,POWER,2,2,2,1,journal
+FAC::power generation facility,FAC,power generation facility,POWER,2,2,2,1,journal
+FAC::power generator,FAC,power generator,POWER,5,6,7,2,journal
+FAC::power line,FAC,power line,POWER,25,34,52,2,both
+FAC::power node,FAC,power node,POWER,6,8,18,2,journal
+FAC::power plant,FAC,power plant,POWER,56,60,122,2,both
+FAC::power plant 1,FAC,power plant 1,POWER,2,2,3,1,journal
+FAC::power plant cooling,FAC,power plant cooling,POWER,2,2,2,1,journal
+FAC::power pole,FAC,power pole,POWER,4,7,15,2,journal
+FAC::power station,FAC,power station,POWER,7,7,17,1,journal
+FAC::power substation,FAC,power substation,POWER,51,125,267,7,both
+FAC::power supply node,FAC,power supply node,POWER,3,4,5,2,journal
+FAC::power to gas,FAC,power to gas,COUPLED,2,2,3,1,journal
+FAC::pressure booster pump,FAC,pressure booster pump,WATER,3,3,4,1,journal
+FAC::pressure reducing valve,FAC,pressure reducing valve,WATER,3,6,7,3,journal
+FAC::pressure tank,FAC,pressure tank,WATER,2,2,2,1,journal
+FAC::ps1,FAC,ps1,WATER,2,2,2,1,journal
+FAC::ps2,FAC,ps2,WATER,2,2,2,1,journal
+FAC::ps3,FAC,ps3,WATER,2,2,2,1,journal
+FAC::pump,FAC,pump,WATER,73,73,228,1,both
+FAC::pump 1 and 2,FAC,pump 1 and 2,WATER,2,2,2,1,journal
+FAC::pump as turbines (pats),FAC,pump as turbines (pats),COUPLED,2,2,2,1,journal
+FAC::pump node,FAC,pump node,WATER,2,2,2,1,journal
+FAC::pump's motor drive,FAC,pump's motor drive,COUPLED,2,2,2,1,journal
+FAC::pumped hydro storage,FAC,pumped hydro storage,COUPLED,3,7,7,3,journal
+FAC::pumped storage,FAC,pumped storage,COUPLED,4,4,6,1,journal
+FAC::pumped storage hydropower,FAC,pumped storage hydropower,COUPLED,4,9,9,4,journal
+FAC::pumped storage system,FAC,pumped storage system,COUPLED,2,2,17,1,journal
+FAC::pumping,FAC,pumping,WATER,5,5,5,1,journal
+FAC::pumping load,FAC,pumping load,COUPLED,2,2,3,1,journal
+FAC::pumping plant,FAC,pumping plant,WATER,3,3,33,1,journal
+FAC::pumping station,FAC,pumping station,WATER,57,102,249,9,both
+FAC::pumping station 1,FAC,pumping station 1,WATER,2,2,9,1,journal
+FAC::pumping station 2,FAC,pumping station 2,WATER,3,3,10,1,journal
+FAC::pumping system,FAC,pumping system,WATER,6,6,7,1,journal
+FAC::pv capacity,FAC,pv capacity,POWER,2,2,2,1,journal
+FAC::pv farm,FAC,pv farm,POWER,2,3,3,2,journal
+FAC::pv generation,FAC,pv generation,POWER,5,5,7,1,journal
+FAC::pv inverter,FAC,pv inverter,POWER,2,2,2,1,journal
+FAC::pv unit,FAC,pv unit,POWER,4,7,13,2,journal
+FAC::pvs,FAC,pvs,POWER,6,6,13,1,journal
+FAC::railway,FAC,railway,UNKNOWN,2,3,3,2,journal
+FAC::rcs,FAC,rcs,COUPLED,2,2,3,1,journal
+FAC::recirculating cooling system,FAC,recirculating cooling system,COUPLED,2,2,2,1,both
+FAC::refinery,FAC,refinery,UNKNOWN,2,3,3,2,both
+FAC::refinery plant,FAC,refinery plant,POWER,2,2,2,1,journal
+FAC::remote controlled switch,FAC,remote controlled switch,POWER,2,3,5,2,journal
+FAC::remote terminal unit,FAC,remote terminal unit,CYBER,2,4,4,3,both
+FAC::remotely controlled switch,FAC,remotely controlled switch,POWER,2,3,6,2,journal
+FAC::renewable,FAC,renewable,POWER,3,3,4,1,journal
+FAC::renewable dgs,FAC,renewable dgs,POWER,2,2,4,1,journal
+FAC::renewable energy source,FAC,renewable energy source,POWER,11,13,14,2,journal
+FAC::renewable generation,FAC,renewable generation,POWER,4,5,6,2,journal
+FAC::renewable generator,FAC,renewable generator,POWER,3,3,3,1,journal
+FAC::renewable power generation,FAC,renewable power generation,POWER,2,2,2,1,journal
+FAC::repair crew,FAC,repair crew,COUPLED,3,4,5,2,journal
+FAC::res,FAC,res,POWER,3,3,6,1,journal
+FAC::reservoir,FAC,reservoir,WATER,56,92,172,2,both
+FAC::reservoir i,FAC,reservoir i,WATER,2,3,3,2,journal
+FAC::reservoir node,FAC,reservoir node,WATER,4,5,5,2,journal
+FAC::reservoir storage,FAC,reservoir storage,WATER,5,6,7,2,journal
+FAC::residential,FAC,residential,COUPLED,3,3,3,1,journal
+FAC::residential building,FAC,residential building,COUPLED,6,7,14,2,journal
+FAC::residential house,FAC,residential house,POWER,2,2,2,1,journal
+FAC::ress,FAC,ress,POWER,2,2,4,1,journal
+FAC::reverse osmosis,FAC,reverse osmosis,WATER,2,3,3,2,journal
+FAC::reverse osmosis (ro) membrane,FAC,reverse osmosis (ro) membrane,WATER,2,2,2,1,journal
+FAC::river,FAC,river,WATER,4,8,8,2,journal
+FAC::river network,FAC,river network,WATER,2,2,2,1,journal
+FAC::ro,FAC,ro,WATER,4,4,13,1,journal
+FAC::ro desalination,FAC,ro desalination,WATER,2,2,3,1,journal
+FAC::ro desalination plant,FAC,ro desalination plant,WATER,3,3,16,1,journal
+FAC::ro membrane,FAC,ro membrane,WATER,5,7,16,2,journal
+FAC::ro plant,FAC,ro plant,WATER,3,3,13,1,journal
+FAC::ro unit,FAC,ro unit,WATER,2,4,10,2,journal
+FAC::road,FAC,road,UNKNOWN,10,14,26,2,journal
+FAC::road infrastructure,FAC,road infrastructure,UNKNOWN,3,3,4,1,journal
+FAC::road network,FAC,road network,UNKNOWN,5,5,9,1,journal
+FAC::road segment,FAC,road segment,UNKNOWN,3,4,6,2,journal
+FAC::sacramento river,FAC,sacramento river,WATER,3,3,3,1,journal
+FAC::salt river,FAC,salt river,WATER,2,2,2,1,journal
+FAC::san joaquin river,FAC,san joaquin river,WATER,2,3,3,2,journal
+FAC::satellite phone,FAC,satellite phone,CYBER,2,2,2,1,both
+FAC::scada,FAC,scada,CYBER,3,4,6,2,journal
+FAC::scada system,FAC,scada system,CYBER,5,5,6,1,journal
+FAC::school,FAC,school,UNKNOWN,3,3,3,1,journal
+FAC::seawater desalination,FAC,seawater desalination,WATER,5,6,8,2,journal
+FAC::seawater reservoir,FAC,seawater reservoir,WATER,2,3,3,2,journal
+FAC::secondary tank,FAC,secondary tank,WATER,2,2,5,1,journal
+FAC::sensing line,FAC,sensing line,POWER,2,2,3,1,grey
+FAC::sensor,FAC,sensor,CYBER,3,3,3,1,journal
+FAC::server,FAC,server,CYBER,4,4,6,1,both
+FAC::service reservoir,FAC,service reservoir,WATER,2,3,15,2,journal
+FAC::sewer,FAC,sewer,WATER,2,3,6,2,journal
+FAC::sewer channel,FAC,sewer channel,WATER,2,3,8,2,journal
+FAC::sewer network,FAC,sewer network,WATER,2,2,3,1,journal
+FAC::shelter,FAC,shelter,COUPLED,2,2,2,1,journal
+FAC::sluice,FAC,sluice,WATER,2,3,7,2,journal
+FAC::sluice gate,FAC,sluice gate,WATER,4,5,7,2,both
+FAC::smart meter,FAC,smart meter,CYBER,4,4,6,1,journal
+FAC::snake river,FAC,snake river,WATER,4,4,5,1,journal
+FAC::solar,FAC,solar,POWER,21,21,33,1,journal
+FAC::solar and wind power,FAC,solar and wind power,POWER,2,2,2,1,journal
+FAC::solar cell,FAC,solar cell,POWER,2,2,2,1,journal
+FAC::solar energy,FAC,solar energy,POWER,2,2,2,1,journal
+FAC::solar farm,FAC,solar farm,POWER,2,3,4,2,journal
+FAC::solar generation,FAC,solar generation,POWER,2,2,2,1,both
+FAC::solar panel,FAC,solar panel,POWER,8,10,20,2,journal
+FAC::solar photovoltaic (pv) generation unit,FAC,solar photovoltaic (pv) generation unit,POWER,2,2,2,1,journal
+FAC::solar photovoltaic system,FAC,solar photovoltaic system,POWER,2,2,2,1,journal
+FAC::solar plant,FAC,solar plant,POWER,2,2,3,1,journal
+FAC::solar power,FAC,solar power,POWER,6,6,9,1,journal
+FAC::solar pv capacity,FAC,solar pv capacity,POWER,2,2,2,1,journal
+FAC::solar pv generation unit,FAC,solar pv generation unit,POWER,2,2,2,1,journal
+FAC::solar system,FAC,solar system,POWER,2,2,2,1,journal
+FAC::solar thermal,FAC,solar thermal,POWER,5,5,7,1,journal
+FAC::solid oxide fuel cell,FAC,solid oxide fuel cell,POWER,2,3,13,2,journal
+FAC::source node,FAC,source node,POWER,3,5,5,3,journal
+FAC::spillway,FAC,spillway,POWER,2,2,2,1,journal
+FAC::st,FAC,st,POWER,3,3,6,1,journal
+FAC::state water project,FAC,state water project,WATER,2,2,2,1,journal
+FAC::steam coal,FAC,steam coal,POWER,2,2,2,1,journal
+FAC::steam power plant,FAC,steam power plant,POWER,2,2,4,1,both
+FAC::steam turbine,FAC,steam turbine,POWER,4,8,12,4,journal
+FAC::steel,FAC,steel,WATER,2,2,3,1,journal
+FAC::steel pipe,FAC,steel pipe,WATER,2,3,5,2,journal
+FAC::storage,FAC,storage,POWER,4,4,4,1,journal
+FAC::storage device,FAC,storage device,POWER,2,2,2,1,journal
+FAC::storage facility,FAC,storage facility,WATER,7,10,15,3,both
+FAC::storage reservoir,FAC,storage reservoir,WATER,7,8,9,2,journal
+FAC::storage unit,FAC,storage unit,POWER,4,7,7,2,journal
+FAC::substation node,FAC,substation node,POWER,4,6,7,2,journal
+FAC::supervisory control and data acquisition (scada) system,FAC,supervisory control and data acquisition (scada) system,CYBER,7,7,7,1,journal
+FAC::supply node,FAC,supply node,COUPLED,3,5,6,2,journal
+FAC::supply pump,FAC,supply pump,WATER,2,2,2,1,journal
+FAC::switch,FAC,switch,POWER,8,9,9,2,both
+FAC::switchgear,FAC,switchgear,POWER,2,2,4,1,journal
+FAC::synchronous generator,FAC,synchronous generator,POWER,2,2,3,1,journal
+FAC::tank,FAC,tank,WATER,34,54,134,2,both
+FAC::tank node,FAC,tank node,WATER,2,2,2,1,journal
+FAC::tatay,FAC,tatay,COUPLED,2,2,4,1,journal
+FAC::tbs,FAC,tbs,POWER,2,2,8,1,journal
+FAC::telecommunication infrastructure,FAC,telecommunication infrastructure,CYBER,2,2,2,1,journal
+FAC::tennessee river,FAC,tennessee river,WATER,2,2,2,1,both
+FAC::thermal desalination,FAC,thermal desalination,WATER,4,4,4,1,journal
+FAC::thermal energy storage,FAC,thermal energy storage,POWER,3,5,6,3,journal
+FAC::thermal generation,FAC,thermal generation,POWER,2,2,2,1,journal
+FAC::thermal generation unit,FAC,thermal generation unit,POWER,2,2,4,1,journal
+FAC::thermal generator,FAC,thermal generator,POWER,4,5,6,2,journal
+FAC::thermal power generation,FAC,thermal power generation,POWER,3,3,3,1,journal
+FAC::thermal power generation facility,FAC,thermal power generation facility,POWER,2,2,2,1,journal
+FAC::thermal power generator,FAC,thermal power generator,POWER,2,2,3,1,journal
+FAC::thermal power plant,FAC,thermal power plant,POWER,26,47,96,4,both
+FAC::thermal storage unit,FAC,thermal storage unit,POWER,2,3,3,2,journal
+FAC::thermal unit,FAC,thermal unit,POWER,4,5,12,2,journal
+FAC::thermoelectric capacity,FAC,thermoelectric capacity,POWER,2,2,2,1,journal
+FAC::thermoelectric cooling,FAC,thermoelectric cooling,POWER,2,2,2,1,journal
+FAC::thermoelectric generation,FAC,thermoelectric generation,COUPLED,3,3,6,1,journal
+FAC::thermoelectric power generation,FAC,thermoelectric power generation,POWER,4,4,4,1,journal
+FAC::three tank,FAC,three tank,WATER,2,2,3,1,journal
+FAC::tie line,FAC,tie line,POWER,3,7,14,4,journal
+FAC::tie switch,FAC,tie switch,POWER,2,4,8,3,journal
+FAC::tower,FAC,tower,POWER,7,8,10,2,journal
+FAC::traditional dgs,FAC,traditional dgs,POWER,2,2,7,1,journal
+FAC::traditional unit,FAC,traditional unit,POWER,2,3,3,2,journal
+FAC::traffic light,FAC,traffic light,COUPLED,5,10,22,3,journal
+FAC::transformer,FAC,transformer,POWER,16,19,24,2,journal
+FAC::transformer substation,FAC,transformer substation,POWER,3,4,5,2,journal
+FAC::transmission and distribution line,FAC,transmission and distribution line,POWER,2,2,3,1,journal
+FAC::transmission element,FAC,transmission element,POWER,2,3,3,2,both
+FAC::transmission equipment,FAC,transmission equipment,POWER,2,2,3,1,both
+FAC::transmission facility,FAC,transmission facility,POWER,4,4,6,1,both
+FAC::transmission line,FAC,transmission line,POWER,38,64,112,7,both
+FAC::transmission network,FAC,transmission network,POWER,2,2,3,1,journal
+FAC::transmission node,FAC,transmission node,POWER,3,4,6,2,journal
+FAC::transmission pipeline,FAC,transmission pipeline,WATER,2,2,2,1,journal
+FAC::transmission substation,FAC,transmission substation,POWER,9,17,38,5,both
+FAC::transmission system,FAC,transmission system,POWER,2,2,2,1,journal
+FAC::transmission tower,FAC,transmission tower,POWER,8,10,18,3,journal
+FAC::transmitter,FAC,transmitter,POWER,3,3,4,1,both
+FAC::transportation infrastructure,FAC,transportation infrastructure,UNKNOWN,3,3,3,1,both
+FAC::transshipment node,FAC,transshipment node,COUPLED,4,5,5,2,journal
+FAC::treatment,FAC,treatment,WATER,4,5,7,2,journal
+FAC::treatment plant,FAC,treatment plant,WATER,14,14,22,1,journal
+FAC::tunnel,FAC,tunnel,WATER,4,4,4,1,journal
+FAC::turbine,FAC,turbine,POWER,12,19,27,2,both
+FAC::two pump station,FAC,two pump station,WATER,2,2,2,1,journal
+FAC::udn channel,FAC,udn channel,WATER,2,2,5,1,journal
+FAC::udn node,FAC,udn node,WATER,2,2,3,1,journal
+FAC::underground cable,FAC,underground cable,POWER,3,3,6,1,journal
+FAC::underground pipeline,FAC,underground pipeline,COUPLED,2,3,3,2,journal
+FAC::underground reservoir,FAC,underground reservoir,WATER,3,3,3,1,journal
+FAC::unit 2,FAC,unit 2,POWER,2,2,2,1,journal
+FAC::unit 3,FAC,unit 3,POWER,2,2,2,1,journal
+FAC::upstream reservoir,FAC,upstream reservoir,WATER,5,6,7,2,journal
+FAC::utility pole,FAC,utility pole,POWER,3,3,7,1,journal
+FAC::valve,FAC,valve,WATER,17,22,35,2,both
+FAC::variable speed pump,FAC,variable speed pump,WATER,8,13,37,3,journal
+FAC::variable speed water pump,FAC,variable speed water pump,WATER,3,4,7,2,journal
+FAC::vsc,FAC,vsc,POWER,2,3,6,2,journal
+FAC::vsp,FAC,vsp,WATER,2,2,11,1,journal
+FAC::w1,FAC,w1,WATER,3,3,3,1,journal
+FAC::w2,FAC,w2,WATER,3,3,3,1,journal
+FAC::w3,FAC,w3,WATER,2,2,2,1,journal
+FAC::wastewater treatment,FAC,wastewater treatment,WATER,4,4,6,1,journal
+FAC::wastewater treatment facility,FAC,wastewater treatment facility,WATER,3,3,3,1,journal
+FAC::wastewater treatment plant,FAC,wastewater treatment plant,WATER,13,23,95,5,both
+FAC::water booster pressure system,FAC,water booster pressure system,WATER,2,3,4,2,journal
+FAC::water canal,FAC,water canal,WATER,2,2,3,1,journal
+FAC::water demand node,FAC,water demand node,WATER,3,5,7,2,journal
+FAC::water dependent thermoelectric plant,FAC,water dependent thermoelectric plant,COUPLED,2,2,2,1,journal
+FAC::water desalination,FAC,water desalination,WATER,3,3,4,1,journal
+FAC::water desalination and treatment plant,FAC,water desalination and treatment plant,WATER,2,2,3,1,journal
+FAC::water desalination plant,FAC,water desalination plant,WATER,4,4,17,1,journal
+FAC::water desalination system,FAC,water desalination system,WATER,4,5,5,2,journal
+FAC::water desalination unit,FAC,water desalination unit,WATER,2,4,5,3,journal
+FAC::water distribution,FAC,water distribution,WATER,2,2,2,1,journal
+FAC::water distribution network,FAC,water distribution network,WATER,3,4,4,2,journal
+FAC::water distribution node,FAC,water distribution node,WATER,3,3,12,1,journal
+FAC::water distribution pipeline,FAC,water distribution pipeline,WATER,3,4,5,2,journal
+FAC::water facility,FAC,water facility,WATER,5,6,8,2,both
+FAC::water infrastructure,FAC,water infrastructure,WATER,3,3,3,1,journal
+FAC::water network,FAC,water network,WATER,3,3,3,1,journal
+FAC::water network pump,FAC,water network pump,WATER,2,2,9,1,journal
+FAC::water node,FAC,water node,WATER,9,12,15,2,journal
+FAC::water pipeline,FAC,water pipeline,WATER,20,52,80,4,journal
+FAC::water plant,FAC,water plant,WATER,14,14,35,1,journal
+FAC::water pump,FAC,water pump,WATER,60,63,218,2,both
+FAC::water pump in node 33,FAC,water pump in node 33,WATER,3,3,5,1,journal
+FAC::water pump in node 5,FAC,water pump in node 5,WATER,2,2,4,1,journal
+FAC::water pumping plant,FAC,water pumping plant,WATER,2,2,2,1,journal
+FAC::water recycling,FAC,water recycling,WATER,2,2,4,1,journal
+FAC::water reservoir,FAC,water reservoir,WATER,13,24,30,2,both
+FAC::water source,FAC,water source,WATER,6,10,10,2,journal
+FAC::water station,FAC,water station,WATER,3,3,12,1,journal
+FAC::water storage,FAC,water storage,WATER,7,7,18,1,journal
+FAC::water storage agent,FAC,water storage agent,WATER,2,2,3,1,journal
+FAC::water storage capacity,FAC,water storage capacity,WATER,2,2,2,1,journal
+FAC::water storage facility,FAC,water storage facility,WATER,7,9,19,2,journal
+FAC::water storage reservoir,FAC,water storage reservoir,WATER,2,2,2,1,journal
+FAC::water storage tank,FAC,water storage tank,WATER,37,147,280,13,both
+FAC::water supply,FAC,water supply,WATER,4,5,5,2,journal
+FAC::water supply facility,FAC,water supply facility,WATER,4,5,6,2,journal
+FAC::water supply node,FAC,water supply node,WATER,2,3,4,2,journal
+FAC::water supply pipe,FAC,water supply pipe,WATER,2,3,10,2,journal
+FAC::water supply pipeline,FAC,water supply pipeline,WATER,4,6,6,2,journal
+FAC::water supply plant,FAC,water supply plant,WATER,3,3,3,1,journal
+FAC::water system pipe,FAC,water system pipe,WATER,2,2,2,1,journal
+FAC::water system pumping station,FAC,water system pumping station,WATER,2,2,2,1,journal
+FAC::water tanker,FAC,water tanker,WATER,2,2,4,1,journal
+FAC::water tower,FAC,water tower,WATER,8,13,31,3,both
+FAC::water treatment,FAC,water treatment,WATER,3,6,6,3,journal
+FAC::water treatment and desalination plant,FAC,water treatment and desalination plant,WATER,3,3,10,1,journal
+FAC::water treatment plant,FAC,water treatment plant,WATER,30,50,125,10,both
+FAC::water truck,FAC,water truck,WATER,2,2,3,1,journal
+FAC::water utility,FAC,water utility,WATER,2,2,2,1,journal
+FAC::waterwork,FAC,waterwork,WATER,2,2,8,1,journal
+FAC::wbp,FAC,wbp,WATER,2,2,2,1,journal
+FAC::wds component,FAC,wds component,WATER,2,2,3,1,journal
+FAC::wds node,FAC,wds node,WATER,4,4,4,1,journal
+FAC::wds pump,FAC,wds pump,WATER,4,4,8,1,journal
+FAC::wds pumping station,FAC,wds pumping station,WATER,3,3,5,1,journal
+FAC::weather station,FAC,weather station,CYBER,2,2,2,1,journal
+FAC::weir,FAC,weir,WATER,2,2,2,1,journal
+FAC::well,FAC,well,WATER,5,7,14,2,both
+FAC::wet cooling tower,FAC,wet cooling tower,COUPLED,4,7,10,2,both
+FAC::wind,FAC,wind,POWER,28,28,46,1,journal
+FAC::wind farm,FAC,wind farm,POWER,7,13,22,2,both
+FAC::wind generation,FAC,wind generation,POWER,4,5,6,2,both
+FAC::wind generation plant,FAC,wind generation plant,POWER,2,2,2,1,journal
+FAC::wind generation unit,FAC,wind generation unit,POWER,3,4,4,2,journal
+FAC::wind offshore,FAC,wind offshore,POWER,2,2,2,1,journal
+FAC::wind plant,FAC,wind plant,POWER,3,3,3,1,both
+FAC::wind power,FAC,wind power,POWER,8,8,11,1,journal
+FAC::wind power generation,FAC,wind power generation,POWER,2,2,2,1,journal
+FAC::wind turbine,FAC,wind turbine,POWER,24,43,71,6,both
+FAC::wind turbine generator,FAC,wind turbine generator,POWER,2,2,2,1,both
+FAC::wind unit,FAC,wind unit,POWER,2,3,10,2,both
+FAC::wn,FAC,wn,WATER,2,2,2,1,journal
+FAC::wp,FAC,wp,WATER,4,4,6,1,journal
+FAC::wp1,FAC,wp1,WATER,2,2,4,1,journal
+FAC::wp2,FAC,wp2,WATER,2,2,4,1,journal
+FAC::wp3,FAC,wp3,WATER,2,2,5,1,journal
+FAC::wps,FAC,wps,WATER,6,6,18,1,journal
+FAC::wpss,FAC,wpss,WATER,2,2,7,1,journal
+FAC::wss,FAC,wss,WATER,2,2,4,1,journal
+FAC::wst,FAC,wst,WATER,2,4,10,2,journal
+FAC::wt,FAC,wt,POWER,4,4,9,1,journal
+FAC::wt unit,FAC,wt unit,POWER,2,3,3,2,journal
+FAC::wts,FAC,wts,WATER,6,6,10,1,journal
+IMP::cascading effect,IMP,cascading effect,COUPLED,2,2,2,1,journal
+IMP::cascading failure,IMP,cascading failure,COUPLED,2,3,3,2,journal
+IMP::co2 emission,IMP,co2 emission,COUPLED,3,5,8,3,journal
+IMP::hydropower generation,IMP,hydropower generation,POWER,2,2,2,1,journal
+IMP::load shedding,IMP,load shedding,POWER,8,8,10,1,journal
+IMP::pga,IMP,pga,COUPLED,2,2,2,1,journal
+IMP::power deficit,IMP,power deficit,POWER,2,2,2,1,journal
+IMP::power loss,IMP,power loss,POWER,2,2,2,1,journal
+IMP::power outage,IMP,power outage,POWER,3,3,3,1,journal
+IMP::service disruption,IMP,service disruption,COUPLED,2,2,2,1,journal
+IMP::social vulnerability,IMP,social vulnerability,COUPLED,2,2,2,1,journal
+IMP::water shortage,IMP,water shortage,WATER,2,3,4,2,journal
+IND::aic,IND,aic,COUPLED,2,2,3,1,journal
+IND::betweenness centrality,IND,betweenness centrality,CYBER,4,5,5,2,journal
+IND::clustering coefficient,IND,clustering coefficient,COUPLED,2,2,2,1,journal
+IND::co2 emission,IND,co2 emission,COUPLED,3,4,6,2,journal
+IND::community resilience,IND,community resilience,UNKNOWN,2,2,3,1,journal
+IND::connectivity,IND,connectivity,COUPLED,3,3,3,1,journal
+IND::connectivity loss,IND,connectivity loss,COUPLED,4,4,11,1,journal
+IND::csr,IND,csr,COUPLED,2,2,5,1,journal
+IND::cvar,IND,cvar,COUPLED,3,3,4,1,journal
+IND::daily operating cost,IND,daily operating cost,COUPLED,2,2,2,1,journal
+IND::degree centrality,IND,degree centrality,COUPLED,2,3,3,2,journal
+IND::demand satisfaction,IND,demand satisfaction,WATER,2,2,2,1,journal
+IND::ds3,IND,ds3,CYBER,2,2,2,1,journal
+IND::ds4,IND,ds4,CYBER,2,2,2,1,journal
+IND::een,IND,een,POWER,3,3,6,1,journal
+IND::efficiency,IND,efficiency,COUPLED,2,2,2,1,journal
+IND::electric load,IND,electric load,POWER,4,10,11,5,journal
+IND::eue,IND,eue,POWER,2,2,2,1,both
+IND::evpi,IND,evpi,COUPLED,3,3,3,1,journal
+IND::failure probability,IND,failure probability,COUPLED,2,2,4,1,journal
+IND::frequency regulation service,IND,frequency regulation service,POWER,2,2,2,1,both
+IND::functionality curve,IND,functionality curve,COUPLED,3,3,5,1,journal
+IND::generation cost,IND,generation cost,POWER,2,2,2,1,journal
+IND::hydropower generation,IND,hydropower generation,POWER,3,3,4,1,journal
+IND::inoperability,IND,inoperability,COUPLED,2,2,2,1,journal
+IND::inundation depth,IND,inundation depth,WATER,4,5,8,2,journal
+IND::investment cost,IND,investment cost,COUPLED,2,2,2,1,journal
+IND::istr,IND,istr,COUPLED,2,2,4,1,journal
+IND::line flow,IND,line flow,POWER,3,3,3,1,journal
+IND::load curtailment,IND,load curtailment,POWER,3,4,5,2,journal
+IND::load loss,IND,load loss,POWER,4,4,4,1,both
+IND::load shedding,IND,load shedding,POWER,12,12,12,1,both
+IND::load shedding cost,IND,load shedding cost,POWER,3,5,5,2,journal
+IND::lost load,IND,lost load,COUPLED,2,2,2,1,journal
+IND::network connectivity,IND,network connectivity,COUPLED,2,2,2,1,journal
+IND::network efficiency,IND,network efficiency,COUPLED,4,4,7,1,journal
+IND::network performance,IND,network performance,COUPLED,2,2,2,1,journal
+IND::network resilience,IND,network resilience,COUPLED,3,3,3,1,journal
+IND::nodal voltage,IND,nodal voltage,POWER,2,2,3,1,journal
+IND::node degree,IND,node degree,COUPLED,3,3,3,1,journal
+IND::node voltage,IND,node voltage,POWER,2,2,2,1,journal
+IND::operating cost,IND,operating cost,POWER,2,2,2,1,journal
+IND::pareto front,IND,pareto front,COUPLED,2,4,4,2,journal
+IND::peak electricity demand,IND,peak electricity demand,POWER,2,2,2,1,journal
+IND::performance indicator,IND,performance indicator,WATER,3,4,4,2,both
+IND::pga,IND,pga,UNKNOWN,13,20,30,3,journal
+IND::pgd,IND,pgd,UNKNOWN,2,2,3,1,journal
+IND::pgv,IND,pgv,UNKNOWN,8,12,14,3,journal
+IND::power consumption,IND,power consumption,POWER,2,2,2,1,journal
+IND::power generation,IND,power generation,POWER,2,2,2,1,both
+IND::power load,IND,power load,POWER,3,5,5,2,journal
+IND::pressure requirement,IND,pressure requirement,WATER,2,2,2,1,journal
+IND::probability of failure,IND,probability of failure,COUPLED,2,2,2,1,journal
+IND::probability of liquefaction,IND,probability of liquefaction,UNKNOWN,2,2,2,1,journal
+IND::r(t),IND,r(t),COUPLED,2,2,2,1,journal
+IND::ra,IND,ra,COUPLED,2,2,7,1,journal
+IND::rapidity,IND,rapidity,COUPLED,4,4,8,1,journal
+IND::rd,IND,rd,COUPLED,2,2,5,1,journal
+IND::recovery time,IND,recovery time,COUPLED,2,3,3,2,journal
+IND::reliability indice,IND,reliability indice,COUPLED,2,2,2,1,journal
+IND::repair rate,IND,repair rate,WATER,3,4,4,2,journal
+IND::reserve capacity,IND,reserve capacity,POWER,2,3,3,2,journal
+IND::reserve margin,IND,reserve margin,POWER,4,5,5,2,both
+IND::resilience,IND,resilience,COUPLED,12,18,22,3,journal
+IND::resilience assessment metric,IND,resilience assessment metric,COUPLED,2,2,2,1,journal
+IND::resilience index,IND,resilience index,COUPLED,9,24,41,5,both
+IND::resilience indicator,IND,resilience indicator,COUPLED,3,4,4,2,journal
+IND::resilience indice,IND,resilience indice,WATER,2,2,2,1,journal
+IND::resourcefulness,IND,resourcefulness,COUPLED,2,2,3,1,journal
+IND::restoration curve,IND,restoration curve,COUPLED,3,3,4,1,journal
+IND::restoration time,IND,restoration time,UNKNOWN,2,2,2,1,journal
+IND::ri,IND,ri,COUPLED,3,3,4,1,journal
+IND::rm,IND,rm,POWER,2,2,2,1,journal
+IND::robustness,IND,robustness,COUPLED,3,3,6,1,journal
+IND::root mean square error,IND,root mean square error,COUPLED,2,3,3,2,journal
+IND::rq,IND,rq,COUPLED,2,2,6,1,journal
+IND::saidi,IND,saidi,POWER,3,3,6,1,both
+IND::seismic resilience,IND,seismic resilience,COUPLED,4,4,4,1,journal
+IND::service level,IND,service level,COUPLED,2,3,3,2,journal
+IND::social vulnerability,IND,social vulnerability,UNKNOWN,2,2,2,1,journal
+IND::system average interruption duration index,IND,system average interruption duration index,POWER,2,2,2,1,grey
+IND::system performance,IND,system performance,COUPLED,2,2,2,1,journal
+IND::system reliability,IND,system reliability,COUPLED,3,3,3,1,journal
+IND::system resilience curve,IND,system resilience curve,COUPLED,2,2,2,1,journal
+IND::system robustness,IND,system robustness,COUPLED,5,5,5,1,journal
+IND::system vulnerability,IND,system vulnerability,COUPLED,2,2,2,1,journal
+IND::total cost,IND,total cost,COUPLED,2,2,2,1,journal
+IND::total operation cost,IND,total operation cost,COUPLED,3,3,3,1,journal
+IND::traffic congestion,IND,traffic congestion,POWER,2,2,2,1,journal
+IND::unmet demand,IND,unmet demand,COUPLED,5,5,9,1,journal
+IND::unserved energy,IND,unserved energy,POWER,2,2,4,1,both
+IND::voltage,IND,voltage,POWER,4,4,5,1,journal
+IND::vss,IND,vss,COUPLED,2,2,2,1,journal
+IND::vulnerability index,IND,vulnerability index,POWER,2,2,3,1,journal
+IND::water availability,IND,water availability,WATER,3,3,3,1,journal
+IND::water demand,IND,water demand,WATER,5,9,10,2,journal
+IND::water load,IND,water load,WATER,2,3,3,2,journal
+IND::water resilience index,IND,water resilience index,WATER,2,2,2,1,journal
+IND::water scarcity grid impact factor,IND,water scarcity grid impact factor,COUPLED,2,5,6,4,journal
+IND::wsgif,IND,wsgif,COUPLED,2,2,3,1,journal
+MTH::ac optimal power flow,MTH,ac optimal power flow,POWER,2,4,6,3,journal
+MTH::ac optimal power flow (acopf) model,MTH,ac optimal power flow (acopf) model,POWER,2,2,2,1,journal
+MTH::active and reactive power balance,MTH,active and reactive power balance,POWER,2,2,2,1,journal
+MTH::adjacency matrice,MTH,adjacency matrice,UNKNOWN,3,3,3,1,journal
+MTH::adjacency matrix,MTH,adjacency matrix,COUPLED,2,2,2,1,journal
+MTH::admm,MTH,admm,COUPLED,3,4,6,2,journal
+MTH::agent based,MTH,agent based,COUPLED,2,2,2,1,journal
+MTH::agent based model,MTH,agent based model,COUPLED,6,16,17,8,journal
+MTH::ahp,MTH,ahp,COUPLED,2,2,7,1,journal
+MTH::alternating direction method of multiplier,MTH,alternating direction method of multiplier,COUPLED,4,4,4,1,journal
+MTH::arcgis,MTH,arcgis,CYBER,2,2,2,1,journal
+MTH::backward reduction algorithm,MTH,backward reduction algorithm,COUPLED,2,2,2,1,journal
+MTH::bayesian network,MTH,bayesian network,COUPLED,6,8,17,3,journal
+MTH::bayesian network model,MTH,bayesian network model,CYBER,2,2,2,1,journal
+MTH::benders decomposition,MTH,benders decomposition,COUPLED,3,3,7,1,journal
+MTH::betweenness,MTH,betweenness,COUPLED,3,3,5,1,journal
+MTH::betweenness centrality,MTH,betweenness centrality,CYBER,4,4,4,1,journal
+MTH::bi level model,MTH,bi level model,POWER,2,2,3,1,journal
+MTH::big m method,MTH,big m method,COUPLED,8,10,11,2,journal
+MTH::bilevel optimization model,MTH,bilevel optimization model,COUPLED,2,2,2,1,journal
+MTH::binary variable,MTH,binary variable,COUPLED,2,2,2,1,journal
+MTH::bureau of public roads (bpr) function,MTH,bureau of public roads (bpr) function,POWER,2,2,2,1,journal
+MTH::c&cg algorithm,MTH,c&cg algorithm,COUPLED,4,6,11,2,journal
+MTH::capacity constraint,MTH,capacity constraint,COUPLED,2,2,2,1,journal
+MTH::cascading failure,MTH,cascading failure,UNKNOWN,2,2,2,1,journal
+MTH::cascading failure analysis,MTH,cascading failure analysis,COUPLED,2,2,3,1,journal
+MTH::cascading failure model,MTH,cascading failure model,COUPLED,2,2,6,1,journal
+MTH::cascading water shortage analysis model,MTH,cascading water shortage analysis model,COUPLED,2,2,2,1,journal
+MTH::causal loop diagram,MTH,causal loop diagram,COUPLED,2,2,3,1,journal
+MTH::ccsm4,MTH,ccsm4,UNKNOWN,2,2,2,1,journal
+MTH::cell transmission model,MTH,cell transmission model,COUPLED,2,3,3,2,journal
+MTH::co optimization,MTH,co optimization,COUPLED,2,2,3,1,journal
+MTH::co optimization model,MTH,co optimization model,COUPLED,6,6,16,1,journal
+MTH::column and constraint generation,MTH,column and constraint generation,UNKNOWN,2,2,2,1,journal
+MTH::column and constraint generation algorithm,MTH,column and constraint generation algorithm,COUPLED,3,3,4,1,journal
+MTH::complex network,MTH,complex network,COUPLED,2,2,2,1,journal
+MTH::complex network theory,MTH,complex network theory,COUPLED,2,2,2,1,journal
+MTH::conditional probability table,MTH,conditional probability table,CYBER,2,4,5,2,journal
+MTH::conditional value at risk,MTH,conditional value at risk,COUPLED,3,6,7,3,journal
+MTH::conopt solver,MTH,conopt solver,CYBER,2,2,2,1,journal
+MTH::convex combination triangulation method,MTH,convex combination triangulation method,WATER,2,2,2,1,journal
+MTH::convex relaxation,MTH,convex relaxation,COUPLED,3,3,3,1,journal
+MTH::coupled model,MTH,coupled model,COUPLED,2,2,2,1,journal
+MTH::cplex,MTH,cplex,CYBER,5,7,8,2,journal
+MTH::crossover,MTH,crossover,COUPLED,2,2,2,1,journal
+MTH::darcy weisbach equation,MTH,darcy weisbach equation,WATER,4,4,5,1,journal
+MTH::data driven method,MTH,data driven method,COUPLED,3,3,3,1,journal
+MTH::day ahead economic dispatch model,MTH,day ahead economic dispatch model,POWER,2,2,3,1,journal
+MTH::dbn method,MTH,dbn method,UNKNOWN,2,2,2,1,journal
+MTH::dbn model,MTH,dbn model,CYBER,2,2,3,1,journal
+MTH::dc optimal power flow,MTH,dc optimal power flow,POWER,2,3,5,2,journal
+MTH::dc power flow,MTH,dc power flow,POWER,3,3,3,1,journal
+MTH::dc power flow approximation,MTH,dc power flow approximation,POWER,2,2,4,1,journal
+MTH::dc power flow model,MTH,dc power flow model,POWER,2,2,7,1,journal
+MTH::deep neural network,MTH,deep neural network,COUPLED,2,2,3,1,journal
+MTH::deep reinforcement learning,MTH,deep reinforcement learning,CYBER,3,4,4,2,journal
+MTH::degree centrality,MTH,degree centrality,COUPLED,2,2,3,1,journal
+MTH::demand response,MTH,demand response,POWER,3,4,4,2,journal
+MTH::dependency graph,MTH,dependency graph,COUPLED,2,2,2,1,journal
+MTH::deterministic model,MTH,deterministic model,COUPLED,4,4,5,1,journal
+MTH::digital twin,MTH,digital twin,CYBER,2,3,6,2,journal
+MTH::digital twin technology,MTH,digital twin technology,CYBER,2,3,5,2,journal
+MTH::dijkstra's algorithm,MTH,dijkstra's algorithm,COUPLED,2,2,3,1,journal
+MTH::direct current (dc) power flow model,MTH,direct current (dc) power flow model,POWER,2,2,2,1,journal
+MTH::directed acyclic graph,MTH,directed acyclic graph,CYBER,2,3,3,2,journal
+MTH::directed graph,MTH,directed graph,POWER,2,3,3,2,journal
+"MTH::directed graph g = (n, a)",MTH,"directed graph g = (n, a)",COUPLED,2,2,2,1,journal
+MTH::distflow equation,MTH,distflow equation,POWER,2,2,2,1,journal
+MTH::distflow model,MTH,distflow model,POWER,3,3,4,1,journal
+MTH::distributionally robust optimization,MTH,distributionally robust optimization,COUPLED,3,6,7,2,journal
+MTH::dro,MTH,dro,COUPLED,2,2,3,1,journal
+MTH::dro approach,MTH,dro approach,COUPLED,2,2,2,1,journal
+MTH::dry cooling,MTH,dry cooling,COUPLED,2,2,2,1,journal
+MTH::dynamic bayesian network,MTH,dynamic bayesian network,COUPLED,2,6,17,3,journal
+MTH::dynamic inoperability input output model,MTH,dynamic inoperability input output model,COUPLED,4,10,26,5,journal
+MTH::dynamic network flow,MTH,dynamic network flow,COUPLED,2,2,2,1,journal
+MTH::economic dispatch,MTH,economic dispatch,POWER,6,6,12,1,journal
+MTH::economic dispatch model,MTH,economic dispatch model,POWER,2,2,2,1,journal
+MTH::economic model,MTH,economic model,COUPLED,3,3,3,1,journal
+MTH::eigenvector centrality,MTH,eigenvector centrality,CYBER,2,2,2,1,journal
+MTH::electricity production cost model,MTH,electricity production cost model,POWER,3,3,4,1,journal
+MTH::energy model,MTH,energy model,POWER,2,2,2,1,journal
+MTH::epanet,MTH,epanet,WATER,20,23,55,3,journal
+MTH::epanet software,MTH,epanet software,WATER,3,3,3,1,journal
+MTH::epanetcpa,MTH,epanetcpa,WATER,2,2,2,1,journal
+MTH::eq. (1),MTH,eq. (1),WATER,5,5,5,1,journal
+MTH::eq. (3),MTH,eq. (3),WATER,3,3,3,1,journal
+MTH::eq. (4),MTH,eq. (4),COUPLED,3,3,3,1,journal
+MTH::eq. (7),MTH,eq. (7),POWER,2,2,2,1,journal
+MTH::equality constraint,MTH,equality constraint,COUPLED,2,2,2,1,journal
+MTH::euclidean distance,MTH,euclidean distance,CYBER,2,2,3,1,journal
+MTH::fault tree,MTH,fault tree,COUPLED,2,3,5,2,journal
+MTH::fault tree analysis,MTH,fault tree analysis,COUPLED,3,3,4,1,journal
+MTH::fault tree model,MTH,fault tree model,COUPLED,3,3,4,1,journal
+MTH::fdm,MTH,fdm,COUPLED,2,2,4,1,journal
+MTH::finite difference method,MTH,finite difference method,UNKNOWN,2,3,3,2,journal
+MTH::flood model,MTH,flood model,WATER,2,2,5,1,journal
+MTH::floyd warshall algorithm,MTH,floyd warshall algorithm,CYBER,2,2,3,1,journal
+MTH::fragility analysis,MTH,fragility analysis,COUPLED,2,2,2,1,journal
+MTH::fragility curve,MTH,fragility curve,COUPLED,12,24,35,4,journal
+MTH::fragility model,MTH,fragility model,COUPLED,4,4,6,1,journal
+MTH::frequency regulation,MTH,frequency regulation,POWER,3,3,5,1,journal
+MTH::frequency regulation market,MTH,frequency regulation market,POWER,2,2,2,1,journal
+MTH::functional coupling strength,MTH,functional coupling strength,COUPLED,2,2,4,1,journal
+MTH::gam,MTH,gam,CYBER,6,7,7,2,journal
+MTH::gas pressure drop equation,MTH,gas pressure drop equation,UNKNOWN,2,2,2,1,journal
+MTH::gcm,MTH,gcm,COUPLED,5,6,7,2,journal
+MTH::general algebraic modeling system,MTH,general algebraic modeling system,CYBER,2,3,3,2,journal
+MTH::genetic algorithm,MTH,genetic algorithm,COUPLED,10,19,36,5,journal
+MTH::geographic information system,MTH,geographic information system,CYBER,3,3,3,1,journal
+MTH::gfdl cm3,MTH,gfdl cm3,UNKNOWN,2,2,2,1,journal
+MTH::gfdl esm2m,MTH,gfdl esm2m,UNKNOWN,2,2,2,1,journal
+MTH::global circulation model,MTH,global circulation model,COUPLED,2,3,6,2,journal
+MTH::gmpe,MTH,gmpe,UNKNOWN,2,2,2,1,journal
+MTH::graph theory,MTH,graph theory,COUPLED,9,9,12,1,journal
+MTH::greedy search algorithm,MTH,greedy search algorithm,COUPLED,2,2,2,1,journal
+MTH::ground motion prediction equation,MTH,ground motion prediction equation,POWER,3,6,6,4,journal
+MTH::gurobi,MTH,gurobi,CYBER,7,11,13,2,journal
+MTH::hazen williams equation,MTH,hazen williams equation,WATER,2,3,3,2,journal
+MTH::hazus,MTH,hazus,COUPLED,3,3,6,1,journal
+MTH::hazus mh,MTH,hazus mh,COUPLED,3,3,6,1,journal
+MTH::heuristic algorithm,MTH,heuristic algorithm,CYBER,2,2,3,1,journal
+MTH::hydraulic analysis,MTH,hydraulic analysis,WATER,5,5,5,1,journal
+MTH::hydraulic model,MTH,hydraulic model,WATER,5,5,9,1,journal
+MTH::hydrodynamic model,MTH,hydrodynamic model,WATER,2,2,3,1,journal
+MTH::hydrodynamic pde,MTH,hydrodynamic pde,WATER,2,2,2,1,journal
+MTH::hydrologic model,MTH,hydrologic model,WATER,2,2,5,1,journal
+MTH::hydrological model,MTH,hydrological model,WATER,3,3,3,1,journal
+MTH::ifa,MTH,ifa,COUPLED,2,2,3,1,journal
+MTH::ignition model,MTH,ignition model,UNKNOWN,2,2,2,1,journal
+MTH::iim,MTH,iim,COUPLED,2,2,2,1,journal
+MTH::independent operation model,MTH,independent operation model,COUPLED,2,2,4,1,journal
+MTH::information gap decision theory,MTH,information gap decision theory,UNKNOWN,4,4,4,1,journal
+MTH::infoworks icm,MTH,infoworks icm,WATER,3,3,4,1,journal
+MTH::interdependence fragility algorithm,MTH,interdependence fragility algorithm,COUPLED,2,3,5,2,journal
+MTH::interdependence matrice,MTH,interdependence matrice,COUPLED,2,2,3,1,journal
+MTH::interdependence matrix,MTH,interdependence matrix,COUPLED,2,2,2,1,journal
+MTH::interdependent fragility algorithm,MTH,interdependent fragility algorithm,COUPLED,2,2,4,1,journal
+MTH::interdependent fragility curve,MTH,interdependent fragility curve,COUPLED,2,2,3,1,journal
+MTH::jacobian matrix,MTH,jacobian matrix,COUPLED,2,2,5,1,journal
+MTH::k means clustering,MTH,k means clustering,CYBER,4,4,4,1,journal
+MTH::k means clustering method,MTH,k means clustering method,UNKNOWN,2,2,4,1,journal
+MTH::latin hypercube sampling,MTH,latin hypercube sampling,CYBER,2,3,3,2,journal
+MTH::latin hypercube sampling method,MTH,latin hypercube sampling method,COUPLED,3,3,4,1,journal
+MTH::linear model,MTH,linear model,UNKNOWN,2,2,2,1,journal
+MTH::linear programming,MTH,linear programming,COUPLED,2,2,2,1,journal
+MTH::linearization technique,MTH,linearization technique,UNKNOWN,2,2,2,1,journal
+MTH::load duration curve,MTH,load duration curve,POWER,2,2,2,1,journal
+MTH::lognormal distribution,MTH,lognormal distribution,POWER,2,3,3,2,journal
+MTH::markov chain,MTH,markov chain,COUPLED,2,2,8,1,journal
+MTH::markov chain model,MTH,markov chain model,UNKNOWN,2,2,3,1,journal
+MTH::mathematical model,MTH,mathematical model,COUPLED,2,2,2,1,journal
+MTH::matlab,MTH,matlab,CYBER,8,8,12,1,journal
+MTH::matlab simulink,MTH,matlab simulink,UNKNOWN,2,2,2,1,journal
+MTH::matpower,MTH,matpower,POWER,2,2,2,1,journal
+MTH::mccormick envelope,MTH,mccormick envelope,COUPLED,3,3,3,1,journal
+MTH::milp,MTH,milp,COUPLED,12,41,58,10,journal
+MTH::milp framework,MTH,milp framework,COUPLED,2,2,3,1,journal
+MTH::milp optimization problem,MTH,milp optimization problem,COUPLED,3,3,3,1,journal
+MTH::minlp,MTH,minlp,COUPLED,6,17,19,6,journal
+MTH::mip,MTH,mip,COUPLED,2,2,2,1,journal
+MTH::mip model,MTH,mip model,COUPLED,2,2,4,1,journal
+MTH::misocp model,MTH,misocp model,COUPLED,2,2,4,1,journal
+MTH::mixed integer linear programming (milp) formulation,MTH,mixed integer linear programming (milp) formulation,UNKNOWN,3,3,4,1,journal
+MTH::mixed integer linear programming (milp) model,MTH,mixed integer linear programming (milp) model,COUPLED,2,2,2,1,journal
+MTH::mixed integer nonlinear programming (minlp) model,MTH,mixed integer nonlinear programming (minlp) model,COUPLED,2,2,2,1,journal
+MTH::mixed integer programming,MTH,mixed integer programming,COUPLED,2,6,8,3,journal
+MTH::mixed integer second order cone program,MTH,mixed integer second order cone program,COUPLED,2,6,7,5,journal
+MTH::mixed integer second order cone programming,MTH,mixed integer second order cone programming,COUPLED,2,3,3,2,journal
+MTH::model predictive control,MTH,model predictive control,COUPLED,2,3,4,2,journal
+MTH::modified viterbi algorithm,MTH,modified viterbi algorithm,POWER,3,3,4,1,journal
+MTH::monte carlo simulation,MTH,monte carlo simulation,COUPLED,19,47,62,9,journal
+MTH::monte carlo simulation method,MTH,monte carlo simulation method,UNKNOWN,2,2,2,1,journal
+MTH::mosart,MTH,mosart,WATER,3,3,4,1,journal
+MTH::mpc,MTH,mpc,COUPLED,2,2,9,1,journal
+MTH::multi agent model,MTH,multi agent model,COUPLED,2,2,2,1,journal
+MTH::multi agent reinforcement learning,MTH,multi agent reinforcement learning,CYBER,4,4,4,1,journal
+MTH::multi agent system model,MTH,multi agent system model,COUPLED,2,2,3,1,journal
+MTH::multi objective optimization,MTH,multi objective optimization,UNKNOWN,2,2,2,1,journal
+MTH::multi state diim,MTH,multi state diim,COUPLED,2,2,2,1,journal
+MTH::multiobjective optimization model,MTH,multiobjective optimization model,COUPLED,2,2,3,1,journal
+MTH::mutation,MTH,mutation,COUPLED,2,2,2,1,journal
+MTH::nested c&cg algorithm,MTH,nested c&cg algorithm,COUPLED,2,2,3,1,journal
+MTH::network based approach,MTH,network based approach,COUPLED,2,3,3,2,journal
+MTH::network model,MTH,network model,COUPLED,3,3,3,1,journal
+MTH::network theory,MTH,network theory,COUPLED,4,4,4,1,journal
+MTH::network topology,MTH,network topology,COUPLED,7,8,10,2,journal
+MTH::newton raphson method,MTH,newton raphson method,POWER,5,6,6,2,journal
+MTH::node degree,MTH,node degree,CYBER,2,2,2,1,journal
+MTH::non dominated sorting genetic algorithm ii,MTH,non dominated sorting genetic algorithm ii,UNKNOWN,2,2,2,1,journal
+MTH::nonlinear model,MTH,nonlinear model,UNKNOWN,2,2,2,1,journal
+MTH::normal distribution,MTH,normal distribution,UNKNOWN,2,2,2,1,journal
+MTH::nsga ii,MTH,nsga ii,COUPLED,4,4,8,1,journal
+MTH::once through cooling,MTH,once through cooling,COUPLED,2,2,2,1,journal
+MTH::optimal load shedding model,MTH,optimal load shedding model,POWER,2,2,2,1,journal
+MTH::optimal power flow,MTH,optimal power flow,POWER,2,4,4,2,journal
+MTH::optimization algorithm,MTH,optimization algorithm,COUPLED,2,4,4,2,journal
+MTH::optimization model,MTH,optimization model,COUPLED,15,15,23,1,journal
+MTH::optimization simulation model,MTH,optimization simulation model,COUPLED,2,3,7,2,journal
+MTH::osemosy,MTH,osemosy,POWER,2,2,2,1,journal
+MTH::parametric column and constraint generation,MTH,parametric column and constraint generation,UNKNOWN,2,2,2,1,journal
+MTH::pareto front,MTH,pareto front,COUPLED,3,3,3,1,journal
+MTH::pareto optimal solution,MTH,pareto optimal solution,COUPLED,5,6,7,2,journal
+MTH::particle swarm optimization,MTH,particle swarm optimization,UNKNOWN,4,7,8,3,journal
+MTH::pcm,MTH,pcm,COUPLED,2,2,2,1,journal
+MTH::penalty convex concave procedure,MTH,penalty convex concave procedure,COUPLED,2,2,2,1,journal
+MTH::piece wise linearization,MTH,piece wise linearization,COUPLED,4,4,4,1,journal
+MTH::piece wise linearization technique,MTH,piece wise linearization technique,UNKNOWN,2,2,3,1,journal
+MTH::piecewise linear approximation,MTH,piecewise linear approximation,UNKNOWN,2,2,2,1,journal
+MTH::piecewise linearization,MTH,piecewise linearization,UNKNOWN,2,2,2,1,journal
+MTH::plexos,MTH,plexos,POWER,4,4,10,1,journal
+MTH::plexos integrated energy model,MTH,plexos integrated energy model,COUPLED,2,2,2,1,journal
+MTH::poisson distribution,MTH,poisson distribution,WATER,5,5,5,1,journal
+MTH::power availability function,MTH,power availability function,COUPLED,2,2,2,1,journal
+MTH::power flow equation,MTH,power flow equation,POWER,2,2,2,1,journal
+MTH::power flow model,MTH,power flow model,POWER,2,2,4,1,journal
+MTH::power network model,MTH,power network model,POWER,2,3,5,2,journal
+MTH::power system model,MTH,power system model,POWER,7,8,13,2,journal
+MTH::pownet,MTH,pownet,POWER,3,3,12,1,journal
+MTH::preissmann implicit difference method,MTH,preissmann implicit difference method,WATER,2,2,3,1,journal
+MTH::probabilistic seismic hazard analysis,MTH,probabilistic seismic hazard analysis,COUPLED,2,3,7,2,journal
+MTH::production cost model,MTH,production cost model,POWER,3,3,4,1,journal
+MTH::promod,MTH,promod,POWER,4,4,7,1,journal
+MTH::proposed method,MTH,proposed method,COUPLED,3,3,3,1,journal
+MTH::pump scheduling,MTH,pump scheduling,WATER,2,2,2,1,journal
+MTH::pyomo,MTH,pyomo,CYBER,2,2,2,1,journal
+MTH::pypsa,MTH,pypsa,POWER,2,2,10,1,journal
+MTH::python,MTH,python,CYBER,2,2,2,1,journal
+MTH::pywr,MTH,pywr,WATER,2,2,2,1,journal
+MTH::rcp 4.5,MTH,rcp 4.5,COUPLED,2,2,2,1,journal
+MTH::rcp 8.5,MTH,rcp 8.5,COUPLED,2,2,2,1,journal
+MTH::reed,MTH,reed,POWER,2,2,7,1,journal
+MTH::reservoir model,MTH,reservoir model,WATER,3,3,5,1,journal
+MTH::reservoir system model,MTH,reservoir system model,WATER,2,2,6,1,journal
+MTH::resilience assessment,MTH,resilience assessment,COUPLED,2,2,2,1,journal
+MTH::reverse osmosis,MTH,reverse osmosis,WATER,2,3,3,2,journal
+MTH::risk averse stochastic programming,MTH,risk averse stochastic programming,COUPLED,2,2,2,1,journal
+MTH::riverware,MTH,riverware,WATER,2,2,2,1,journal
+MTH::ro,MTH,ro,COUPLED,3,3,17,1,journal
+MTH::robust optimization,MTH,robust optimization,COUPLED,5,7,8,2,journal
+MTH::rule based control strategy,MTH,rule based control strategy,COUPLED,2,2,3,1,journal
+MTH::rule curve,MTH,rule curve,WATER,2,3,4,2,journal
+MTH::scenario reduction technique,MTH,scenario reduction technique,UNKNOWN,3,3,3,1,journal
+MTH::scenario tree,MTH,scenario tree,POWER,2,2,2,1,journal
+MTH::sd model,MTH,sd model,COUPLED,2,2,3,1,journal
+MTH::seismic fragility analysis,MTH,seismic fragility analysis,COUPLED,3,3,3,1,journal
+MTH::seismic fragility model,MTH,seismic fragility model,COUPLED,2,2,7,1,journal
+MTH::sensitivity analysis,MTH,sensitivity analysis,COUPLED,5,5,6,1,journal
+MTH::service restoration method,MTH,service restoration method,COUPLED,2,2,3,1,journal
+MTH::simultaneous backward reduction method,MTH,simultaneous backward reduction method,UNKNOWN,2,2,2,1,journal
+MTH::single commodity flow method,MTH,single commodity flow method,POWER,2,5,5,3,journal
+MTH::sp,MTH,sp,POWER,2,2,2,1,journal
+MTH::spatial poisson process,MTH,spatial poisson process,WATER,2,2,2,1,journal
+MTH::sro,MTH,sro,COUPLED,2,2,3,1,journal
+MTH::stochastic framework,MTH,stochastic framework,COUPLED,2,2,2,1,journal
+MTH::stochastic model,MTH,stochastic model,COUPLED,2,2,3,1,journal
+MTH::stochastic optimization,MTH,stochastic optimization,COUPLED,4,5,6,2,journal
+MTH::stochastic programming,MTH,stochastic programming,COUPLED,4,5,5,2,journal
+MTH::stochastic programming model,MTH,stochastic programming model,UNKNOWN,2,2,2,1,journal
+MTH::switch,MTH,switch,POWER,2,2,5,1,journal
+MTH::switch model,MTH,switch model,POWER,2,2,3,1,journal
+MTH::swmm,MTH,swmm,WATER,2,5,17,3,journal
+MTH::system dynamics model,MTH,system dynamics model,COUPLED,3,3,3,1,journal
+MTH::systemic fragility curve,MTH,systemic fragility curve,COUPLED,2,2,2,1,journal
+MTH::time series power flow,MTH,time series power flow,POWER,2,2,2,1,journal
+MTH::topology based method,MTH,topology based method,COUPLED,2,2,2,1,journal
+MTH::topsis,MTH,topsis,COUPLED,2,2,3,1,journal
+MTH::tri level model,MTH,tri level model,POWER,3,3,4,1,journal
+MTH::tri level optimization model,MTH,tri level optimization model,POWER,4,4,4,1,journal
+MTH::two dimensional hydraulic model,MTH,two dimensional hydraulic model,WATER,2,2,2,1,journal
+MTH::two stage framework,MTH,two stage framework,COUPLED,2,2,2,1,journal
+MTH::two stage optimization,MTH,two stage optimization,COUPLED,2,2,2,1,journal
+MTH::two stage stochastic model,MTH,two stage stochastic model,POWER,4,4,4,1,journal
+MTH::two stage stochastic optimization model,MTH,two stage stochastic optimization model,COUPLED,2,2,3,1,journal
+MTH::two stage stochastic program,MTH,two stage stochastic program,COUPLED,4,5,8,2,journal
+MTH::two stage stochastic programming formulation,MTH,two stage stochastic programming formulation,COUPLED,2,2,2,1,journal
+MTH::two stage stochastic programming model,MTH,two stage stochastic programming model,COUPLED,4,4,7,1,journal
+MTH::unit commitment,MTH,unit commitment,POWER,2,3,3,2,journal
+MTH::unit commitment problem,MTH,unit commitment problem,POWER,2,3,3,2,journal
+MTH::variable infiltration capacity model,MTH,variable infiltration capacity model,WATER,3,3,3,1,journal
+MTH::vic,MTH,vic,WATER,2,2,2,1,journal
+MTH::voltage control,MTH,voltage control,POWER,2,2,2,1,journal
+MTH::vulnerability assessment,MTH,vulnerability assessment,POWER,2,3,3,2,journal
+MTH::vulnerability model,MTH,vulnerability model,POWER,2,2,2,1,journal
+MTH::water balance model,MTH,water balance model,WATER,2,4,4,2,journal
+MTH::water network model,MTH,water network model,WATER,2,2,4,1,journal
+MTH::water network tool for resilience,MTH,water network tool for resilience,WATER,3,5,5,2,journal
+MTH::water supply model,MTH,water supply model,WATER,2,2,2,1,journal
+MTH::water system model,MTH,water system model,WATER,4,4,10,1,journal
+MTH::wbm,MTH,wbm,WATER,2,2,4,1,journal
+MTH::wds model,MTH,wds model,WATER,2,2,2,1,journal
+MTH::wds optimization model,MTH,wds optimization model,COUPLED,2,2,4,1,journal
+MTH::weap,MTH,weap,WATER,4,4,4,1,journal
+MTH::weap platform,MTH,weap platform,WATER,2,2,2,1,journal
+MTH::weibull distribution,MTH,weibull distribution,UNKNOWN,6,6,7,1,journal
+MTH::western u.s. water system model,MTH,western u.s. water system model,WATER,2,2,4,1,journal
+MTH::western us water system model,MTH,western us water system model,COUPLED,2,3,3,2,journal
+MTH::weymouth equation,MTH,weymouth equation,POWER,4,4,4,1,journal
+MTH::weymouth gas flow equation,MTH,weymouth gas flow equation,POWER,2,2,2,1,journal
+MTH::wntr,MTH,wntr,WATER,3,3,7,1,journal
+MTH::wwsm,MTH,wwsm,WATER,3,3,16,1,journal
+SRC::access 1.0,SRC,access 1.0,UNKNOWN,2,2,4,1,journal
+SRC::ala 2001,SRC,ala 2001,UNKNOWN,2,2,2,1,journal
+SRC::applied energy,SRC,applied energy,UNKNOWN,2,2,2,1,journal
+SRC::bcc csm1 1,SRC,bcc csm1 1,UNKNOWN,2,2,4,1,journal
+SRC::bruneau et al,SRC,bruneau et al,UNKNOWN,2,2,2,1,journal
+SRC::bureau of reclamation,SRC,bureau of reclamation,WATER,2,2,2,1,journal
+SRC::cabinet office briefing room,SRC,cabinet office briefing room,UNKNOWN,2,2,3,1,journal
+SRC::caiso,SRC,caiso,POWER,2,2,3,1,journal
+SRC::california department of water resource,SRC,california department of water resource,WATER,2,2,2,1,journal
+SRC::canesm,SRC,canesm,UNKNOWN,2,2,4,1,journal
+SRC::ccsm,SRC,ccsm,UNKNOWN,2,2,3,1,journal
+SRC::ccsm4,SRC,ccsm4,UNKNOWN,3,3,8,1,journal
+SRC::clean water act,SRC,clean water act,WATER,4,4,4,1,journal
+SRC::cmcc cm,SRC,cmcc cm,UNKNOWN,2,2,3,1,journal
+SRC::cmcc cms,SRC,cmcc cms,UNKNOWN,2,2,3,1,journal
+SRC::cmip3,SRC,cmip3,CYBER,2,2,3,1,journal
+SRC::cmip5,SRC,cmip5,UNKNOWN,7,7,9,1,journal
+SRC::cnrm cm5,SRC,cnrm cm5,UNKNOWN,2,2,3,1,journal
+SRC::coal,SRC,coal,POWER,2,2,2,1,journal
+SRC::cplex,SRC,cplex,CYBER,7,7,8,1,journal
+SRC::department of homeland security,SRC,department of homeland security,UNKNOWN,2,2,2,1,journal
+SRC::digital elevation model,SRC,digital elevation model,WATER,2,3,3,2,journal
+SRC::dwr,SRC,dwr,UNKNOWN,2,2,2,1,journal
+SRC::energy information administration,SRC,energy information administration,COUPLED,3,5,5,2,journal
+SRC::epanet,SRC,epanet,WATER,8,8,9,1,journal
+SRC::european commission,SRC,european commission,UNKNOWN,2,2,2,1,journal
+SRC::federal emergency management agency,SRC,federal emergency management agency,UNKNOWN,5,10,11,2,journal
+SRC::fema,SRC,fema,UNKNOWN,5,5,6,1,journal
+SRC::fema 2003,SRC,fema 2003,UNKNOWN,2,2,4,1,journal
+SRC::fema 2009,SRC,fema 2009,UNKNOWN,2,2,2,1,journal
+SRC::gam,SRC,gam,CYBER,5,5,7,1,journal
+SRC::gcm,SRC,gcm,UNKNOWN,2,2,2,1,journal
+SRC::gfdl,SRC,gfdl,UNKNOWN,2,2,2,1,journal
+SRC::gfdl cm3,SRC,gfdl cm3,UNKNOWN,3,4,10,2,journal
+SRC::gfdl esm2m,SRC,gfdl esm2m,UNKNOWN,4,4,8,1,journal
+SRC::global reservoir and dam database,SRC,global reservoir and dam database,UNKNOWN,2,2,2,1,journal
+SRC::google earth,SRC,google earth,CYBER,2,2,3,1,journal
+SRC::grand database,SRC,grand database,WATER,2,2,2,1,journal
+SRC::gurobi,SRC,gurobi,CYBER,14,14,16,1,journal
+SRC::hadgem2 cc,SRC,hadgem2 cc,UNKNOWN,2,2,3,1,journal
+SRC::hadgem2 es,SRC,hadgem2 es,UNKNOWN,2,2,3,1,journal
+SRC::hazus,SRC,hazus,UNKNOWN,3,3,7,1,journal
+SRC::hazus mh,SRC,hazus mh,UNKNOWN,5,5,8,1,journal
+SRC::hazus technical manual,SRC,hazus technical manual,UNKNOWN,2,2,3,1,journal
+SRC::ieee transactions on power system,SRC,ieee transactions on power system,UNKNOWN,4,4,4,1,journal
+SRC::ieee xplore,SRC,ieee xplore,UNKNOWN,15,15,20,1,journal
+SRC::in core,SRC,in core,COUPLED,2,2,2,1,journal
+SRC::inmcm4,SRC,inmcm4,UNKNOWN,2,2,7,1,journal
+SRC::intergovernmental panel on climate change,SRC,intergovernmental panel on climate change,UNKNOWN,2,3,4,2,journal
+SRC::international journal of disaster risk reduction,SRC,international journal of disaster risk reduction,UNKNOWN,2,2,2,1,journal
+SRC::ipcc,SRC,ipcc,UNKNOWN,2,2,2,1,journal
+SRC::matlab,SRC,matlab,CYBER,10,10,13,1,journal
+SRC::matpower,SRC,matpower,CYBER,2,2,2,1,journal
+SRC::miroc5,SRC,miroc5,UNKNOWN,3,3,4,1,journal
+SRC::mpi esm lr,SRC,mpi esm lr,UNKNOWN,2,2,3,1,journal
+SRC::national infrastructure protection plan,SRC,national infrastructure protection plan,UNKNOWN,2,2,2,1,journal
+SRC::national institute of standards and technology,SRC,national institute of standards and technology,COUPLED,2,2,2,1,journal
+SRC::national key research and development program of china,SRC,national key research and development program of china,UNKNOWN,2,2,2,1,journal
+SRC::national natural science foundation of china,SRC,national natural science foundation of china,UNKNOWN,7,7,7,1,journal
+SRC::national science foundation,SRC,national science foundation,UNKNOWN,2,4,4,2,journal
+SRC::natural gas,SRC,natural gas,POWER,6,6,9,1,journal
+SRC::north china electric power university,SRC,north china electric power university,POWER,2,2,2,1,journal
+SRC::nrc,SRC,nrc,WATER,2,2,2,1,journal
+SRC::open meteo platform,SRC,open meteo platform,CYBER,2,2,3,1,journal
+SRC::openstreetmap,SRC,openstreetmap,CYBER,3,3,3,1,journal
+SRC::plexos database,SRC,plexos database,POWER,2,2,2,1,journal
+SRC::pvgis,SRC,pvgis,CYBER,2,2,2,1,journal
+SRC::pyomo,SRC,pyomo,CYBER,2,2,2,1,journal
+SRC::python,SRC,python,CYBER,7,7,7,1,journal
+SRC::rcp,SRC,rcp,COUPLED,2,3,3,2,journal
+SRC::renewable energy,SRC,renewable energy,POWER,2,2,3,1,journal
+SRC::renewable energy source,SRC,renewable energy source,POWER,7,9,9,3,journal
+SRC::sandia national laboratory,SRC,sandia national laboratory,UNKNOWN,2,2,2,1,journal
+SRC::solar,SRC,solar,POWER,4,4,5,1,journal
+SRC::solar energy,SRC,solar energy,POWER,3,3,4,1,journal
+SRC::solar power,SRC,solar power,POWER,2,2,2,1,journal
+SRC::stockholm environmental institute,SRC,stockholm environmental institute,UNKNOWN,2,2,2,1,journal
+SRC::swmm,SRC,swmm,WATER,2,2,2,1,journal
+SRC::syrian water resource platform,SRC,syrian water resource platform,WATER,2,2,4,1,journal
+SRC::table 1,SRC,table 1,UNKNOWN,2,2,2,1,journal
+SRC::table iii,SRC,table iii,UNKNOWN,2,2,2,1,journal
+SRC::u.s. department of energy,SRC,u.s. department of energy,UNKNOWN,2,2,2,1,journal
+SRC::u.s. national science foundation,SRC,u.s. national science foundation,UNKNOWN,2,2,2,1,journal
+SRC::united states environmental protection agency,SRC,united states environmental protection agency,UNKNOWN,2,2,2,1,journal
+SRC::united states geological survey,SRC,united states geological survey,UNKNOWN,3,4,5,2,journal
+SRC::university of chinese academy of science,SRC,university of chinese academy of science,UNKNOWN,13,13,18,1,journal
+SRC::university of chinese academy of sciencescas,SRC,university of chinese academy of sciencescas,UNKNOWN,6,6,7,1,journal
+SRC::us department of energy,SRC,us department of energy,UNKNOWN,2,2,2,1,journal
+SRC::us geological survey,SRC,us geological survey,UNKNOWN,4,4,4,1,journal
+SRC::usg,SRC,usg,UNKNOWN,3,3,4,1,journal
+SRC::wastewater,SRC,wastewater,WATER,2,2,2,1,journal
+SRC::water and power demand database,SRC,water and power demand database,COUPLED,2,2,2,1,journal
+SRC::water and power source database,SRC,water and power source database,COUPLED,2,2,2,1,journal
+SRC::water pump database,SRC,water pump database,WATER,2,2,2,1,journal
+SRC::wind,SRC,wind,POWER,5,5,6,1,journal
+SRC::wind energy,SRC,wind energy,POWER,2,2,2,1,journal
+SRC::wind power,SRC,wind power,POWER,8,8,9,1,journal
+SRC::yalmip,SRC,yalmip,CYBER,2,2,2,1,journal
+STR::coordinated operation,STR,coordinated operation,WATER,2,2,2,1,journal
+STR::defense strategy,STR,defense strategy,COUPLED,2,2,3,1,journal
+STR::demand response,STR,demand response,POWER,7,16,20,6,journal
+STR::demand side management,STR,demand side management,COUPLED,2,2,2,1,journal
+STR::dg placement,STR,dg placement,POWER,3,3,9,1,journal
+STR::dso,STR,dso,POWER,2,2,2,1,journal
+STR::frequency regulation,STR,frequency regulation,POWER,3,3,4,1,journal
+STR::functional redundancy,STR,functional redundancy,COUPLED,2,3,3,2,journal
+STR::groundwater banking program,STR,groundwater banking program,WATER,2,2,2,1,journal
+STR::hardening,STR,hardening,COUPLED,7,11,12,4,journal
+STR::infrastructure hardening,STR,infrastructure hardening,COUPLED,2,2,2,1,journal
+STR::line hardening,STR,line hardening,POWER,6,12,26,4,journal
+STR::line switching,STR,line switching,POWER,2,2,2,1,journal
+STR::load shedding,STR,load shedding,POWER,9,15,17,7,journal
+STR::mitigation strategy,STR,mitigation strategy,COUPLED,2,3,3,2,journal
+STR::network reconfiguration,STR,network reconfiguration,COUPLED,4,8,10,3,journal
+STR::pdn reconfiguration,STR,pdn reconfiguration,POWER,2,2,3,1,journal
+STR::pipe replacement,STR,pipe replacement,WATER,2,2,2,1,journal
+STR::radial topology,STR,radial topology,POWER,2,2,2,1,journal
+STR::redundancy,STR,redundancy,WATER,2,2,2,1,journal
+STR::repair crew,STR,repair crew,COUPLED,2,6,7,4,journal
+STR::repair sequence,STR,repair sequence,COUPLED,2,2,2,1,journal
+STR::resilience enhancement,STR,resilience enhancement,COUPLED,4,10,13,5,journal
+STR::resilience improvement planning,STR,resilience improvement planning,COUPLED,2,2,3,1,journal
+STR::restoration,STR,restoration,COUPLED,2,2,2,1,journal
+STR::restoration strategy,STR,restoration strategy,COUPLED,3,4,7,2,journal
+STR::seismic performance improvement strategy,STR,seismic performance improvement strategy,COUPLED,2,2,2,1,journal
+STR::service restoration method,STR,service restoration method,COUPLED,2,2,3,1,journal
+STR::vegetation management,STR,vegetation management,POWER,2,2,2,1,journal
+STR::water conservation,STR,water conservation,WATER,2,2,2,1,journal
+STR::water demand management,STR,water demand management,WATER,2,2,2,1,journal
+SYS::15 node water distribution system,SYS,15 node water distribution system,WATER,4,4,4,1,journal
+SYS::15 node wdn,SYS,15 node wdn,WATER,3,3,3,1,journal
+SYS::33 bus power,SYS,33 bus power,POWER,2,2,2,1,journal
+SYS::balancing authority,SYS,balancing authority,POWER,2,4,5,2,both
+SYS::bas,SYS,bas,POWER,2,2,2,1,grey
+SYS::basin,SYS,basin,POWER,2,2,2,1,journal
+SYS::bes,SYS,bes,POWER,2,2,12,1,grey
+SYS::bonneville power administration,SYS,bonneville power administration,POWER,2,3,5,2,journal
+SYS::bps,SYS,bps,POWER,2,2,4,1,grey
+SYS::building cluster,SYS,building cluster,UNKNOWN,2,3,4,2,journal
+SYS::bulk electric system,SYS,bulk electric system,POWER,2,2,6,1,grey
+SYS::bulk power system,SYS,bulk power system,POWER,5,6,8,2,both
+SYS::california independent system operator,SYS,california independent system operator,POWER,3,3,3,1,journal
+SYS::cambodian power system,SYS,cambodian power system,POWER,2,2,2,1,journal
+SYS::ci system,SYS,ci system,COUPLED,3,3,3,1,journal
+SYS::cis,SYS,cis,COUPLED,2,2,2,1,journal
+SYS::ciss,SYS,ciss,COUPLED,5,5,9,1,journal
+SYS::colorado river,SYS,colorado river,WATER,2,2,3,1,journal
+SYS::colorado river basin,SYS,colorado river basin,WATER,2,2,2,1,both
+SYS::columbia river basin,SYS,columbia river basin,WATER,2,2,3,1,journal
+SYS::combined water energy network,SYS,combined water energy network,COUPLED,2,2,3,1,journal
+SYS::combined water energy system,SYS,combined water energy system,COUPLED,2,2,4,1,journal
+SYS::communication,SYS,communication,CYBER,3,3,3,1,journal
+SYS::communication network,SYS,communication network,CYBER,3,4,4,2,journal
+SYS::communication system,SYS,communication system,CYBER,5,5,20,1,journal
+SYS::control system,SYS,control system,POWER,2,2,2,1,both
+SYS::cooling system,SYS,cooling system,COUPLED,2,2,5,1,journal
+SYS::coupled power water system,SYS,coupled power water system,COUPLED,4,4,5,1,journal
+SYS::coupled system,SYS,coupled system,COUPLED,3,3,3,1,journal
+SYS::cpw system,SYS,cpw system,COUPLED,2,2,17,1,journal
+SYS::critical infrastructure,SYS,critical infrastructure,COUPLED,3,6,6,3,journal
+SYS::critical infrastructure system,SYS,critical infrastructure system,COUPLED,2,3,3,2,journal
+SYS::cyber physical power system,SYS,cyber physical power system,COUPLED,3,4,5,2,journal
+SYS::day ahead energy market,SYS,day ahead energy market,POWER,2,3,3,2,journal
+SYS::desalination system,SYS,desalination system,COUPLED,2,2,2,1,journal
+SYS::desert southwest,SYS,desert southwest,POWER,2,3,4,2,journal
+SYS::dhn,SYS,dhn,COUPLED,4,7,32,2,journal
+SYS::distributed generation,SYS,distributed generation,POWER,2,2,2,1,both
+SYS::distribution grid,SYS,distribution grid,POWER,2,4,5,3,journal
+SYS::distribution network,SYS,distribution network,POWER,21,21,43,1,journal
+SYS::distribution system,SYS,distribution system,POWER,20,20,41,1,both
+SYS::distribution system operator,SYS,distribution system operator,POWER,2,4,5,3,journal
+SYS::district heating network,SYS,district heating network,COUPLED,5,8,9,3,journal
+SYS::drinking water,SYS,drinking water,WATER,3,3,5,1,journal
+SYS::drinking water distribution system,SYS,drinking water distribution system,WATER,2,2,2,1,journal
+SYS::drinking water supply,SYS,drinking water supply,WATER,2,2,2,1,journal
+SYS::drinking water system,SYS,drinking water system,WATER,3,3,7,1,journal
+SYS::dso,SYS,dso,POWER,4,4,13,1,journal
+SYS::eastern interconnection,SYS,eastern interconnection,POWER,6,9,30,2,both
+SYS::electric network,SYS,electric network,POWER,6,6,7,1,journal
+SYS::electric power,SYS,electric power,POWER,11,11,19,1,journal
+SYS::electric power supply system,SYS,electric power supply system,POWER,2,3,5,2,journal
+SYS::electric reliability council of texas,SYS,electric reliability council of texas,POWER,3,3,3,1,both
+SYS::electrical distribution network,SYS,electrical distribution network,POWER,2,3,5,2,journal
+SYS::electrical distribution system,SYS,electrical distribution system,POWER,3,3,4,1,journal
+SYS::electrical infrastructure,SYS,electrical infrastructure,POWER,2,2,2,1,journal
+SYS::electrical network,SYS,electrical network,POWER,6,6,14,1,journal
+SYS::electrical system,SYS,electrical system,POWER,6,6,9,1,journal
+SYS::electricity,SYS,electricity,POWER,18,18,34,1,journal
+SYS::electricity and water distribution system,SYS,electricity and water distribution system,COUPLED,2,2,3,1,journal
+SYS::electricity and water system,SYS,electricity and water system,COUPLED,3,3,4,1,journal
+SYS::electricity distribution network,SYS,electricity distribution network,POWER,4,4,11,1,journal
+SYS::electricity distribution system,SYS,electricity distribution system,POWER,5,5,18,1,journal
+SYS::electricity generation,SYS,electricity generation,POWER,3,3,3,1,journal
+SYS::electricity infrastructure,SYS,electricity infrastructure,POWER,4,4,6,1,journal
+SYS::electricity sector,SYS,electricity sector,POWER,4,4,4,1,journal
+SYS::electricity service,SYS,electricity service,POWER,2,2,2,1,journal
+SYS::electricity supply,SYS,electricity supply,POWER,3,3,3,1,journal
+SYS::energy,SYS,energy,POWER,2,2,2,1,journal
+SYS::energy and water system,SYS,energy and water system,COUPLED,3,3,3,1,journal
+SYS::energy hub,SYS,energy hub,COUPLED,2,2,2,1,journal
+SYS::energy management system,SYS,energy management system,POWER,4,8,14,3,journal
+SYS::energy module,SYS,energy module,POWER,2,2,7,1,journal
+SYS::energy network,SYS,energy network,POWER,4,4,9,1,journal
+SYS::energy sector,SYS,energy sector,POWER,3,3,3,1,journal
+SYS::energy system,SYS,energy system,POWER,20,21,27,2,journal
+SYS::energy water nexus,SYS,energy water nexus,COUPLED,6,6,9,1,journal
+SYS::energy water system,SYS,energy water system,COUPLED,4,5,8,2,journal
+SYS::epanet,SYS,epanet,WATER,2,2,2,1,both
+SYS::epn,SYS,epn,POWER,8,8,78,1,journal
+SYS::ercot,SYS,ercot,POWER,9,9,102,1,both
+SYS::ercot interconnection,SYS,ercot interconnection,POWER,2,3,10,2,both
+SYS::ercot system,SYS,ercot system,POWER,3,3,3,1,both
+SYS::ewn system,SYS,ewn system,COUPLED,2,2,3,1,journal
+SYS::external water utility,SYS,external water utility,WATER,2,2,2,1,journal
+SYS::federal energy regulatory commission,SYS,federal energy regulatory commission,POWER,2,2,4,1,grey
+SYS::frequency regulation market,SYS,frequency regulation market,POWER,2,4,7,2,both
+SYS::gas,SYS,gas,UNKNOWN,11,11,13,1,journal
+SYS::gas distribution,SYS,gas distribution,UNKNOWN,2,2,2,1,journal
+SYS::gas network,SYS,gas network,UNKNOWN,17,28,64,3,both
+SYS::gas supply network,SYS,gas supply network,UNKNOWN,2,2,2,1,journal
+SYS::gas system,SYS,gas system,POWER,9,9,21,1,journal
+SYS::gdn,SYS,gdn,POWER,3,4,19,2,journal
+SYS::generation system,SYS,generation system,POWER,2,2,2,1,journal
+SYS::greek power system,SYS,greek power system,POWER,2,2,9,1,journal
+SYS::grid,SYS,grid,POWER,10,10,17,1,journal
+SYS::grid infrastructure,SYS,grid infrastructure,POWER,2,2,2,1,journal
+SYS::heat network,SYS,heat network,UNKNOWN,3,3,3,1,journal
+SYS::heating network,SYS,heating network,COUPLED,2,2,2,1,journal
+SYS::highway network,SYS,highway network,UNKNOWN,3,3,3,1,journal
+SYS::hmg,SYS,hmg,COUPLED,3,5,13,2,journal
+SYS::hmg1,SYS,hmg1,COUPLED,2,2,3,1,journal
+SYS::hmg2,SYS,hmg2,WATER,2,2,2,1,journal
+SYS::hss,SYS,hss,COUPLED,2,2,4,1,journal
+SYS::hydraulic system,SYS,hydraulic system,WATER,2,2,2,1,journal
+SYS::hydrogen network,SYS,hydrogen network,COUPLED,2,2,2,1,journal
+SYS::hydrogen system,SYS,hydrogen system,COUPLED,2,2,2,1,journal
+SYS::hydropower,SYS,hydropower,COUPLED,4,4,4,1,both
+SYS::hydropower generation,SYS,hydropower generation,COUPLED,2,2,2,1,both
+SYS::hydropower system,SYS,hydropower system,POWER,3,3,5,1,journal
+SYS::iew,SYS,iew,COUPLED,2,3,24,2,journal
+SYS::independent system operator,SYS,independent system operator,POWER,2,3,5,2,both
+SYS::infrastructure network,SYS,infrastructure network,COUPLED,6,6,6,1,journal
+SYS::infrastructure system,SYS,infrastructure system,COUPLED,7,7,10,1,journal
+SYS::integrated distribution system,SYS,integrated distribution system,COUPLED,2,2,3,1,journal
+SYS::integrated energy system,SYS,integrated energy system,COUPLED,11,17,22,3,journal
+SYS::integrated power and water system,SYS,integrated power and water system,COUPLED,2,2,2,1,journal
+SYS::integrated power water distribution system,SYS,integrated power water distribution system,COUPLED,2,3,3,2,journal
+SYS::integrated system,SYS,integrated system,COUPLED,2,2,3,1,journal
+SYS::integrated water and power system,SYS,integrated water and power system,COUPLED,2,2,4,1,journal
+SYS::integrated water energy system,SYS,integrated water energy system,COUPLED,5,6,10,2,journal
+SYS::interconnected system,SYS,interconnected system,COUPLED,2,2,2,1,journal
+SYS::interdependent ciss,SYS,interdependent ciss,COUPLED,3,3,5,1,journal
+SYS::interdependent infrastructure network,SYS,interdependent infrastructure network,COUPLED,5,5,9,1,journal
+SYS::interdependent infrastructure system,SYS,interdependent infrastructure system,COUPLED,4,4,4,1,journal
+SYS::interdependent network,SYS,interdependent network,COUPLED,9,9,14,1,journal
+SYS::interdependent power and water distribution system,SYS,interdependent power and water distribution system,COUPLED,2,2,2,1,journal
+SYS::interdependent power and water network,SYS,interdependent power and water network,COUPLED,3,3,3,1,journal
+SYS::interdependent power water network,SYS,interdependent power water network,COUPLED,3,5,13,2,journal
+SYS::interdependent system,SYS,interdependent system,COUPLED,2,2,2,1,journal
+SYS::irrigation district,SYS,irrigation district,WATER,2,3,4,2,journal
+SYS::irrigation system,SYS,irrigation system,WATER,4,4,14,1,journal
+SYS::island #1,SYS,island #1,POWER,2,2,2,1,journal
+SYS::island #2,SYS,island #2,POWER,2,2,2,1,journal
+SYS::island #3,SYS,island #3,POWER,2,2,2,1,journal
+SYS::islanded microgrid,SYS,islanded microgrid,POWER,2,2,2,1,journal
+SYS::iso ne,SYS,iso ne,POWER,2,3,5,2,both
+SYS::isolated microgrid,SYS,isolated microgrid,POWER,2,3,4,2,journal
+SYS::iwp,SYS,iwp,COUPLED,2,2,35,1,journal
+SYS::iwpn,SYS,iwpn,COUPLED,2,2,18,1,journal
+SYS::local microgrid,SYS,local microgrid,POWER,2,2,2,1,journal
+SYS::main grid,SYS,main grid,POWER,3,3,3,1,journal
+SYS::main network,SYS,main network,POWER,2,2,4,1,journal
+SYS::main power grid,SYS,main power grid,POWER,2,2,5,1,journal
+SYS::main water grid,SYS,main water grid,WATER,2,2,3,1,journal
+SYS::memg,SYS,memg,COUPLED,2,3,16,2,journal
+SYS::mg,SYS,mg,POWER,4,4,18,1,journal
+SYS::mg system,SYS,mg system,POWER,2,2,3,1,journal
+SYS::mgs,SYS,mgs,POWER,3,3,6,1,journal
+SYS::micro water energy nexus,SYS,micro water energy nexus,COUPLED,2,2,2,1,journal
+SYS::micro water energy system,SYS,micro water energy system,COUPLED,2,3,7,2,journal
+SYS::microgrid,SYS,microgrid,POWER,22,43,103,3,both
+SYS::miso,SYS,miso,POWER,5,5,42,1,both
+SYS::miso south,SYS,miso south,POWER,2,2,25,1,grey
+SYS::multi carrier energy system,SYS,multi carrier energy system,COUPLED,3,3,6,1,journal
+SYS::multi state interdependent cis,SYS,multi state interdependent cis,COUPLED,2,2,2,1,journal
+SYS::multilayer infrastructure network,SYS,multilayer infrastructure network,COUPLED,2,2,3,1,journal
+SYS::municipal water supply system,SYS,municipal water supply system,WATER,2,2,2,1,journal
+SYS::national grid,SYS,national grid,POWER,3,3,3,1,journal
+SYS::natural gas,SYS,natural gas,UNKNOWN,10,10,13,1,both
+SYS::natural gas infrastructure,SYS,natural gas infrastructure,UNKNOWN,2,2,4,1,grey
+SYS::nerc,SYS,nerc,POWER,2,2,5,1,both
+SYS::network,SYS,network,WATER,3,3,3,1,journal
+SYS::networked microgrid,SYS,networked microgrid,POWER,2,2,2,1,journal
+SYS::north american electric reliability corporation,SYS,north american electric reliability corporation,POWER,3,3,5,1,grey
+SYS::northern california,SYS,northern california,POWER,2,2,2,1,journal
+SYS::northwest,SYS,northwest,POWER,3,3,4,1,journal
+SYS::pds wds,SYS,pds wds,COUPLED,2,2,4,1,journal
+SYS::pdss,SYS,pdss,POWER,3,3,4,1,journal
+SYS::pipe network,SYS,pipe network,COUPLED,2,2,2,1,journal
+SYS::pjm,SYS,pjm,POWER,6,6,8,1,both
+SYS::pn,SYS,pn,POWER,3,3,9,1,journal
+SYS::potable water,SYS,potable water,WATER,4,4,4,1,journal
+SYS::potable water distribution network,SYS,potable water distribution network,WATER,2,2,2,1,journal
+SYS::potable water network,SYS,potable water network,WATER,2,3,3,2,journal
+SYS::potable water system,SYS,potable water system,WATER,3,3,6,1,journal
+SYS::power,SYS,power,POWER,19,19,31,1,journal
+SYS::power and potable water supply system,SYS,power and potable water supply system,COUPLED,2,2,6,1,journal
+SYS::power and water distribution network,SYS,power and water distribution network,COUPLED,4,4,5,1,journal
+SYS::power and water distribution system,SYS,power and water distribution system,COUPLED,4,4,4,1,journal
+SYS::power and water infrastructure,SYS,power and water infrastructure,COUPLED,2,2,2,1,journal
+SYS::power and water network,SYS,power and water network,COUPLED,5,7,10,3,journal
+SYS::power and water system,SYS,power and water system,COUPLED,4,5,5,2,journal
+SYS::power cis,SYS,power cis,POWER,2,2,2,1,journal
+SYS::power distribution and transmission system,SYS,power distribution and transmission system,POWER,2,2,2,1,journal
+SYS::power distribution network,SYS,power distribution network,POWER,26,66,306,6,journal
+SYS::power distribution system,SYS,power distribution system,POWER,15,38,188,5,journal
+SYS::power generation,SYS,power generation,POWER,4,4,4,1,both
+SYS::power grid,SYS,power grid,POWER,41,83,131,11,both
+SYS::power infrastructure,SYS,power infrastructure,POWER,6,9,10,2,journal
+SYS::power infrastructure network,SYS,power infrastructure network,POWER,2,2,2,1,journal
+SYS::power network,SYS,power network,POWER,50,79,216,8,journal
+SYS::power sector,SYS,power sector,POWER,4,4,6,1,journal
+SYS::power supply,SYS,power supply,POWER,4,4,7,1,journal
+SYS::power supply network,SYS,power supply network,POWER,5,5,10,1,journal
+SYS::power system,SYS,power system,POWER,92,134,363,10,both
+SYS::power transmission grid,SYS,power transmission grid,POWER,2,2,2,1,journal
+SYS::power transmission network,SYS,power transmission network,POWER,3,4,7,2,journal
+SYS::power transmission system,SYS,power transmission system,POWER,3,3,3,1,journal
+SYS::power water system,SYS,power water system,COUPLED,3,5,8,3,journal
+SYS::psh system,SYS,psh system,COUPLED,2,2,2,1,journal
+SYS::ptn,SYS,ptn,POWER,2,3,9,2,journal
+SYS::pv system,SYS,pv system,POWER,2,2,2,1,journal
+SYS::radial distribution network,SYS,radial distribution network,POWER,2,2,2,1,journal
+SYS::radial distribution system,SYS,radial distribution system,POWER,2,2,2,1,journal
+SYS::radial network,SYS,radial network,POWER,3,3,3,1,journal
+SYS::reliability coordinator,SYS,reliability coordinator,POWER,2,2,2,1,grey
+SYS::renewable energy generation,SYS,renewable energy generation,POWER,2,2,2,1,journal
+SYS::reservoir network,SYS,reservoir network,WATER,2,2,3,1,journal
+SYS::residential sector,SYS,residential sector,COUPLED,2,2,2,1,journal
+SYS::river basin,SYS,river basin,WATER,3,3,5,1,journal
+SYS::rn,SYS,rn,UNKNOWN,2,2,5,1,journal
+SYS::road,SYS,road,UNKNOWN,2,2,3,1,journal
+SYS::road system,SYS,road system,UNKNOWN,2,2,3,1,journal
+SYS::rocky,SYS,rocky,POWER,2,2,2,1,journal
+SYS::scada,SYS,scada,CYBER,4,12,13,3,both
+SYS::sewer network,SYS,sewer network,WATER,2,2,3,1,journal
+SYS::sewer system,SYS,sewer system,WATER,4,4,8,1,journal
+SYS::smart grid,SYS,smart grid,POWER,5,8,22,2,journal
+SYS::southern california,SYS,southern california,POWER,2,2,3,1,journal
+SYS::southwest power pool,SYS,southwest power pool,POWER,2,4,4,2,both
+SYS::spp,SYS,spp,POWER,3,3,52,1,both
+SYS::state water project,SYS,state water project,WATER,2,2,4,1,journal
+SYS::swp,SYS,swp,WATER,3,3,3,1,journal
+SYS::system of interdependent infrastructure network,SYS,system of interdependent infrastructure network,COUPLED,2,2,3,1,journal
+SYS::telecommunication,SYS,telecommunication,CYBER,5,9,13,2,journal
+SYS::telecommunication system,SYS,telecommunication system,CYBER,3,3,11,1,journal
+SYS::test pds,SYS,test pds,POWER,2,2,3,1,journal
+SYS::test wds,SYS,test wds,WATER,2,2,2,1,journal
+SYS::texas interconnection,SYS,texas interconnection,POWER,2,2,5,1,grey
+SYS::thermal,SYS,thermal,COUPLED,2,2,2,1,journal
+SYS::thermoelectric sector,SYS,thermoelectric sector,POWER,3,3,3,1,journal
+SYS::three layer network,SYS,three layer network,COUPLED,2,2,2,1,journal
+SYS::tn,SYS,tn,UNKNOWN,6,6,27,1,journal
+SYS::top,SYS,top,POWER,2,3,8,2,grey
+SYS::transmission,SYS,transmission,POWER,4,4,4,1,both
+SYS::transmission grid,SYS,transmission grid,POWER,2,2,2,1,journal
+SYS::transmission network,SYS,transmission network,POWER,6,6,6,1,journal
+SYS::transmission system,SYS,transmission system,POWER,9,9,11,1,both
+SYS::transport,SYS,transport,COUPLED,2,2,2,1,journal
+SYS::transportation,SYS,transportation,UNKNOWN,14,14,23,1,journal
+SYS::transportation infrastructure,SYS,transportation infrastructure,UNKNOWN,3,5,6,2,journal
+SYS::transportation network,SYS,transportation network,UNKNOWN,17,27,57,5,journal
+SYS::transportation system,SYS,transportation system,UNKNOWN,10,13,30,2,journal
+SYS::ts,SYS,ts,UNKNOWN,2,2,4,1,journal
+SYS::udn,SYS,udn,WATER,3,5,30,2,journal
+SYS::upstream grid,SYS,upstream grid,POWER,3,3,5,1,journal
+SYS::urban infrastructure network,SYS,urban infrastructure network,COUPLED,2,2,2,1,journal
+SYS::utility grid,SYS,utility grid,POWER,2,2,3,1,journal
+SYS::w dso,SYS,w dso,WATER,3,3,24,1,journal
+SYS::w dsos,SYS,w dsos,WATER,3,3,7,1,journal
+SYS::wastewater,SYS,wastewater,WATER,4,4,7,1,journal
+SYS::wastewater collection system,SYS,wastewater collection system,WATER,2,2,7,1,journal
+SYS::wastewater network,SYS,wastewater network,WATER,2,2,5,1,journal
+SYS::wastewater system,SYS,wastewater system,WATER,2,2,14,1,journal
+SYS::wastewater treatment,SYS,wastewater treatment,WATER,2,2,2,1,journal
+SYS::water,SYS,water,WATER,26,26,39,1,journal
+SYS::water and electric power network,SYS,water and electric power network,COUPLED,3,3,3,1,journal
+SYS::water and electrical power network,SYS,water and electrical power network,COUPLED,2,2,2,1,journal
+SYS::water and electricity system,SYS,water and electricity system,COUPLED,2,2,2,1,journal
+SYS::water and energy system,SYS,water and energy system,COUPLED,2,2,2,1,journal
+SYS::water and power network,SYS,water and power network,COUPLED,4,4,4,1,journal
+SYS::water and power system,SYS,water and power system,COUPLED,4,5,6,2,journal
+SYS::water delivery system,SYS,water delivery system,WATER,3,3,3,1,journal
+SYS::water desalination system,SYS,water desalination system,WATER,2,2,3,1,journal
+SYS::water distribution,SYS,water distribution,WATER,12,12,15,1,journal
+SYS::water distribution network,SYS,water distribution network,WATER,64,141,538,7,journal
+SYS::water distribution system,SYS,water distribution system,WATER,43,77,364,4,journal
+SYS::water distribution system operator,SYS,water distribution system operator,WATER,2,3,4,2,journal
+SYS::water energy microgrid,SYS,water energy microgrid,COUPLED,2,3,10,2,journal
+SYS::water energy network,SYS,water energy network,COUPLED,2,2,3,1,journal
+SYS::water energy nexus,SYS,water energy nexus,COUPLED,5,9,15,3,journal
+SYS::water energy system,SYS,water energy system,COUPLED,10,10,11,1,journal
+SYS::water grid,SYS,water grid,WATER,3,4,5,2,journal
+SYS::water infrastructure network,SYS,water infrastructure network,WATER,2,2,3,1,journal
+SYS::water infrastructure system,SYS,water infrastructure system,WATER,2,2,4,1,journal
+SYS::water module,SYS,water module,WATER,2,2,6,1,journal
+SYS::water network system,SYS,water network system,WATER,2,2,2,1,journal
+SYS::water power nexus,SYS,water power nexus,COUPLED,2,2,2,1,journal
+SYS::water power system,SYS,water power system,COUPLED,2,2,12,1,journal
+SYS::water resource,SYS,water resource,WATER,3,3,3,1,journal
+SYS::water sector,SYS,water sector,WATER,9,10,12,2,journal
+SYS::water service,SYS,water service,WATER,2,2,2,1,journal
+SYS::water supply,SYS,water supply,WATER,26,26,36,1,both
+SYS::water supply sector,SYS,water supply sector,WATER,2,2,2,1,journal
+SYS::water supply system,SYS,water supply system,WATER,57,110,297,7,both
+SYS::water system,SYS,water system,WATER,12,16,28,2,journal
+SYS::water system infrastructure,SYS,water system infrastructure,WATER,2,2,2,1,journal
+SYS::water transmission network,SYS,water transmission network,WATER,2,2,3,1,journal
+SYS::water utility,SYS,water utility,WATER,5,9,13,2,journal
+SYS::wdss,SYS,wdss,WATER,10,10,19,1,journal
+SYS::wecc,SYS,wecc,POWER,5,5,17,1,journal
+SYS::wecc region,SYS,wecc region,POWER,2,2,2,1,journal
+SYS::wen,SYS,wen,COUPLED,7,7,16,1,journal
+SYS::western,SYS,western,POWER,2,2,2,1,both
+SYS::western electricity coordinating council,SYS,western electricity coordinating council,POWER,3,5,5,2,journal
+SYS::western interconnection,SYS,western interconnection,POWER,9,11,36,2,both
+SYS::wind power,SYS,wind power,POWER,2,2,2,1,journal
+SYS::wn,SYS,wn,WATER,6,6,29,1,journal
+SYS::ws,SYS,ws,WATER,2,2,9,1,journal
+SYS::wsn,SYS,wsn,WATER,3,4,43,2,journal
+SYS::wsss,SYS,wsss,WATER,2,2,4,1,journal
+SYS::wts,SYS,wts,WATER,2,2,2,1,journal
+THY::4r resilience framework,THY,4r resilience framework,UNKNOWN,5,14,15,4,journal
+THY::absorption,THY,absorption,COUPLED,2,2,5,1,journal
+THY::adaptive capacity,THY,adaptive capacity,COUPLED,2,2,3,1,journal
+THY::affinity law,THY,affinity law,WATER,2,2,7,1,journal
+THY::anticipation,THY,anticipation,COUPLED,2,2,6,1,journal
+THY::bernoulli equation,THY,bernoulli equation,WATER,4,4,6,1,journal
+THY::cascading failure,THY,cascading failure,COUPLED,9,12,13,2,journal
+THY::cascading failure process,THY,cascading failure process,COUPLED,2,2,2,1,journal
+THY::complex network theory,THY,complex network theory,COUPLED,3,3,3,1,journal
+THY::conservation of energy,THY,conservation of energy,WATER,2,2,2,1,journal
+THY::continuity equation,THY,continuity equation,WATER,5,5,6,1,journal
+THY::cooperative game theory,THY,cooperative game theory,COUPLED,2,2,2,1,journal
+THY::cyber interdependency,THY,cyber interdependency,CYBER,2,3,3,2,journal
+THY::darcy weisbach equation,THY,darcy weisbach equation,WATER,4,5,5,2,journal
+THY::energy water nexus,THY,energy water nexus,COUPLED,2,2,2,1,journal
+THY::fragility curve,THY,fragility curve,COUPLED,14,24,37,2,journal
+THY::functional interdependency,THY,functional interdependency,COUPLED,3,5,7,2,journal
+THY::geographic interdependency,THY,geographic interdependency,COUPLED,3,5,7,2,journal
+THY::graph theory,THY,graph theory,COUPLED,9,9,10,1,journal
+THY::hazen william,THY,hazen william,WATER,2,4,4,2,journal
+THY::hazen williams coefficient,THY,hazen williams coefficient,WATER,2,2,2,1,journal
+THY::hazen williams equation,THY,hazen williams equation,WATER,3,5,7,2,journal
+THY::interdependency,THY,interdependency,COUPLED,2,2,2,1,journal
+THY::interdependent fragility curve,THY,interdependent fragility curve,WATER,2,2,2,1,journal
+THY::kirchhoff law,THY,kirchhoff law,POWER,2,5,5,4,journal
+THY::logical interdependency,THY,logical interdependency,COUPLED,2,3,3,2,journal
+THY::mass balance,THY,mass balance,WATER,3,3,3,1,journal
+THY::n 1 criterion,THY,n 1 criterion,POWER,2,3,3,2,journal
+THY::network resilience,THY,network resilience,UNKNOWN,2,2,2,1,journal
+THY::nodal fragility,THY,nodal fragility,COUPLED,2,2,2,1,journal
+THY::percolation theory,THY,percolation theory,COUPLED,6,7,9,2,journal
+THY::physical interdependency,THY,physical interdependency,COUPLED,3,4,4,2,journal
+THY::power system resilience,THY,power system resilience,POWER,2,2,2,1,journal
+THY::rapidity,THY,rapidity,COUPLED,4,4,4,1,journal
+THY::recoverability,THY,recoverability,COUPLED,6,6,7,1,journal
+THY::redundancy,THY,redundancy,COUPLED,2,2,2,1,journal
+THY::resilience,THY,resilience,COUPLED,20,26,28,3,journal
+THY::resilience curve,THY,resilience curve,COUPLED,3,3,4,1,journal
+THY::resourcefulness,THY,resourcefulness,COUPLED,5,5,6,1,journal
+THY::restoration,THY,restoration,COUPLED,3,3,5,1,journal
+THY::restoration curve,THY,restoration curve,COUPLED,3,4,5,2,journal
+THY::robustness,THY,robustness,COUPLED,5,5,5,1,journal
+THY::saint venant equation,THY,saint venant equation,WATER,2,3,5,2,journal
+THY::seismic fragility curve,THY,seismic fragility curve,COUPLED,3,3,3,1,journal
+THY::seismic fragility model,THY,seismic fragility model,COUPLED,2,2,2,1,journal
+THY::strong duality theory,THY,strong duality theory,COUPLED,2,2,3,1,journal
+THY::vulnerability,THY,vulnerability,COUPLED,6,6,8,1,journal
+THY::water-energy nexus,THY,water-energy nexus,COUPLED,6,8,9,2,journal
+THY::weymouth equation,THY,weymouth equation,POWER,2,2,3,1,journal

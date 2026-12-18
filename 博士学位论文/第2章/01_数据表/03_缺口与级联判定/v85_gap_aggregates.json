@@ -1,0 +1,1763 @@
+{
+ "docs_total": 248,
+ "docs_journal": 233,
+ "docs_grey": 15,
+ "p1_entities_total": 42472,
+ "domain_all": {
+  "multi_energy": 100,
+  "water_power": 101,
+  "power": 28,
+  "gas_power": 5,
+  "general": 1,
+  "water": 13
+ },
+ "domain_journal": {
+  "multi_energy": 96,
+  "water_power": 100,
+  "gas_power": 5,
+  "power": 21,
+  "water": 11
+ },
+ "domain_grey": {
+  "multi_energy": 4,
+  "power": 7,
+  "water_power": 1,
+  "water": 2,
+  "general": 1
+ },
+ "lens_all": {
+  "economic_optimization": 104,
+  "technical_physical": 112,
+  "policy_governance": 26,
+  "human_behavior": 6
+ },
+ "lens_journal": {
+  "economic_optimization": 103,
+  "technical_physical": 109,
+  "policy_governance": 15,
+  "human_behavior": 6
+ },
+ "lens_grey": {
+  "policy_governance": 11,
+  "technical_physical": 3,
+  "economic_optimization": 1
+ },
+ "real_case_docs": 90,
+ "gap1": {
+  "unknown": {
+   "multi_energy": 95,
+   "water_power": 69,
+   "gas_power": 7,
+   "power": 44,
+   "water": 14
+  },
+  "infrastructure hardening": {
+   "water_power": 16,
+   "multi_energy": 9,
+   "power": 8
+  },
+  "restoration strategy": {
+   "multi_energy": 23,
+   "power": 4,
+   "water": 2
+  },
+  "防灾加固": {
+   "water_power": 10,
+   "multi_energy": 8,
+   "water": 1
+  },
+  "demand response": {
+   "water_power": 13,
+   "multi_energy": 1,
+   "power": 1
+  },
+  "network reconfiguration": {
+   "water_power": 8,
+   "multi_energy": 4,
+   "power": 1
+  },
+  "operational strategy": {
+   "water_power": 8,
+   "gas_power": 2,
+   "multi_energy": 2
+  },
+  "emergency response strategy": {
+   "water_power": 3,
+   "multi_energy": 3,
+   "water": 1,
+   "power": 2
+  },
+  "resilience enhancement strategy": {
+   "water_power": 2,
+   "power": 4,
+   "multi_energy": 2,
+   "water": 1
+  },
+  "hardening": {
+   "water_power": 2,
+   "power": 4,
+   "multi_energy": 2
+  },
+  "load shedding": {
+   "water_power": 4,
+   "multi_energy": 2,
+   "gas_power": 2
+  },
+  "str": {
+   "water_power": 4,
+   "power": 4
+  },
+  "韧性优化/提升策略": {
+   "multi_energy": 8
+  },
+  "protection strategy": {
+   "multi_energy": 7
+  },
+  "operational constraint": {
+   "multi_energy": 2,
+   "water_power": 5
+  },
+  "resilience enhancement": {
+   "water_power": 2,
+   "power": 1,
+   "multi_energy": 3,
+   "water": 1
+  },
+  "resource allocation strategy": {
+   "multi_energy": 5,
+   "power": 2
+  },
+  "hardening strategy": {
+   "multi_energy": 1,
+   "power": 4,
+   "water_power": 1
+  },
+  "operational_strategy": {
+   "water_power": 3,
+   "multi_energy": 3
+  },
+  "recovery strategy": {
+   "multi_energy": 5
+  },
+  "emergency response strategies": {
+   "water_power": 4,
+   "water": 1
+  },
+  "infrastructure_hardening": {
+   "water_power": 2,
+   "gas_power": 1,
+   "multi_energy": 1
+  },
+  "network topology": {
+   "water_power": 2,
+   "multi_energy": 2
+  },
+  "defense strategy": {
+   "gas_power": 1,
+   "water_power": 3
+  },
+  "load shedding strategy": {
+   "multi_energy": 1,
+   "gas_power": 1,
+   "power": 2
+  },
+  "control strategy": {
+   "multi_energy": 3,
+   "water_power": 1
+  },
+  "line hardening": {
+   "water_power": 2,
+   "multi_energy": 2
+  },
+  "infrastructure reinforcement": {
+   "multi_energy": 1,
+   "water": 3
+  },
+  "optimization objectives": {
+   "power": 4
+  },
+  "resilience strategy": {
+   "power": 2,
+   "multi_energy": 2
+  },
+  "需求响应": {
+   "water_power": 3
+  },
+  "restoration_strategy": {
+   "water_power": 1,
+   "multi_energy": 2
+  },
+  "operational_constraint": {
+   "water_power": 2,
+   "multi_energy": 1
+  },
+  "operation_strategy": {
+   "water_power": 3
+  },
+  "resilience optimization": {
+   "multi_energy": 2,
+   "power": 1
+  },
+  "mitigation strategy": {
+   "multi_energy": 3
+  },
+  "topology reconfiguration": {
+   "multi_energy": 2,
+   "water_power": 1
+  },
+  "operation strategy": {
+   "water_power": 3
+  },
+  "islanding strategy": {
+   "water_power": 1,
+   "multi_energy": 1,
+   "power": 1
+  },
+  "protection strategies": {
+   "multi_energy": 3
+  },
+  "cooling technology": {
+   "multi_energy": 2,
+   "power": 1
+  },
+  "cooling_tech": {
+   "multi_energy": 3
+  },
+  "emergency response": {
+   "power": 3
+  },
+  "islanding operation strategy": {
+   "power": 2,
+   "multi_energy": 1
+  },
+  "frequency regulation": {
+   "multi_energy": 1,
+   "water_power": 2
+  },
+  "resilience planning": {
+   "water_power": 1,
+   "power": 1,
+   "multi_energy": 1
+  },
+  "planning strategies": {
+   "water_power": 3
+  },
+  "dispatching strategy": {
+   "water_power": 3
+  },
+  "capacity expansion": {
+   "power": 1,
+   "multi_energy": 2
+  },
+  "resilience enhancement strategies": {
+   "power": 1,
+   "water_power": 1,
+   "multi_energy": 1
+  },
+  "hardening measures": {
+   "power": 3
+  },
+  "service restoration strategy": {
+   "multi_energy": 3
+  },
+  "service restoration": {
+   "multi_energy": 1,
+   "power": 2
+  },
+  "waterlogging defense strategy": {
+   "water_power": 3
+  },
+  "adaptation strategy": {
+   "power": 3
+  },
+  "governance mechanism": {
+   "water_power": 3
+  },
+  "flow_process": {
+   "water_power": 3
+  },
+  "operational constraints": {
+   "multi_energy": 1,
+   "water_power": 2
+  },
+  "supply-side adaptation": {
+   "water_power": 3
+  },
+  "communication strategy": {
+   "multi_energy": 3
+  },
+  "uknown": {
+   "multi_energy": 3
+  },
+  "应急供水策略": {
+   "water": 3
+  },
+  "demand_side_management": {
+   "multi_energy": 1,
+   "water_power": 1
+  },
+  "infrastructure hardening strategy": {
+   "water_power": 2
+  },
+  "pricing strategy": {
+   "water_power": 2
+  },
+  "负荷削减": {
+   "water_power": 1,
+   "multi_energy": 1
+  },
+  "topology structure": {
+   "water_power": 2
+  },
+  "renewable energy integration": {
+   "multi_energy": 2
+  },
+  "water reuse": {
+   "water_power": 2
+  },
+  "adaptation measure": {
+   "water_power": 2
+  },
+  "risk-reduction strategies": {
+   "water_power": 2
+  },
+  "resource allocation": {
+   "water_power": 1,
+   "multi_energy": 1
+  },
+  "韧性策略": {
+   "multi_energy": 2
+  },
+  "resilience_strategy": {
+   "water_power": 1,
+   "power": 1
+  },
+  "policy strategy": {
+   "water_power": 1,
+   "power": 1
+  },
+  "distributed generation planning": {
+   "power": 1,
+   "multi_energy": 1
+  },
+  "automation strategy": {
+   "power": 2
+  },
+  "dg placement": {
+   "power": 1,
+   "multi_energy": 1
+  },
+  "switches automation": {
+   "power": 2
+  },
+  "reconfiguration strategy": {
+   "multi_energy": 2
+  },
+  "restoration framework": {
+   "multi_energy": 2
+  },
+  "load_shedding_strategy": {
+   "gas_power": 2
+  },
+  "韧性提升策略": {
+   "water_power": 2
+  },
+  "physical hardening": {
+   "water_power": 2
+  },
+  "reinforcement measures": {
+   "multi_energy": 2
+  },
+  "system operators": {
+   "multi_energy": 2
+  },
+  "hybrid topology design": {
+   "multi_energy": 2
+  },
+  "restoration resources": {
+   "power": 2
+  },
+  "reconfiguration": {
+   "power": 1,
+   "multi_energy": 1
+  },
+  "response strategies": {
+   "water_power": 2
+  },
+  "operator role": {
+   "multi_energy": 2
+  },
+  "storage capacity": {
+   "multi_energy": 2
+  },
+  "emergency operation strategy": {
+   "water_power": 2
+  },
+  "demand response strategy": {
+   "water_power": 2
+  },
+  "supply_augmentation": {
+   "water_power": 2
+  },
+  "supply-side management strategy": {
+   "water_power": 2
+  },
+  "demand_management": {
+   "water_power": 2
+  },
+  "运行策略": {
+   "water_power": 2
+  },
+  "economic_instrument": {
+   "multi_energy": 2
+  },
+  "water_conservation": {
+   "water_power": 2
+  },
+  "renewable_source": {
+   "water_power": 2
+  },
+  "collaboration structures": {
+   "multi_energy": 2
+  },
+  "resilience strategy phase": {
+   "power": 2
+  },
+  "load restoration strategy": {
+   "water_power": 2
+  },
+  "运行依赖策略": {
+   "power": 2
+  },
+  "defense resource allocation": {
+   "multi_energy": 2
+  },
+  "sequenced recovery strategy": {
+   "multi_energy": 2
+  },
+  "基础设施管理优化": {
+   "power": 2
+  },
+  "cooling technology strategy": {
+   "water_power": 2
+  },
+  "ex-ante mitigation": {
+   "multi_energy": 2
+  },
+  "ex-post response": {
+   "multi_energy": 2
+  },
+  "基于依赖关系的恢复策略": {
+   "multi_energy": 2
+  },
+  "collaborative scheduling strategy": {
+   "multi_energy": 2
+  },
+  "冗余策略": {
+   "multi_energy": 2
+  },
+  "development_plan": {
+   "water_power": 1
+  },
+  "emergency power supply strategy": {
+   "water_power": 1
+  },
+  "grid restoration strategy": {
+   "water_power": 1
+  },
+  "抢修调度策略": {
+   "water_power": 1
+  },
+  "网络扩展冗余": {
+   "water_power": 1
+  },
+  "物资储备": {
+   "water_power": 1
+  },
+  "临时防护设备安装": {
+   "water_power": 1
+  },
+  "预充水策略": {
+   "water_power": 1
+  },
+  "受损设施修复": {
+   "water_power": 1
+  },
+  "基础设施加固": {
+   "water_power": 1
+  },
+  "system_redundancy": {
+   "water_power": 1
+  },
+  "fuel allocation strategy": {
+   "water_power": 1
+  },
+  "flow dispatch strategy": {
+   "water_power": 1
+  },
+  "load curtailment": {
+   "water_power": 1
+  },
+  "系统重构策略": {
+   "water_power": 1
+  },
+  "微电网/分布式电源": {
+   "water_power": 1
+  },
+  "线路加固策略": {
+   "water_power": 1
+  },
+  "system upgrades": {
+   "water_power": 1
+  },
+  "基础设施加固策略": {
+   "water_power": 1
+  },
+  "微电网升级策略": {
+   "water_power": 1
+  },
+  "resilience enhancement measures": {
+   "multi_energy": 1
+  },
+  "repair and maintenance teams": {
+   "multi_energy": 1
+  },
+  "renewable energy-based strategies": {
+   "multi_energy": 1
+  },
+  "watershed": {
+   "water_power": 1
+  },
+  "black start capability": {
+   "water_power": 1
+  },
+  "resilient infrastructure design strategy": {
+   "power": 1
+  },
+  "coupling structure": {
+   "power": 1
+  },
+  "repair_crew": {
+   "power": 1
+  },
+  "electric_bus": {
+   "power": 1
+  },
+  "decoupled strategy": {
+   "water_power": 1
+  },
+  "centralized strategy": {
+   "water_power": 1
+  },
+  "coordinated strategy": {
+   "water_power": 1
+  },
+  "pump scheduling strategy": {
+   "water_power": 1
+  },
+  "tank volume constraint": {
+   "water_power": 1
+  },
+  "time_of_use_pricing": {
+   "water_power": 1
+  },
+  "decision support system": {
+   "water_power": 1
+  },
+  "policy commitment": {
+   "multi_energy": 1
+  },
+  "nationally determined contribution": {
+   "multi_energy": 1
+  },
+  "technological improvement": {
+   "water_power": 1
+  },
+  "emission_target": {
+   "multi_energy": 1
+  },
+  "mitigation strategies": {
+   "multi_energy": 1
+  },
+  "trading mechanism": {
+   "multi_energy": 1
+  },
+  "resilience-oriented planning": {
+   "water_power": 1
+  },
+  "post-extreme-event restoration": {
+   "water_power": 1
+  },
+  "communication infrastructure": {
+   "multi_energy": 1
+  },
+  "demand management": {
+   "water_power": 1
+  },
+  "land use adaptation": {
+   "water_power": 1
+  },
+  "groundwater management": {
+   "water_power": 1
+  },
+  "risk mitigation framework": {
+   "water_power": 1
+  },
+  "cyber infrastructure": {
+   "water_power": 1
+  },
+  "heat recovery technology": {
+   "multi_energy": 1
+  },
+  "电池放电支撑策略": {
+   "water_power": 1
+  },
+  "fire retardants": {
+   "water_power": 1
+  },
+  "防火隔离带": {
+   "water_power": 1
+  },
+  "防火屏障": {
+   "water_power": 1
+  },
+  "water availability": {
+   "water_power": 1
+  },
+  "self-healing strategy": {
+   "multi_energy": 1
+  },
+  "dynamic self-healing budget": {
+   "multi_energy": 1
+  },
+  "dynamic-budget self-healing": {
+   "multi_energy": 1
+  },
+  "resource management": {
+   "water_power": 1
+  },
+  "backup resources": {
+   "water_power": 1
+  },
+  "backup supply strategy": {
+   "water_power": 1
+  },
+  "backup power strategy": {
+   "water_power": 1
+  },
+  "security reinforcement strategy": {
+   "water_power": 1
+  },
+  "external energy procurement": {
+   "multi_energy": 1
+  },
+  "emergency water supply": {
+   "multi_energy": 1
+  },
+  "recovery structure strategy": {
+   "multi_energy": 1
+  },
+  "韧性优化策略": {
+   "multi_energy": 1
+  },
+  "resilience enhancement policies": {
+   "multi_energy": 1
+  },
+  "retrofit programs": {
+   "multi_energy": 1
+  },
+  "hardening and expansion planning": {
+   "multi_energy": 1
+  },
+  "energy carrier": {
+   "multi_energy": 1
+  },
+  "coordination_strategy": {
+   "water_power": 1
+  },
+  "load management strategy": {
+   "water_power": 1
+  },
+  "power supply priority strategy": {
+   "water_power": 1
+  },
+  "critical node protection": {
+   "multi_energy": 1
+  },
+  "cascading failure management": {
+   "multi_energy": 1
+  },
+  "community perimeter enhancement strategy": {
+   "multi_energy": 1
+  },
+  "disaster prevention measure": {
+   "multi_energy": 1
+  },
+  "performance improvement strategy": {
+   "multi_energy": 1
+  },
+  "baseline strategies": {
+   "multi_energy": 1
+  },
+  "protection_strategies": {
+   "multi_energy": 1
+  },
+  "centrality_strategies": {
+   "multi_energy": 1
+  },
+  "adaptation metric": {
+   "water_power": 1
+  },
+  "water transfer project": {
+   "water_power": 1
+  },
+  "鲁棒优化框架": {
+   "water_power": 1
+  },
+  "水资源调度策略": {
+   "water_power": 1
+  },
+  "应急负荷管理": {
+   "water_power": 1
+  },
+  "anticipatory planning": {
+   "multi_energy": 1
+  },
+  "dispatch strategy": {
+   "multi_energy": 1
+  },
+  "reserve requirement standard": {
+   "water_power": 1
+  },
+  "emergency_response_strategy": {
+   "water_power": 1
+  },
+  "resource_allocation_strategy": {
+   "water_power": 1
+  },
+  "grid topology optimization": {
+   "power": 1
+  },
+  "climate-water adaptation strategy": {
+   "power": 1
+  },
+  "defense_strategy": {
+   "gas_power": 1
+  },
+  "system automation": {
+   "power": 1
+  },
+  "distributed generation strategy": {
+   "power": 1
+  },
+  "pole upgrading": {
+   "power": 1
+  },
+  "grid automation strategy": {
+   "power": 1
+  },
+  "emergency repair resource": {
+   "power": 1
+  },
+  "integrated restoration strategy": {
+   "multi_energy": 1
+  },
+  "operational response strategy": {
+   "multi_energy": 1
+  },
+  "traffic reconfiguration strategy": {
+   "multi_energy": 1
+  },
+  "network reconfiguration strategy": {
+   "multi_energy": 1
+  },
+  "topology control strategy": {
+   "multi_energy": 1
+  },
+  "grid constraint": {
+   "water_power": 1
+  },
+  "operational policy": {
+   "water_power": 1
+  },
+  "reserve capacity strategy": {
+   "gas_power": 1
+  },
+  "tariff arrangement strategy": {
+   "gas_power": 1
+  },
+  "regulatory threshold": {
+   "multi_energy": 1
+  },
+  "economic adaptation strategy": {
+   "multi_energy": 1
+  },
+  "repair crew dispatch": {
+   "multi_energy": 1
+  },
+  "islanded_operation": {
+   "multi_energy": 1
+  },
+  "hydrologic unit code": {
+   "water_power": 1
+  },
+  "emergency power balancing": {
+   "water_power": 1
+  },
+  "node isolation": {
+   "water_power": 1
+  },
+  "efficiency improvement strategy": {
+   "water_power": 1
+  },
+  "development strategy": {
+   "water_power": 1
+  },
+  "设施加固策略": {
+   "water_power": 1
+  },
+  "flood control strategy": {
+   "water_power": 1
+  },
+  "inter-basin transfer": {
+   "water_power": 1
+  },
+  "optimal pumping strategy": {
+   "multi_energy": 1
+  },
+  "conventional rule-based water pumping strategy": {
+   "multi_energy": 1
+  },
+  "ancillary services": {
+   "multi_energy": 1
+  },
+  "ctrl_strat": {
+   "multi_energy": 1
+  },
+  "rule-based control": {
+   "multi_energy": 1
+  },
+  "optimal water flow control": {
+   "multi_energy": 1
+  },
+  "grid_service": {
+   "multi_energy": 1
+  },
+  "temperature-controlled node": {
+   "multi_energy": 1
+  },
+  "自动发电控制": {
+   "multi_energy": 1
+  },
+  "emergency restoration": {
+   "multi_energy": 1
+  },
+  "emergency restoration strategy": {
+   "multi_energy": 1
+  },
+  "灾后救援策略": {
+   "multi_energy": 1
+  },
+  "hydraulic constraints": {
+   "water_power": 1
+  },
+  "load shifting": {
+   "water_power": 1
+  },
+  "ancillary service": {
+   "water_power": 1
+  },
+  "carbon risk policy": {
+   "power": 1
+  },
+  "resilience improvement strategy": {
+   "water_power": 1
+  },
+  "energy storage upgrade": {
+   "water_power": 1
+  },
+  "water tank upgrade": {
+   "water_power": 1
+  },
+  "battery sizing strategy": {
+   "water_power": 1
+  },
+  "line_hardening": {
+   "water_power": 1
+  },
+  "battery_upgrading": {
+   "water_power": 1
+  },
+  "tank_size_upgrading": {
+   "water_power": 1
+  },
+  "双回路": {
+   "multi_energy": 1
+  },
+  "distributed generation siting": {
+   "multi_energy": 1
+  },
+  "distributed_generation_siting": {
+   "multi_energy": 1
+  },
+  "backup power supply": {
+   "water": 1
+  },
+  "operator": {
+   "water_power": 1
+  },
+  "communication network": {
+   "water_power": 1
+  },
+  "infrastructure replacement": {
+   "water_power": 1
+  },
+  "韧性提升规划": {
+   "water_power": 1
+  },
+  "network restoration strategy": {
+   "water_power": 1
+  },
+  "pre-disaster actions": {
+   "water_power": 1
+  },
+  "operational strategies": {
+   "water_power": 1
+  },
+  "resource pre-positioning": {
+   "water_power": 1
+  },
+  "microgrid formation": {
+   "water_power": 1
+  },
+  "emergency source modeling": {
+   "water_power": 1
+  },
+  "distributed resource placement": {
+   "water_power": 1
+  },
+  "resilience improvement planning": {
+   "water_power": 1
+  },
+  "hardening_strategy": {
+   "water_power": 1
+  },
+  "emergency generators": {
+   "water_power": 1
+  },
+  "infrastructure rehabilitation": {
+   "water_power": 1
+  },
+  "management strategy": {
+   "water_power": 1
+  },
+  "cooling strategy": {
+   "water_power": 1
+  },
+  "network redundancy design": {
+   "multi_energy": 1
+  },
+  "resilience investment strategy": {
+   "power": 1
+  },
+  "smart grid": {
+   "power": 1
+  },
+  "sustainable_development_policy": {
+   "power": 1
+  },
+  "optimal control strategy": {
+   "water_power": 1
+  },
+  "integrated control strategy": {
+   "water_power": 1
+  },
+  "geographical boundary": {
+   "power": 1
+  },
+  "islanding/microgrid formation": {
+   "multi_energy": 1
+  },
+  "line reinforcement": {
+   "multi_energy": 1
+  },
+  "mg formation": {
+   "multi_energy": 1
+  },
+  "system_operator": {
+   "multi_energy": 1
+  },
+  "microgrid_operator": {
+   "multi_energy": 1
+  },
+  "demand response strategies": {
+   "water_power": 1
+  },
+  "system topology": {
+   "multi_energy": 1
+  },
+  "network optimization strategies": {
+   "multi_energy": 1
+  },
+  "redundancy strategies": {
+   "multi_energy": 1
+  },
+  "short-term preparations": {
+   "power": 1
+  },
+  "long-term investments": {
+   "power": 1
+  },
+  "traffic management": {
+   "power": 1
+  },
+  "load shedding strategies": {
+   "power": 1
+  },
+  "road restoration strategies": {
+   "power": 1
+  },
+  "traffic contraflow strategies": {
+   "power": 1
+  },
+  "seismic retrofit": {
+   "multi_energy": 1
+  },
+  "anchoring of subsystems": {
+   "multi_energy": 1
+  },
+  "spatial_discretization": {
+   "water_power": 1
+  },
+  "initial water level of rivers": {
+   "water_power": 1
+  },
+  "scheduling strategy": {
+   "water_power": 1
+  },
+  "pump cluster control": {
+   "water_power": 1
+  },
+  "computational acceleration": {
+   "water_power": 1
+  },
+  "parameter selection": {
+   "water_power": 1
+  },
+  "convergence acceleration": {
+   "water_power": 1
+  },
+  "load curtailment strategies": {
+   "water_power": 1
+  },
+  "flood_mitigation_strategy": {
+   "water_power": 1
+  },
+  "network_reconfiguration": {
+   "water_power": 1
+  },
+  "emergency_response_scheme": {
+   "water_power": 1
+  },
+  "restoration strategies": {
+   "water_power": 1
+  },
+  "hardening strategies": {
+   "water_power": 1
+  },
+  "radial network topology": {
+   "multi_energy": 1
+  },
+  "flow diversion strategy": {
+   "water_power": 1
+  },
+  "协调拓扑重构方法": {
+   "water_power": 1
+  },
+  "topologyreconfiguration": {
+   "water_power": 1
+  },
+  "iot_technology": {
+   "multi_energy": 1
+  },
+  "cloud_computing": {
+   "multi_energy": 1
+  },
+  "adaptive recourse actions": {
+   "multi_energy": 1
+  },
+  "nature_based_solution": {
+   "water": 1
+  },
+  "flood_control_measure": {
+   "water": 1
+  },
+  "resource dispatch strategy": {
+   "multi_energy": 1
+  },
+  "emergency repair resources": {
+   "multi_energy": 1
+  },
+  "网络重构": {
+   "multi_energy": 1
+  },
+  "应急抢修调度": {
+   "multi_energy": 1
+  },
+  "situational awareness measures": {
+   "multi_energy": 1
+  },
+  "flow dispatching": {
+   "multi_energy": 1
+  },
+  "waterlogging prevention strategy": {
+   "power": 1
+  },
+  "robust planning strategy": {
+   "power": 1
+  },
+  "mobile emergency resources": {
+   "power": 1
+  },
+  "鲁棒规划策略": {
+   "power": 1
+  },
+  "emergency_dispatch": {
+   "power": 1
+  },
+  "hydrogen energy vector": {
+   "multi_energy": 1
+  },
+  "resilience management framework": {
+   "multi_energy": 1
+  },
+  "disaster recovery": {
+   "power": 1
+  },
+  "dynamic incentive pricing model": {
+   "power": 1
+  },
+  "post-flooding recovery": {
+   "power": 1
+  },
+  "dynamic incentive pricing strategy": {
+   "power": 1
+  },
+  "dynamic incentive pricing": {
+   "power": 1
+  },
+  "reliability standard": {
+   "multi_energy": 1
+  },
+  "equipment reinforcement": {
+   "multi_energy": 1
+  },
+  "investment decision": {
+   "multi_energy": 1
+  },
+  "reinforcement decision": {
+   "multi_energy": 1
+  },
+  "cross-sectoral support strategy": {
+   "multi_energy": 1
+  },
+  "sectionalizing strategies": {
+   "gas_power": 1
+  },
+  "under-frequency load shedding": {
+   "gas_power": 1
+  },
+  "under-frequency load shedding scheme": {
+   "gas_power": 1
+  },
+  "under frequency load shedding": {
+   "gas_power": 1
+  },
+  "防灾加固策略": {
+   "multi_energy": 1
+  },
+  "emergency response networks": {
+   "multi_energy": 1
+  },
+  "resilience reinforcement framework": {
+   "power": 1
+  },
+  "resilience_optimization": {
+   "power": 1
+  },
+  "resilience framework": {
+   "power": 1
+  },
+  "investment framework": {
+   "power": 1
+  },
+  "emergency control strategies": {
+   "power": 1
+  },
+  "seismic hardening strategies": {
+   "power": 1
+  },
+  "black start strategy": {
+   "power": 1
+  },
+  "network reconfiguration strategies": {
+   "power": 1
+  },
+  "islanding strategies": {
+   "power": 1
+  },
+  "joint restoration planning": {
+   "power": 1
+  },
+  "system restoration plans": {
+   "power": 1
+  },
+  "disaster prevention and reinforcement": {
+   "power": 1
+  },
+  "voltage constraints": {
+   "power": 1
+  },
+  "redundancy design": {
+   "power": 1
+  },
+  "load balancing": {
+   "power": 1
+  },
+  "spatial distribution strategy": {
+   "power": 1
+  },
+  "pricing mechanism": {
+   "multi_energy": 1
+  },
+  "黑启动策略": {
+   "multi_energy": 1
+  },
+  "str_microgrid": {
+   "multi_energy": 1
+  },
+  "infrastructure upgrade": {
+   "power": 1
+  },
+  "planning strategy": {
+   "power": 1
+  },
+  "infrastructure retrofit": {
+   "power": 1
+  },
+  "thermal buffer strategy": {
+   "power": 1
+  },
+  "water management strategy": {
+   "power": 1
+  },
+  "hydraulic parameters": {
+   "water_power": 1
+  },
+  "network_topology": {
+   "water_power": 1
+  },
+  "pipe_parameter": {
+   "water_power": 1
+  },
+  "topology-learning": {
+   "water_power": 1
+  },
+  "topology_model": {
+   "water_power": 1
+  },
+  "hydraulic_model": {
+   "water_power": 1
+  },
+  "pipeline networks": {
+   "multi_energy": 1
+  },
+  "privacy-preserving distributed coordination framework": {
+   "multi_energy": 1
+  },
+  "water distribution path": {
+   "multi_energy": 1
+  },
+  "alternative water path": {
+   "multi_energy": 1
+  },
+  "v2g dispatch": {
+   "multi_energy": 1
+  },
+  "interdependence structure": {
+   "water_power": 1
+  },
+  "resource scheduling strategies": {
+   "multi_energy": 1
+  },
+  "频率安全约束": {
+   "multi_energy": 1
+  },
+  "energy coordination strategy": {
+   "multi_energy": 1
+  },
+  "international water treaty": {
+   "water_power": 1
+  },
+  "operation policy": {
+   "water_power": 1
+  },
+  "policy framework": {
+   "water_power": 1
+  },
+  "operation mode": {
+   "water_power": 1
+  },
+  "碳税政策": {
+   "water_power": 1
+  },
+  "infrastructure_replacement": {
+   "water_power": 1
+  },
+  "robustness analysis": {
+   "water_power": 1
+  },
+  "policy initiative": {
+   "water_power": 1
+  },
+  "phased recovery strategy": {
+   "water": 1
+  },
+  "地质构造": {
+   "water": 1
+  },
+  "柔性连接设计": {
+   "water": 1
+  },
+  "demand-side management strategy": {
+   "water_power": 1
+  },
+  "operational_adjustment": {
+   "water_power": 1
+  },
+  "防洪调度策略": {
+   "water_power": 1
+  },
+  "operating rules": {
+   "water_power": 1
+  },
+  "optimization scenario": {
+   "water_power": 1
+  },
+  "demand response programs": {
+   "multi_energy": 1
+  },
+  "frequency regulation markets": {
+   "multi_energy": 1
+  },
+  "water trading mechanism": {
+   "water_power": 1
+  },
+  "coordinated_operation": {
+   "multi_energy": 1
+  },
+  "韧性优化/提升策略（防灾加固、双回路": {
+   "water": 1
+  },
+  "backup_power": {
+   "water_power": 1
+  },
+  "demand_management_strategy": {
+   "multi_energy": 1
+  },
+  "demand side management": {
+   "water_power": 1
+  },
+  "supply side expansion": {
+   "water_power": 1
+  },
+  "groundwater_management": {
+   "water_power": 1
+  },
+  "water_recycling": {
+   "water_power": 1
+  },
+  "desalination": {
+   "water_power": 1
+  },
+  "groundwater banking": {
+   "water_power": 1
+  },
+  "residential water conservation": {
+   "water_power": 1
+  },
+  "agricultural water conservation": {
+   "water_power": 1
+  },
+  "control policy": {
+   "power": 1
+  },
+  "control_policy": {
+   "power": 1
+  },
+  "demand pattern adjustment": {
+   "power": 1
+  },
+  "operational water cost adjustment": {
+   "power": 1
+  },
+  "unit derating": {
+   "power": 1
+  },
+  "backup link": {
+   "water_power": 1
+  },
+  "automation level": {
+   "water_power": 1
+  },
+  "operational scheduling strategy": {
+   "water_power": 1
+  },
+  "coordinated operation strategy": {
+   "water_power": 1
+  },
+  "restoration resource": {
+   "multi_energy": 1
+  },
+  "decentralized coalition formation protocol": {
+   "multi_energy": 1
+  },
+  "operational control strategy": {
+   "water_power": 1
+  },
+  "conservation strategy": {
+   "water_power": 1
+  },
+  "interdependent infrastructure restoration": {
+   "multi_energy": 1
+  },
+  "抗震管网改造": {
+   "water": 1
+  },
+  "absorption": {
+   "multi_energy": 1
+  },
+  "physical redundancy": {
+   "multi_energy": 1
+  },
+  "functional redundancy": {
+   "multi_energy": 1
+  },
+  "layered defense": {
+   "multi_energy": 1
+  },
+  "reorganization": {
+   "multi_energy": 1
+  },
+  "repairability": {
+   "multi_energy": 1
+  },
+  "restoration": {
+   "water_power": 1
+  },
+  "joint reconfiguration": {
+   "water_power": 1
+  },
+  "emergency water extraction strategy": {
+   "water_power": 1
+  },
+  "reconfiguration measure": {
+   "water_power": 1
+  },
+  "retrofit strategy": {
+   "multi_energy": 1
+  },
+  "topological feature": {
+   "multi_energy": 1
+  },
+  "energy flexibility": {
+   "water_power": 1
+  },
+  "load management": {
+   "water_power": 1
+  },
+  "energy efficiency": {
+   "water_power": 1
+  },
+  "efficiency program": {
+   "water_power": 1
+  },
+  "防御策略": {
+   "multi_energy": 1
+  },
+  "rehabilitation strategy": {
+   "water": 1
+  },
+  "rehabilitation planning": {
+   "water": 1
+  },
+  "degree based protection": {
+   "multi_energy": 1
+  },
+  "capacity-based protection": {
+   "multi_energy": 1
+  },
+  "defensive strategies": {
+   "multi_energy": 1
+  },
+  "intervention plan": {
+   "water": 1
+  },
+  "water_saving_technology": {
+   "multi_energy": 1
+  },
+  "irrigation_method": {
+   "multi_energy": 1
+  },
+  "green_building_strategy": {
+   "multi_energy": 1
+  },
+  "system recovery": {
+   "multi_energy": 1
+  },
+  "interdependence link": {
+   "multi_energy": 1
+  },
+  "coupling topology": {
+   "multi_energy": 1
+  },
+  "局部冗余": {
+   "multi_energy": 1
+  },
+  "耦合强度": {
+   "multi_energy": 1
+  },
+  "interdependence": {
+   "multi_energy": 1
+  },
+  "local redundancy": {
+   "multi_energy": 1
+  },
+  "radial topology constraint": {
+   "power": 1
+  },
+  "repair crews": {
+   "power": 1
+  },
+  "water_transfer": {
+   "water_power": 1
+  },
+  "operation_rule": {
+   "water_power": 1
+  },
+  "redundancy enhancement": {
+   "multi_energy": 1
+  },
+  "emission reduction technology": {
+   "water_power": 1
+  },
+  "risk_averse_strategy": {
+   "water_power": 1
+  },
+  "hydraulic_constraint": {
+   "water_power": 1
+  },
+  "pump_operation_constraint": {
+   "water_power": 1
+  },
+  "leakage_constraint": {
+   "water_power": 1
+  },
+  "critical infrastructure protection program": {
+   "power": 1
+  },
+  "critical infrastructure protection policy": {
+   "power": 1
+  },
+  "应急响应策略": {
+   "multi_energy": 1
+  },
+  "resilience improvement strategies": {
+   "multi_energy": 1
+  },
+  "resilience improvement": {
+   "water": 1
+  },
+  "infrastructure network graph": {
+   "multi_energy": 1
+  },
+  "importance-based strategy": {
+   "multi_energy": 1
+  },
+  "random repair strategies": {
+   "multi_energy": 1
+  },
+  "redundancy strategy": {
+   "water_power": 1
+  },
+  "network topology optimization": {
+   "water_power": 1
+  },
+  "校正机制": {
+   "water_power": 1
+  },
+  "water policy": {
+   "water_power": 1
+  },
+  "resource scheduling strategy": {
+   "water_power": 1
+  },
+  "resource scheduling": {
+   "water_power": 1
+  },
+  "technology retrofitting": {
+   "water_power": 1
+  },
+  "policy relaxation": {
+   "water_power": 1
+  },
+  "事前事后措施": {
+   "multi_energy": 1
+  },
+  "alternative delivery strategy": {
+   "multi_energy": 1
+  },
+  "alternative-supply": {
+   "multi_energy": 1
+  },
+  "independent repair strategy": {
+   "multi_energy": 1
+  },
+  "obvious dependency repair strategy": {
+   "multi_energy": 1
+  },
+  "hidden dependency repair strategy": {
+   "multi_energy": 1
+  },
+  "first repair first failures strategy": {
+   "multi_energy": 1
+  },
+  "未知恢复策略": {
+   "multi_energy": 1
+  },
+  "独立恢复策略": {
+   "multi_energy": 1
+  },
+  "communication architecture": {
+   "water_power": 1
+  },
+  "recovery resource": {
+   "multi_energy": 1
+  },
+  "restoration optimization strategies": {
+   "multi_energy": 1
+  },
+  "flow redistribution strategies": {
+   "multi_energy": 1
+  },
+  "resistance stage": {
+   "multi_energy": 1
+  },
+  "restoration stage": {
+   "multi_energy": 1
+  },
+  "diversified and robust supply strategy": {
+   "multi_energy": 1
+  },
+  "load curtailment strategy": {
+   "water_power": 1
+  },
+  "运行优化": {
+   "water_power": 1
+  },
+  "decoupling strategy": {
+   "power": 1
+  },
+  "targeted hardening and communication reinforcement": {
+   "power": 1
+  },
+  "structural hardening": {
+   "power": 1
+  },
+  "targeted hardening strategy": {
+   "power": 1
+  },
+  "resilience optimization strategy": {
+   "power": 1
+  },
+  "regulatory flexibility mechanism": {
+   "power": 1
+  },
+  "smart monitoring": {
+   "multi_energy": 1
+  },
+  "service area definition": {
+   "multi_energy": 1
+  }
+ },
+ "gap1_str_categories": 525,
+ "gap1_unknown_count": 229,
+ "gap2_imp_node_lens": {
+  "economic_optimization": 98,
+  "human_behavior": 6,
+  "technical_physical": 119,
+  "policy_governance": 31
+ },
+ "gap2_imp_node_total": 254,
+ "gap2_imp_doc_lens": {
+  "economic_optimization": 41,
+  "technical_physical": 49,
+  "policy_governance": 9,
+  "human_behavior": 4
+ },
+ "gap2_imp_docs": 103,
+ "gap2_imp_nodes_by_layer": {
+  "journal": 254
+ },
+ "gap3_cas_top": [
+  [
+   "cascading failures",
+   15
+  ],
+  [
+   "case 1",
+   13
+  ],
+  [
+   "case 3",
+   10
+  ],
+  [
+   "shelby county, tn",
+   8
+  ],
+  [
+   "case 2",
+   8
+  ],
+  [
+   "ieee 33-bus pdn",
+   8
+  ],
+  [
+   "scenario 1",
+   7
+  ],
+  [
+   "case 4",
+   6
+  ],
+  [
+   "scenario 2",
+   6
+  ],
+  [
+   "california",
+   6
+  ],
+  [
+   "15-node wds",
+   5
+  ],
+  [
+   "scenario 3",
+   5
+  ]
+ ],
+ "gap3_cas_categories": 1640
+}

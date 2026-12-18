@@ -1,0 +1,58 @@
+﻿第2章 v8.6 数据表与关键文档 压缩包清单
+生成日期：2026-12-17
+
+口径说明：全部图件与缺口判定均基于“全语料汇总图”（期刊全文 233 篇＋灰色语料 15 份统一入图）：22,629 节点 / 24,203 边；
+         未使用数据库，绘图脚本全部读取本包 01_数据表 与 04_本体 中的已抽取数据文件（CSV/JSON/YAML）。
+
+关键行数核验：
+  - nodes_l2_all.csv: 22,629 行
+  - edges_l2_all.csv: 24,203 行
+  - gap4_pooled_edges.csv: 38 行
+
+包内目录（文件 / 字节 / SHA256 / 说明）：
+  第2章_v86_数据表与关键文档/01_数据表/01_全语料汇总图/nodes_l2_all.csv | 1670631 | ff7ac0dab672268b2a691b651d5db9a6b9e6120f13eeaec6c2ceecc46dcd09df | 全语料汇总图节点表（22,629 行；l2_node_id/type/canon_name/dominant_subsystem/unique_doc_count/raw_mentions/corpus）
+  第2章_v86_数据表与关键文档/01_数据表/01_全语料汇总图/edges_l2_all.csv | 2531604 | ea0203c063e246497255f0297820b27d3332c543bbef36416ea3dbc1e6c68858 | 全语料汇总图边表（24,203 行；source_l2/relation/target_l2/direction/cross_domain/unique_doc_count/support_rows/manual_dir_verified/corpus）
+  第2章_v86_数据表与关键文档/01_数据表/01_全语料汇总图/pooled_graph_summary.json | 3957 | aa1cc24ae8942de7cd047bd25d5976f0c40541a2eaa79c349565a5b3459d530d | 全语料汇总图汇总统计（v8.5）
+  第2章_v86_数据表与关键文档/01_数据表/02_分层实体关系表_合并前/nodes_l2.csv | 1404121 | be61b8ef34e801f8024b669cca9fc5c0d65832381c795ae09891368742580d5d | 期刊全文层 L2 节点表（合并前）
+  第2章_v86_数据表与关键文档/01_数据表/02_分层实体关系表_合并前/edges_l2.csv | 2244320 | 5d73cdceb1035abc899ea9c2992b06ed00ad941157cca40b9b42df100993cf15 | 期刊全文层 L2 边表（合并前）
+  第2章_v86_数据表与关键文档/01_数据表/02_分层实体关系表_合并前/nodes_l2_grey.csv | 89817 | 4c60e4c2fbad1392518ea3b0d275e17cee19da6b1a6d506a87d1d522fb79e8e0 | 灰色语料层 L2 节点表（合并前）
+  第2章_v86_数据表与关键文档/01_数据表/02_分层实体关系表_合并前/edges_l2_grey.csv | 96732 | 5f8196733b074cab4c0c44dd236d9f9ebcf8a6f127782869443506feab93c94a | 灰色语料层 L2 边表（合并前）
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/gap4_pooled_edges.csv | 5783 | 396fa5b425ab90bb7db8490fa4a803b3509d02433db888ae469ceec8fe893c65 | CHAIN-1/CHAIN-2 逐边状态判定表（全语料汇总图口径；CHAIN-1 共 17 边）
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/gap4_pooled_hits.csv | 855 | 6785a0fa19628d3bfa1d273950eff0102fffc33066660f704a733cd72a8af220 | 逐边命中明细（命中边/命中节点/文献）
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/gap4_pooled_node_matches.csv | 5029 | 0f9194070df2bf27602583c03a22d3d7c42480a6110d32b01b3df489d2f52d5c | 链条节点实例匹配表（正则匹配实例数）
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/gap4_pooled_summary.json | 3052 | ce3e182e182738604e3965dbc40532f4a8cf21f695f661cda927a90ac8bcc72e | GAP-4 汇总（直接支撑/可判边/宽口径）
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/gap4_pooled_rules.json | 4329 | 6c63f3dfddf02c25f6903d26f789696c963f1998997c5b79b72d1718a5a1b158 | GAP-4 判定规则与谓词映射
+  第2章_v86_数据表与关键文档/01_数据表/03_缺口与级联判定/v85_gap_aggregates.json | 33139 | 987a999c10096fa9bf81ef8b01161bd310d1d0e890f24c86d1a48adad5830a29 | v8.5 缺口与两链聚合数
+  第2章_v86_数据表与关键文档/01_数据表/04_本体与受控词表/chain_spec_ch5.json | 5121 | 7a02e65e1e60f90f36d4b5873fa48d60c76031fb2a209f4c434039b41163f97e | CHAIN-1/CHAIN-2 链条拓扑规格（分支②级联图谱节点来源）
+  第2章_v86_数据表与关键文档/01_数据表/04_本体与受控词表/controlled_vocab.yaml | 5899 | 1b3b17903ef6911874a418e7a62a2c30aff1d1bc0ed96d909b8d6085df82ee08 | 受控词表（10 类实体/22 类关系）
+  第2章_v86_数据表与关键文档/01_数据表/04_本体与受控词表/relation_type_matrix.py | 2389 | 752b3010ebf19e50fc827abbf3011c83b6e688c860fa9e4e754f2241e711fc2c | 关系类型矩阵（头尾类型约束）
+  第2章_v86_数据表与关键文档/02_关键文档/第2章_框架与方法_总稿_v8.5.docx | 1821806 | f3775e17266949a2ad1173ed316d9d0b8023e2fc0de9e5e08d0be91db9e86c6a | 第2章总稿 v8.5（全语料统一口径版，170 段/14 表/11 图）
+  第2章_v86_数据表与关键文档/02_关键文档/第2章_v86图谱可视化说明_20261217.md | 4644 | 91e33bdd4c8cff37f88797ec0e3a07f9ba2c23ff916d16b36328244c69e084da | v8.6 图谱可视化图包说明（图件清单/聚类表/分支口径）
+  第2章_v86_数据表与关键文档/02_关键文档/第2章_v85全语料统一口径说明_20261217.md | 7293 | 49def9a78d446cc2053cb8265d9d506d4a952e6c6dc1e89bda126dfdb94a3456 | v8.5 全语料统一口径改动说明
+  第2章_v86_数据表与关键文档/02_关键文档/GAP4_两链支撑重算报告_20261217.md | 15711 | 093ce8d7dc51162d638764dbb26a23d09ed4ec8d78775259e3ac15787f1641c7 | GAP-4 两链支撑重算报告（24,203 边口径）
+  第2章_v86_数据表与关键文档/02_关键文档/第2章_复现指南_20261217.md | 4384 | 36ef2799d909b0f148ea3fcf0626d8ed5c0b168745790925e6b1f281135f4ec7 | 第2章复现指南
+  第2章_v86_数据表与关键文档/02_关键文档/第2章_v82迁移说明_20261217.md | 4384 | 001238a9e28a33674883cac41e985ba902925726c17842cf3a8a71e56f0a1075 | v8.2 迁移说明
+  第2章_v86_数据表与关键文档/02_关键文档/点边属性缺口补齐报告_20261217.md | 13503 | 7ae4b6d17bd4413ae0250d3413bd432459cfc7a694f61134b067d8de5092e7c8 | 点边属性缺口补齐报告
+  第2章_v86_数据表与关键文档/02_关键文档/本体修订审定决议_20261215.md | 4797 | e7af49b2be3c19d75c3806ae93e86ba586a40266706178a6f8f92bcbc4c498f9 | 本体修订审定决议
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_aux_heatmap.png | 223616 | 6ecfae4644832026e38894a347a7d58f243478ee62628bb58e238b6ca0f51f29 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_cascade_chain1.html | 708098 | ba9409206aedf2e7771c06a70e6186a391c9fb8f06e0f4de7a0c65240e8aaa57 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_cascade_chain1.png | 385006 | f62c5544d1fe1fa197de30073195a63282dc88eef6d6acb8e8d59a2a577fd1fd | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_case.html | 2472674 | 0f4f550517c3fd1ebaade821e86b1759d8bd5d4edca2cb6a8bd47489a7ad6d79 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_case.png | 5987459 | 822990de779bfc9922897f932abab43e40e909e89ace88727caf10d28d2a2a4a | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_indicator_strategy.html | 1119444 | 049e43d4a380138c10619560056073fee95286d05aeec427517de73b96c6482e | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_indicator_strategy.png | 2721385 | 49e1a31865c8a0ca58f9605b8ca4cb8bdebc1ecd4f5b168643e00c0945761c06 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_theory_method.html | 2401307 | ec422155acb08e31d7071c9fa890f4303b269e8fff27d7d6e97753aec2924449 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_branch_theory_method.png | 6544111 | fcfb6870c2c6415ec27b8d8d915d056545c6a6ab30237b407b37676b5fff1952 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_total_graph.html | 16661110 | 2924cb6de4fd0c832e12dd3c575a2466368e68a33e09cae483ff81de1ba3a569 | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/03_图件_v86/fig2_total_graph.png | 11643254 | 2fbcec83c7165237239c2e8a4647dbd5147a734127bb92607042ae051704ebcb | v8.6 图件（PNG 静态 / HTML 单文件交互）
+  第2章_v86_数据表与关键文档/04_脚本/graph_viz_v86.py | 49204 | c6b16ddd81b55b75820088552fe37f5daaf07d5dc7ddfc253c631c307f84339e | v8.6 图谱可视化脚本（总图+热力图+4 分支+5 个 HTML）
+  第2章_v86_数据表与关键文档/04_脚本/build_pooled_graph_v85.py | 15784 | 8e30dcb22c9f578be3a9e112c9c6840c6d05271033de078556fc47f1df548919 | 构建全语料汇总图 nodes_l2_all/edges_l2_all
+  第2章_v86_数据表与关键文档/04_脚本/gap4_chain_v82_pooled.py | 9169 | 3d3893e0780f6ff06f36fd96aa5d80c9a8191dd0ab4f631642dae3da66d6f453 | GAP-4 两链逐边判定（全语料汇总图）
+  第2章_v86_数据表与关键文档/04_脚本/fig_gap4_v82_pooled.py | 9481 | 959df1358a61ac84fa4639d7a32bc5efd37b2612a98a572618c1a095c81e691d | GAP-4 泳道图绘制
+  第2章_v86_数据表与关键文档/04_脚本/fig_v85_pooled.py | 14775 | 8fdb262e7609296cbd3df0a79df4f64aea98b35251e8ddeb8be6d647d4d41054 | v8.5 章内 6 张图重绘
+  第2章_v86_数据表与关键文档/04_脚本/build_v85_pooled.py | 25954 | cdaa880058cc3924122b0205d0fb1f035920eae94e35c04b8ee0c53ab1325748 | 由 v8.4 生成 v8.5 总稿
+
+说明：
+1. 03_图件_v86 中 .html 为单文件交互图（内联 vis-network，离线双击即可浏览器打开）；.png 为静态图。
+2. 02_关键文档 中总稿为 v8.5（全语料统一口径）；v8.6 图包尚未插入正文，如需入稿另行回填。
+3. 04_脚本 需在具备 pandas/numpy/matplotlib/networkx/pyvis/squarify 的 Python 环境中运行；路径按原工程目录结构硬编码，复现时调整 ROOT 即可。

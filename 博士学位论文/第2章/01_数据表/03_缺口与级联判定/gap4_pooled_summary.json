@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "name": "GAP-4 链路支撑 v8.2 全语料汇总口径",
+  "pooling": "期刊全文主图（233 篇 / 9,638 块）+ 灰色旁路（15 份 / 4,127 块）合并为一张图；不再按语料层拆分",
+  "graph": {
+   "nodes_pooled": 22629,
+   "edges_pooled": 24203,
+   "nodes_type": {
+    "FAC": 7866,
+    "MTH": 4284,
+    "SYS": 2916,
+    "CAS": 1636,
+    "DIS": 1625,
+    "IND": 1540,
+    "SRC": 1112,
+    "STR": 879,
+    "THY": 550,
+    "IMP": 221
+   }
+  },
+  "criterion": {
+   "direct": "SUPPLIES_OR_AFFECTS 同向 (head->tail)",
+   "reverse": "SUPPLIES_OR_AFFECTS 反向 (tail->head)",
+   "impact": [
+    "AFFECTS_FACILITY",
+    "PROPAGATES_TO",
+    "CAUSES_FAILURE_MODE",
+    "TRIGGERED_BY"
+   ],
+   "control_signal": "22 类受控关系无监测/控制谓词 → applicable=False，不计支撑",
+   "co_membership": "v8.2 无 HAS_PART/PART_OF → 不设“同系统共属”支撑类"
+  },
+  "node_match": "canon_name 同义正则（严格）限 FAC/SYS；宽口径见 broad_sensitivity"
+ },
+ "strict": {
+  "CHAIN-1": {
+   "name": "冷却水回路",
+   "edges_total": 17,
+   "edges_applicable": 9,
+   "edges_control": 8,
+   "edges_with_both_instances": 15,
+   "edges_applicable_with_instances": 9,
+   "direct": 1,
+   "reverse_only": 0,
+   "impact_only": 0,
+   "any_support": 1,
+   "applicable_direct": 1,
+   "applicable_any": 1,
+   "incidental_control_hits": 0,
+   "pct_any_of_total": 5.9,
+   "pct_direct_of_total": 5.9,
+   "pct_applicable_any": 11.1,
+   "pct_applicable_direct": 11.1
+  },
+  "CHAIN-2": {
+   "name": "供水全链",
+   "edges_total": 21,
+   "edges_applicable": 9,
+   "edges_control": 12,
+   "edges_with_both_instances": 19,
+   "edges_applicable_with_instances": 9,
+   "direct": 2,
+   "reverse_only": 0,
+   "impact_only": 0,
+   "any_support": 2,
+   "applicable_direct": 2,
+   "applicable_any": 2,
+   "incidental_control_hits": 4,
+   "pct_any_of_total": 9.5,
+   "pct_direct_of_total": 9.5,
+   "pct_applicable_any": 22.2,
+   "pct_applicable_direct": 22.2
+  }
+ },
+ "broad_sensitivity": {
+  "CHAIN-1": {
+   "edges_total": 17,
+   "edges_applicable": 9,
+   "edges_control": 8,
+   "edges_with_both_instances": 17,
+   "edges_applicable_with_instances": 9,
+   "direct": 3,
+   "reverse_only": 1,
+   "impact_only": 1,
+   "any_support": 5,
+   "applicable_direct": 3,
+   "applicable_any": 5,
+   "incidental_control_hits": 4,
+   "pct_any_of_total": 29.4,
+   "pct_direct_of_total": 17.6,
+   "pct_applicable_any": 55.6,
+   "pct_applicable_direct": 33.3
+  },
+  "CHAIN-2": {
+   "edges_total": 21,
+   "edges_applicable": 9,
+   "edges_control": 12,
+   "edges_with_both_instances": 21,
+   "edges_applicable_with_instances": 9,
+   "direct": 5,
+   "reverse_only": 0,
+   "impact_only": 1,
+   "any_support": 6,
+   "applicable_direct": 5,
+   "applicable_any": 6,
+   "incidental_control_hits": 5,
+   "pct_any_of_total": 28.6,
+   "pct_direct_of_total": 23.8,
+   "pct_applicable_any": 66.7,
+   "pct_applicable_direct": 55.6
+  }
+ }
+}

@@ -1,0 +1,52 @@
+﻿param_id,value,unit,layer,role,source,data_year,geography,note
+pop_15plus,724691.0,人,scale,main,ACS 2020–2024 5-year B01001,2020–2024,Shelby County (FIPS 47157),
+adults_per_household,1.963,人/户,check,main,ACS B25010 平均户规模 × 15+ 人口占比,2020–2024,Shelby County (FIPS 47157),
+mlgw_kwh_per_res_customer,13699.0,kWh/户·年,check,main,MLGW 2026 Utility Bill Comparisons p.15/p.17（2025 年数据）,2025,MLGW 供区 ≈ Shelby,
+shelby_heatfuel_share_elec,0.5264,比例,calibration,main,ACS B25040（用于 RECS 后分层）,2020–2024,Shelby County (FIPS 47157),
+shelby_heatfuel_share_gas,0.454,比例,calibration,main,ACS B25040（用于 RECS 后分层）,2020–2024,Shelby County (FIPS 47157),
+shelby_heatfuel_share_other,0.0196,比例,calibration,main,ACS B25040（用于 RECS 后分层）,2020–2024,Shelby County (FIPS 47157),
+share_elec_cooking,0.7701,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_microwave,0.9689,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_clothes_washer,0.8884,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_elec_dryer,0.8517,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_dishwasher_used,0.6893,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_led_all_or_most,0.5975,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_desktop,0.3588,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）× RECS 2024/2020 TN 城区比值,2020→2024,TN 城区 → Shelby,
+share_elec_water_heater,0.6501,比例,core,diagnostic,RECS 2020 TN 城区（Shelby 采暖燃料后分层）；2024 v1 无热水变量,2020→2024,TN 城区 → Shelby,
+hw_standby_share,0.08,比例,background,main,DOE 10 CFR 430.32(d)：电热水器 UEF=0.9307−0.0002·Vr（50 gal≈0.92）,,美国,敏感性 0.05–0.20
+hw_share_shower,0.348,占有效热水比例,core,main,LBNL Chen et al. (2020) Table 6,2015–2016,美国,
+hw_share_lavatory_faucet,0.165,占有效热水比例,core,main,LBNL Chen et al. (2020) Table 6,2015–2016,美国,
+hw_share_kitchen_faucet,0.275,占有效热水比例,core,main,LBNL Chen et al. (2020) Table 6,2015–2016,美国,
+hw_share_bath,0.06,占有效热水比例,core,main,WRF REU2016 (DeOreo et al. 2016)，引自 ASHRAE Journal 2021-03,2015–2016,美国,
+hw_share_clothes_washer,0.102,占有效热水比例,core,main,WRF REU2016 (DeOreo et al. 2016)，引自 ASHRAE Journal 2021-03,2015–2016,美国,
+hw_share_dishwasher,0.051,占有效热水比例,core,main,WRF REU2016 (DeOreo et al. 2016)，引自 ASHRAE Journal 2021-03,2015–2016,美国,
+epm_grooming,34.275,Wh/活动分钟,core,main,RECS 2020 分用途 kWh（Shelby 后分层、2024 普及率更新）÷ ATUS 活动分钟（Shelby 权重）,2020/2024 + 2021–2025,Shelby County (FIPS 47157),
+tail_after_end_grooming,10.0,分钟,core,main,物理估算（见脚本注释）,,,运行窗口 = 活动开始 → 活动结束 + 尾随；敏感性：0 = 与活动同步
+epm_cooking,36.371,Wh/活动分钟,core,main,RECS 2020 分用途 kWh（Shelby 后分层、2024 普及率更新）÷ ATUS 活动分钟（Shelby 权重）,2020/2024 + 2021–2025,Shelby County (FIPS 47157),
+tail_after_end_cooking,0.0,分钟,core,main,同步,,,运行窗口 = 活动开始 → 活动结束 + 尾随；敏感性：0 = 与活动同步
+epm_kitchen_cleanup,89.633,Wh/活动分钟,core,main,RECS 2020 分用途 kWh（Shelby 后分层、2024 普及率更新）÷ ATUS 活动分钟（Shelby 权重）,2020/2024 + 2021–2025,Shelby County (FIPS 47157),
+tail_after_end_kitchen_cleanup,120.0,分钟,core,main,假设,,,运行窗口 = 活动开始 → 活动结束 + 尾随；敏感性：0 = 与活动同步
+epm_laundry,187.822,Wh/活动分钟,core,main,RECS 2020 分用途 kWh（Shelby 后分层、2024 普及率更新）÷ ATUS 活动分钟（Shelby 权重）,2020/2024 + 2021–2025,Shelby County (FIPS 47157),
+tail_after_end_laundry,60.0,分钟,core,main,假设,,,运行窗口 = 活动开始 → 活动结束 + 尾随；敏感性：0 = 与活动同步
+bls_ratio_weekend_weekday_housework,1.4,倍,core,main,BLS ATUS 2025 Table 2：Housework 周末/节假日 0.70 h vs 工作日 0.50 h（全国 15+）,2025,美国,稀疏组件（洗衣）稳健化：保留 Shelby 全周能量与时间形状，按此比例拆分工作日/周末
+bls_ratio_weekend_weekday_foodprep_cleanup,1.0571,倍,core,main,BLS ATUS 2025 Table 2：Food preparation and cleanup 周末/节假日 0.74 h vs 工作日 0.70 h（全国 15+）,2025,美国,稀疏组件（洗碗机）稳健化
+south_ratio_weekend_weekday_grooming,0.9381,倍,core,main,"ATUS 2021–2025 Census South（14,854 份日志）居家 grooming 人均分钟：周末 39.9 vs 工作日 42.5",2021–2025,美国南部,日类型校准：Memphis 周末日志样本少，热水/灶具能量的周末/工作日比例取南部样本；保留 Shelby 各日类型时间形状与全周能量
+south_ratio_weekend_weekday_cooking,1.0571,倍,core,main,"ATUS 2021–2025 Census South（14,854 份日志）居家 cooking 人均分钟：周末 30.1 vs 工作日 28.5",2021–2025,美国南部,日类型校准：Memphis 周末日志样本少，热水/灶具能量的周末/工作日比例取南部样本；保留 Shelby 各日类型时间形状与全周能量
+power_tv,102.6,W,core,main,论文 Table 9（彩电均值）,,北美,
+power_computer,140.1,W,core,main,论文 Table 9（电脑 76.1 + 显示器 64）,,北美,敏感性：笔记本约 50 W
+power_audio,35.3,W,core,main,论文 Table 9（音响接收机）,,北美,
+light_indoor_share,0.85,比例,core,assumption,假设（RECS 未拆分室内/室外）,,,敏感性 0.70–1.00
+light_day_ratio,0.25,比例,core,assumption,假设（v1 取 10W/40W）,,,敏感性 0–0.5
+light_night_W_per_person,205.29,W/人,core,main,RECS 照明 kWh × 室内比例 ÷ ATUS 居家清醒夜间等效分钟；日照按 Memphis 35.15°N 计算,2020 + 2021–2025,Shelby County (FIPS 47157),
+vacuum_power_sensitivity,1500.0,W,core,sensitivity,"论文 Table 9（吸尘器）；主结果不计（RECS 未单列，含在""其他""）",,北美,
+hairdryer_power_sensitivity,1600.0,W,core,sensitivity,"论文 Table 9（吹风机）；主结果不计（RECS 未单列，含在""其他""）",,北美,
+background::空调与采暖（含风机、吊扇、除湿/加湿）,7312.3,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::冰箱与冰柜,1398.8,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::热水器待机损失,226.5,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::电视外设/待机/背景开机（RECS 电视用电 − 行为部分）,526.3,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::室外照明,166.6,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::其他（小电器、吹风机、吸尘器、充电等）− 电脑音响行为部分,3114.8,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+background::泳池/热水浴缸/电动车,149.5,Wh/15+人·日,background,main,RECS 2020 TN 城区（Shelby 后分层）分用途 kWh,2020,TN 城区 → Shelby,
+n_res_customers,385014.0,户,scale,robustness,MLGW 2026 Utility Bill Comparisons（居民用户数）,2025,MLGW 供区 ≈ Shelby,10 号脚本时长加权（用户层）
+ice_res_momentary_usd,1.83,美元/次（2025$）,duration_shape,robustness,Larsen et al. 2026 ICE Calculator 2 ES Table 3,2025,US 全国平均居民用户,≤5 min；仅用于形状 φ = C/C(2h)，瞬时 φ = 0.17；备选 Phase 1: 1.80
+ice_res_2h_usd,10.91,美元/次（2025$）,duration_shape,robustness,Larsen et al. 2026 ICE Calculator 2 ES Table 3,2025,US 全国平均居民用户,归一化基准 φ(2h) = 1；对数-对数插值指数 0.56；备选 Phase 1: 10.49

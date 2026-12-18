@@ -1,0 +1,112 @@
+{
+ "makeup": {
+  "include": "makeup water|make-up water|\\bmakeup\\b|补水",
+  "exclude": null
+ },
+ "basin": {
+  "include": "cooling pond|cooling ponds|forebay|intake basin|wet well|\\bsump\\b|cooling water basin|cooling-water basin|cooling basin|hotwell",
+  "exclude": "river basin|aeration|settling"
+ },
+ "cwp": {
+  "include": "circulating water pump|circulating pumps?|circulation pump|cw pump|cooling water pump",
+  "exclude": "lube oil"
+ },
+ "cond": {
+  "include": "\\bcondensers?\\b|steam condenser",
+  "exclude": "synchronous"
+ },
+ "turb": {
+  "include": "steam turbine|turbine[- ]?generator|turbo-?generator|generating unit|generator unit|generating units|generator units|turbine generator|generating set",
+  "exclude": "wind|diesel|backup|back-up|emergency|portable|gasoline|hydro"
+ },
+ "grid": {
+  "include": "power grid|power grids|electrical grid|electric grid|electric power grid|power network|electric power network|electrical power network|main power grid|main grid|transmission grid|utility grid",
+  "exclude": null
+ },
+ "tower": {
+  "include": "cooling tower",
+  "exclude": null
+ },
+ "intake": {
+  "include": "\\bintake\\b|intake structure|intake point|intake facility|intake facilities|intake pumps?|intake pumping|water intake|cooling water intake|cooling-water intake",
+  "exclude": "hydropower"
+ },
+ "dcs": {
+  "include": "\\bdcs\\b|distributed control system",
+  "exclude": "^dcs$|data cent|hyperscale|water-cooled"
+ },
+ "ncs": {
+  "include": "\\bncs\\b|network control system",
+  "exclude": null
+ },
+ "ems": {
+  "include": "\\bems\\b|energy management system",
+  "exclude": null
+ },
+ "src": {
+  "include": "water source|water sources|raw water|source water|source reservoir|water reservoir|water reservoirs|reservoir|reservoirs|\\briver\\b|\\blake\\b",
+  "exclude": "basin|campus|rancheria|tribe"
+ },
+ "wtp": {
+  "include": "water treatment plant|water treatment facility|water treatment works|waterworks|\\bwtp\\b|drinking water treatment",
+  "exclude": "wastewater"
+ },
+ "boost": {
+  "include": "booster pump|booster pipe|booster station|booster pumping station|booster|加压",
+  "exclude": null
+ },
+ "junc": {
+  "include": "\\bjunctions?\\b|junction node|pipe junction|pipeline junction",
+  "exclude": "conjunction|disconnection"
+ },
+ "dem": {
+  "include": "demand node|water demand node|customers?|end users?|water users?|consumers?",
+  "exclude": null
+ },
+ "tank": {
+  "include": "elevated tank|storage tank|water tank|water tower|elevated water tank",
+  "exclude": "hydrogen|fuel|oil|gas"
+ },
+ "sub": {
+  "include": "substation",
+  "exclude": null
+ },
+ "scada": {
+  "include": "scada",
+  "exclude": null
+ },
+ "plc": {
+  "include": "\\bplcs?\\b|programmable logic controller|可编程控制器",
+  "exclude": null
+ },
+ "_chain2_intake": {
+  "include": "intake pumps?|raw water pump|intake pumping station|intake pump station|water intake pump",
+  "exclude": null
+ },
+ "_broad_sensitivity": {
+  "makeup": "makeup|make-up|补水",
+  "basin": "cooling pond|forebay|intake basin|wet well|\\bsump\\b|cooling water basin|cooling basin|hotwell|\\bbasins?\\b|\\bponds?\\b|water reservoir|reservoir",
+  "cwp": "circulating water pump|circulating pump|circulation pump|cw pump|cooling water pump|water pump|\\bpump\\b",
+  "cond": "condens",
+  "turb": "turbine|generator|generating unit|generator unit",
+  "grid": "\\bgrid\\b|power grid|electric grid|electrical grid|power network|electric power network|electrical power network|transmission grid|utility grid|main grid",
+  "tower": "cooling tower",
+  "intake": "intake",
+  "dcs": "dcs|control system",
+  "ncs": "ncs|scada",
+  "ems": "\\bems\\b|energy management",
+  "src": "water source|raw water|source water|reservoir|river|lake|water supply source|\\bwater\\b",
+  "wtp": "water treatment plant|treatment plant|waterworks|\\bwtp\\b",
+  "boost": "booster|pumping station|pump station|\\bpump\\b|加压",
+  "junc": "junction|\\bnode\\b",
+  "dem": "demand|customer|consumer|user",
+  "tank": "tank|water tower|elevated",
+  "sub": "substation",
+  "scada": "scada",
+  "plc": "plc|programmable logic"
+ },
+ "_pooling": {
+  "nodes": "nodes_l2.csv ∪ nodes_l2_grey.csv 按 l2_node_id 去重",
+  "edges": "edges_l2.csv ∪ edges_l2_grey.csv 直汇总"
+ }
+}
