@@ -4,7 +4,7 @@ from docx.oxml.ns import qn, nsmap
 from docx.shared import Emu
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
-F='手稿/第4章_早期预警驱动的水-电信息物理耦合系统主动韧性优化研究.docx'
+F='手稿/第4章_早期预警驱动的水-电信息物理系统主动韧性优化研究.docx'
 doc=docx.Document(F)
 body=doc.element.body
 

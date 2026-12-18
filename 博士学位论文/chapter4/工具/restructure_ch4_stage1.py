@@ -5,7 +5,7 @@ from docx.oxml import parse_xml
 from docx.shared import Emu
 from lxml import etree
 
-F='手稿/第4章_早期预警驱动的水-电信息物理耦合系统主动韧性优化研究.docx'
+F='手稿/第4章_早期预警驱动的水-电信息物理系统主动韧性优化研究.docx'
 doc=docx.Document(F)
 body=doc.element.body
 W='http://schemas.openxmlformats.org/wordprocessingml/2006/main'
