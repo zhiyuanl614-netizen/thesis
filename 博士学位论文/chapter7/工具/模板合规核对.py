@@ -187,6 +187,24 @@ old_style = sum(1 for p in ps[i_app:] if re.match(r'^(图|表)\s*S|^附表\s*A',
 add('附录图表编号', '参照正文编号方式，如附图1-1或附表1-1',
     f'{flat}；旧式编号残留 {old_style} 处', 'OK' if caps and old_style == 0 else '不符')
 
+
+# 13b 结论章结构（规范：主要结论、论文创新点、问题与展望）
+i7 = next((k for k, p in enumerate(ps) if p.style.name == 'Heading 1'
+           and re.match(r'^第[1-7]章', p.text.strip()) and '结论' in p.text), None)
+h2 = []
+if i7 is not None:
+    for p in ps[i7 + 1:]:
+        if p.style.name == 'Heading 1':
+            break
+        if p.style.name == 'Heading 2':
+            h2.append(p.text.strip())
+has = dict(结论=any('结论' in x for x in h2),
+           创新点=any('创新点' in x for x in h2),
+           问题展望=any(('不足' in x or '问题' in x or '展望' in x) for x in h2))
+add('结论章结构', '研究结论与展望包括主要结论、论文创新点、问题与展望三部分',
+    f'第7章小节 {len(h2)} 个：' + '；'.join(h2) if h2 else '未找到第7章小节',
+    'OK' if all(has.values()) else '不符')
+
 # 14 字数
 han = sum(len(re.findall(r'[\u4e00-\u9fff]', ''.join(x.text or '' for x in p.iter(qn('w:t')))))
           for p in doc.element.body.iter(qn('w:p')))
