@@ -386,7 +386,7 @@ def front(doc):
     for term,meaning in items:
         p=doc.add_paragraph();p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_after=Pt(4)
         typography(p.add_run(term+'　'),'宋体',12,True);typography(p.add_run(meaning),'宋体',12)
-    doc.add_paragraph('各章专用变量及其单位以公式附近的定义为准；第6章详细符号见附表A-10。')
+    doc.add_paragraph('各章专用变量及其单位以公式附近的定义为准；第6章详细符号见附表3-10。')
 
 
 def populate_toc(doc):
