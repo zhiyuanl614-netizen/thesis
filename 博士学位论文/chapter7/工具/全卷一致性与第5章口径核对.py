@@ -24,7 +24,7 @@ from pathlib import Path
 from docx import Document
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿_第5章口径_20261218.docx'
+DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿.docx'
 
 REQ5 = [
     ('B1 池面积/循环流量', '对应池面积约1,103.57 m²'),

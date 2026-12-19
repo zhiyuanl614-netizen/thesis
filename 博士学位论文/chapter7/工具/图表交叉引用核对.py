@@ -13,7 +13,7 @@ import re, sys, collections
 from docx import Document
 from docx.oxml.ns import qn
 
-DOCX = sys.argv[1] if len(sys.argv) > 1 else '博士学位论文/博士学位论文完整手稿_参考文献核验_20261218.docx'
+DOCX = sys.argv[1] if len(sys.argv) > 1 else '博士学位论文/博士学位论文完整手稿.docx'
 doc = Document(DOCX)
 ps = doc.paragraphs
 N = len(ps)

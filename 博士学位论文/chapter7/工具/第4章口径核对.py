@@ -17,7 +17,7 @@ from pathlib import Path
 from docx import Document
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿_第4章口径_20261218.docx'
+DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿.docx'
 
 REQUIRED = [
     ('符号 V（V=A h）', 'V 为集水池蓄水量（V=A h）'),
