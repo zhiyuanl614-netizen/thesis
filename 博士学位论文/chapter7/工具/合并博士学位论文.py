@@ -19,7 +19,7 @@ from docx.oxml.ns import qn
 ROOT=Path(__file__).resolve().parents[2]
 FORM=ROOT/'chapter1/规范与框架'
 TEMPLATE=next(FORM.glob('*模板.docx'))
-TITLE='城市水-电信息物理系统机理模型构建与韧性优化研究'
+TITLE='城市水—电信息物理系统机理模型构建与韧性优化研究'
 EN='Mechanism Model Construction and Resilience Optimization of Urban Water-Electricity Cyber-Physical Systems'
 OUT=ROOT/'博士学位论文完整手稿.docx'
 W=qn('w:p')
@@ -382,7 +382,7 @@ def front(doc):
     section(doc,'图表目录','upperRoman',odd=True);centered(doc,'图目录');field(doc.add_paragraph(),r'TOC \f F \h','〔待排版〕');centered(doc,'表目录');field(doc.add_paragraph(),r'TOC \f T \h','〔待排版〕')
 
     section(doc,'符号说明','upperRoman',odd=True);centered(doc,'符号与缩略词说明')
-    items=[('ENS','未供电量（MWh）'),('AAT','可用调整时间：预计到达可用水边界前的时间'),('PRS（第6章简称 PR）','被动响应策略'),('SPD','预警后一次求解的主动调度策略'),('DPD','预警后滚动重优化的主动调度策略'),('DC-OPF','直流最优潮流'),('CoC','冷却循环水浓缩倍率'),('γ（第6章）','系统缺供分配到居民负荷的情景参数，不表示备用容量'),('Tloss（第6章）','被打断活动时长（人·h）'),('Hint（第6章）','居家用电活动被打断的人数估计'),('D（第6章）','人均被打断活动时长（min/人）')]
+    items=[('ENS','未供电量（MWh）'),('AAT','可用调整时间：预计到达可用水边界前的时间'),('PRS','被动响应策略'),('SPD','预警后一次求解的主动调度策略'),('DPD','预警后滚动重优化的主动调度策略'),('DC-OPF','直流最优潮流'),('CoC','冷却循环水浓缩倍率'),('γ（第6章）','系统缺供分配到居民负荷的情景参数，不表示备用容量'),('Tloss（第6章）','被打断活动时长（人·h）'),('Hint（第6章）','居家用电活动被打断的人数估计'),('D（第6章）','人均被打断活动时长（min/人）')]
     for term,meaning in items:
         p=doc.add_paragraph();p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_after=Pt(4)
         typography(p.add_run(term+'　'),'宋体',12,True);typography(p.add_run(meaning),'宋体',12)

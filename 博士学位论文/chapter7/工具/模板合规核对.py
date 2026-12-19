@@ -56,7 +56,7 @@ add('分节与页码', '摘要起各部分另页右页（奇数页）开始；�
     'OK' if (front_roman and body_dec) else '不符')
 
 # 3 页眉
-zh_title = '城市水-电信息物理系统机理模型构建与韧性优化研究'
+zh_title = '城市水—电信息物理系统机理模型构建与韧性优化研究'
 en_title = 'Mechanism Model Construction'
 hdr_ok = 0
 for i, s in enumerate(doc.sections):
