@@ -7,7 +7,7 @@
 import re, shutil, zipfile, sys
 
 SRC = "博士学位论文/博士学位论文完整手稿.docx"
-DST = "博士学位论文/博士学位论文完整手稿_第2章口径同步_20261218.docx"
+DST = "博士学位论文/博士学位论文完整手稿.docx"
 
 PARA_RE = re.compile(r"<w:p[ >].*?</w:p>", re.S)
 T_RE = re.compile(r"(<w:t(?: [^>]*)?>)(.*?)(</w:t>)", re.S)

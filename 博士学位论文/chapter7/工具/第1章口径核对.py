@@ -6,7 +6,7 @@ import re, sys, pathlib
 from docx import Document
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-DOCX = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿_第1章口径_20261219.docx'
+DOCX = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿.docx'
 doc = Document(str(DOCX))
 ps = doc.paragraphs
 h1 = [(i, p.text.strip()) for i, p in enumerate(ps) if p.style.name == 'Heading 1']

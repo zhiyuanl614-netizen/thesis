@@ -9,7 +9,7 @@
 
 用法：
     python 第3章数值冻结核对.py [合稿.docx]
-默认校核 博士学位论文/博士学位论文完整手稿_第3章符号定义_20261218.docx
+默认校核 博士学位论文/博士学位论文完整手稿.docx
 """
 import re, sys
 from pathlib import Path
@@ -17,7 +17,7 @@ from docx import Document
 from docx.oxml.ns import qn
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿_第3章符号定义_20261218.docx'
+DOCX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / '博士学位论文完整手稿.docx'
 
 # (指标, 冻结值, 出处类型, 出处编号)
 CHECKS = [
