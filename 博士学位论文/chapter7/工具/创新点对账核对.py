@@ -60,15 +60,24 @@ def chapter_range(ps):
 def main():
     ps = load()
     rng = chapter_range(ps)
+    # 按标题定位各区段，避免段落编号随正文增句漂移
+    def find(txt, start=0):
+        return next(k for k, t in enumerate(ps) if k >= start and t.strip() == txt)
+
+    head1 = find('第1章\u3000绪论')
+    i14 = find('1.4\u3000主要创新点')
+    i14_end = find('1.5\u3000章节安排')
+    i72 = find('7.2\u3000论文创新点')
+    i72_end = find('7.3\u3000研究不足')
     ok = bad = 0
     notes = []
 
     print('== 1. 题句一致（摘要 / 1.4 / 7.2）')
     for tag, s in THESES.items():
         hits = [k for k, t in enumerate(ps) if s in t]
-        in_sum = any(k < 46 for k in hits)          # 摘要区
-        in_14 = any(430 <= k <= 445 for k in hits)  # 1.4
-        in_72 = any(1369 <= k <= 1375 for k in hits)
+        in_sum = any(k < head1 for k in hits)              # 摘要区（第1章正文之前）
+        in_14 = any(i14 <= k <= i14_end for k in hits)     # 1.4 主要创新点
+        in_72 = any(i72 <= k <= i72_end for k in hits)     # 7.2 论文创新点
         if in_sum and in_14 and in_72:
             ok += 1
             print('  ✓ 创新点{} 三处均含「{}…」'.format(tag, s[:14]))
