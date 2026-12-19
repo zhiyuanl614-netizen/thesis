@@ -10,11 +10,18 @@ report/Chapter6_CN.docx（原 Manuscript_EN.docx，M11z 改写为第6章）中�
 """
 import importlib.util
 import re
+import pathlib
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.text import Text
 from common import ROOT
+
+# ---- 全卷绘图规范（chapter7/工具/绘图规范.py）----
+import sys
+_SPEC_DIR = pathlib.Path(__file__).resolve().parents[2] / 'chapter7' / '工具'
+sys.path.insert(0, str(_SPEC_DIR))
+import 绘图规范 as plot_spec  # noqa: E402
 
 HERE = ROOT / 'scripts'
 OUT = ROOT / 'outputs' / 'paper_figures_cn'
@@ -218,6 +225,15 @@ RULES = [
 MISSING = set()
 
 
+EXACT.update({
+    'SPD (static proactive dispatch, early warning)': 'SPD（预警后单次优化）',
+    'DPD (dynamic proactive dispatch, early warning)': 'DPD（预警后滚动重优化）',
+    'SPD (static active dispatch, early warning)': 'SPD（预警后单次优化）',
+    'DPD (dynamic active dispatch, early warning)': 'DPD（预警后滚动重优化）',
+    'SPD（静态主动调度，早期预警）': 'SPD（预警后单次优化）',
+    'DPD（动态主动调度，早期预警）': 'DPD（预警后滚动重优化）',
+})
+
 def tr(s):
     if s in EXACT:
         return EXACT[s]
@@ -236,18 +252,28 @@ def tr(s):
 _orig_set_text = Text.set_text
 
 
+PR_RX = re.compile(r'(?<![A-Za-z])PR(?![A-Za-z])')
+MIN_PT = 7.5
+
+
 def _set_text_cn(self, s):
     if isinstance(s, str) and s.strip():
         s = tr(s)
+        s = PR_RX.sub('PRS', s)          # 正文已统一 PRS，图内不得出现 PR
     _orig_set_text(self, s)
+    try:                                  # 保证终稿最小字号
+        if self.get_fontsize() < MIN_PT:
+            self.set_fontsize(MIN_PT)
+    except Exception:
+        pass
 
 
 def main():
     spec = importlib.util.spec_from_file_location('figs_en', HERE / '11_paper_figures_en.py')
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
-    plt.rcParams.update({'font.family': 'Noto Serif CJK SC', 'mathtext.fontset': 'stix',
-                         'axes.unicode_minus': True})
+    fam = plot_spec.apply()
+    print('字体：', fam)
     Text.set_text = _set_text_cn
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob('*.png'):
