@@ -6,15 +6,14 @@ import matplotlib
 matplotlib.use('Agg')
 from matplotlib import pyplot as plt,font_manager
 r=Path(__file__).resolve().parents[1];out=r/'图片';out.mkdir(exist_ok=True)
-font=os.environ.get('THESIS_CJK_FONT')
-if font:
-    font_manager.fontManager.addfont(font)
-    plt.rcParams['font.family']=font_manager.FontProperties(fname=font).get_name()
-else:plt.rcParams['font.family']=['Noto Sans CJK SC','SimSun','DejaVu Sans']
-plt.rcParams.update({'font.size':10,'axes.unicode_minus':False,'axes.spines.top':False,'axes.spines.right':False})
-colors=['#aa353a','#23598b','#147865']
+import sys
+sys.path.insert(0,str(r.parent/'chapter7'/'工具'))
+import 绘图规范 as plot_spec
+plot_spec.apply()
+colors=[plot_spec.RED,plot_spec.BLUE,plot_spec.GREEN]
+GRAY=plot_spec.GRAY
 def save(fig,n):
-    fig.savefig(out/f'图5-{n}.png',dpi=360,bbox_inches='tight',pad_inches=.12);plt.close(fig)
+    plot_spec.save(fig,out/f'图5-{n}.png');plt.close(fig)
 with lzma.open(r/'结果/Shelby_County_DCOPF/shelby_county_selected_run.json.xz','rt') as f: main=json.load(f)
 a=main['active'];alarm=a['alarm']
 fig,axes=plt.subplots(3,1,sharex=True,figsize=(7,6),layout='constrained')
@@ -23,7 +22,7 @@ for key,label,col,ls,marker in zip(['passive','static','dynamic'],['PRS','SPD','
     axes[0].plot(t,g[:,idx],label=label,color=col,ls=ls);axes[1].plot(t,h-h[alarm],color=col,ls=ls);axes[2].plot(ts,v['load_shed_mw'],color=col,ls=ls)
     event=a[key]['trip'];axes[0].scatter((event-alarm)/60,g[event,idx],color=col,marker=marker,zorder=4)
 for ax,y in zip(axes,['受水机组网侧出力 / MW','健康机组总增发 / MW','未供功率 / MW']):
-    ax.set_ylabel(y);ax.axvline(0,color='.4',ls=':',lw=.9);ax.grid(alpha=.18);ax.set_xlim(-3,(main['duration_s']-alarm)/60)
+    ax.set_ylabel(y);ax.axvline(0,color=GRAY,ls=':',lw=.9);ax.grid(alpha=.18);ax.set_xlim(-3,(main['duration_s']-alarm)/60)
 axes[0].legend(ncol=3);axes[0].text(.98,.66,'◆ 保护跳机　■ / ▲ 计划停机',transform=axes[0].transAxes,ha='right',fontsize=9);axes[-1].set_xlabel('相对首次预警时刻 / min');save(fig,3)
 
 cases=json.loads((r/'结果/预警执行延迟敏感性.json').read_text())['cases'];case=next(v for k,v in cases.items() if 'shelby' in k.lower());rows=case['results']; ok=[x for x in rows if x['status']=='solved']; fail=[x for x in rows if x['status']!='solved']; xx=[v['delay_s']/60 for v in ok]
