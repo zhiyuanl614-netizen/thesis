@@ -102,9 +102,27 @@ def author_year(s):
     match=publication_year(s)
     return who,match[1] if match else 'n.d.'
 
+# 著者—出版年制条目：年份紧跟在作者之后，优先取此年份（题名里可能另有年份）。
+ENTRY=re.compile(r'^(.+?)\.\s((?:19|20)\d{2})([a-z]?)\.\s')
+class _YearHit:
+    __slots__=('_s','_e','_y','_x')
+    def __init__(self,s,e,y,x):self._s,self._e,self._y,self._x=s,e,y,x
+    def start(self):return self._s
+    def end(self):return self._e
+    def __getitem__(self,i):return (self._y,self._x)[i-1]
+def entry_year(s):
+    m=ENTRY.match(s)
+    return _YearHit(m.start(2),m.end(3),m[2],m[3]) if m else None
+def entry_title(s):
+    m=ENTRY.match(s)
+    body=s[m.end():] if m else (re.split(r'(?<!U\.S)\. ',s,maxsplit=2)+[''])[1]
+    return re.split(r'\[[A-Z]+(?:/[A-Z]+)?\]',body,maxsplit=1)[0]
+
 # Only match publication-year syntax, before URLs and identifiers.
 YEAR=re.compile(r'(?<=[\s(])((?:19|20)\d{2})([a-z]?)(?=\s*[,;.:）)\[]|-(?:0[1-9]|1[0-2])(?:-\d{2})?\)\[|\s*年(?:[。.]|$)|$)',re.I)
 def publication_year(s):
+    hit=entry_year(s)
+    if hit:return hit
     prefix=re.split(r'https?://|\bDOI\b|Report No\.|Scientific Investigations Report',s,flags=re.I,maxsplit=1)[0]
     matches=[m for m in YEAR.finditer(prefix) if not re.match(r'\.\d',prefix[m.end():])]
     if not matches and prefix!=s:
@@ -137,7 +155,7 @@ def load_chapters():
                 key=canonical_id(s)
                 parts=re.split(r'(?<!U\.S)\. ',s,maxsplit=2)
                 if len(parts)>1:
-                    title=re.split(r'\[[A-Z]+(?:/[A-Z]+)?\]',parts[1],maxsplit=1)[0]
+                    title=entry_title(s)
                     title_key=re.sub(r'[^\w]','',unicodedata.normalize('NFKC',title).casefold())
                     if not key.startswith('report:') and (len(title_key)>23 or (len(title_key)>=12 and re.search(r'[㐀-鿿]',title_key))):
                         # Match exact normalized titles, including entries without DOIs.
