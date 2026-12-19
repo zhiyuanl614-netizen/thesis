@@ -19,7 +19,7 @@ from docx.oxml.ns import qn
 ROOT=Path(__file__).resolve().parents[2]
 FORM=ROOT/'chapter1/规范与框架'
 TEMPLATE=next(FORM.glob('*模板.docx'))
-TITLE='城市水-电信息物理系统机理模型构建与韧性优化研究'
+TITLE='城市水—电信息物理系统机理模型构建与韧性优化研究'
 EN='Mechanism Model Construction and Resilience Optimization of Urban Water-Electricity Cyber-Physical Systems'
 OUT=ROOT/'博士学位论文完整手稿.docx'
 W=qn('w:p')
@@ -221,7 +221,7 @@ def typeset_omml_eq(p,s,doc):
         typography(run,'宋体',10.5)
     return True
 
-def normalize(doc,idx=None):
+def normalize(doc,idx=None,appendix=False):
     paragraphs=doc.paragraphs
     for j,p in enumerate(paragraphs):
         s=visible(p).strip();f=p.paragraph_format
@@ -256,9 +256,12 @@ def normalize(doc,idx=None):
             if re.match(r'^Figure\s+3-\d+\s',s) and j+1<len(paragraphs) and visible(paragraphs[j+1]).strip().startswith('注：'):
                 f.keep_with_next=True
             for run in p.runs:typography(run,'宋体',10.5,True)
+            # 模板：图表目录条目示例含「附表1-1 ……」，故正文与附录题注均写 TC 域
             m=re.match(r'^(图|表)\s*([1-7])[-－]\d+',s)
-            if idx and m:
-                field(p,f'TC "{s.split("。")[0].replace(chr(34),chr(39))}" \\f {"F" if m[1]=="图" else "T"}')
+            m2=re.match(r'^(附图|附表)\s*(\d+)[-－]\d+',s)
+            if (idx or appendix) and (m or m2):
+                kind='F' if (m and m[1]=='图') or (m2 and m2[1]=='附图') else 'T'
+                field(p,f'TC "{s.split("。")[0].replace(chr(34),chr(39))}" \\f {kind}')
         elif s.startswith(('注：','注:')):
             # 模板：图注/表注「注」字加粗，左缩进两个汉字符，续行缩进至「注」后
             p.alignment=A.LEFT;f.line_spacing=1.25;f.space_before=Pt(0);f.space_after=Pt(0)
@@ -331,6 +334,7 @@ def section(doc,label=None,num=None,start=None,odd=False):
             p.alignment=A.CENTER; typography(p.add_run((EN if label=='Abstract' else TITLE) if n.startswith('even') else label),'宋体',9)
         elif 'footer' in n and num:
             p.alignment=A.CENTER if num=='upperRoman' else (A.LEFT if n.startswith('even') else A.RIGHT);field(p,'PAGE',dirty=True)
+            for run in p.runs:typography(run,'Times New Roman',9)
     return s
 
 def centered(doc,text,size=14):
@@ -353,8 +357,8 @@ def front(doc):
 
     p=line(TITLE,15,after=54,bold=True);p.paragraph_format.line_spacing=1;typography(p.runs[0],'黑体',15,True)
     for text in ('作者姓名：〔待填写〕','指导教师：〔姓名、职称及单位待填写〕','学位类别：〔待确认〕','学科专业：〔待填写〕','培养单位：〔待填写〕'):
-        line(text,14,after=12)
-    line('提交年月：〔待填写〕',14,before=45)
+        line(text,14,after=12,bold=True)
+    line('提交年月：〔待填写〕',14,before=45,bold=True)
     p=line(EN,15,before=54,after=36,new=True,bold=True);p.paragraph_format.line_spacing=1
     for text in ('A dissertation submitted to','University of Chinese Academy of Sciences','in partial fulfillment of the requirements','for the degree of Doctor of [Degree category]','in [Discipline]'):
         line(text,14,after=5)
@@ -378,11 +382,11 @@ def front(doc):
     section(doc,'图表目录','upperRoman',odd=True);centered(doc,'图目录');field(doc.add_paragraph(),r'TOC \f F \h','〔待排版〕');centered(doc,'表目录');field(doc.add_paragraph(),r'TOC \f T \h','〔待排版〕')
 
     section(doc,'符号说明','upperRoman',odd=True);centered(doc,'符号与缩略词说明')
-    items=[('ENS','未供电量（MWh）'),('AAT','可用调整时间：预计到达可用水边界前的时间'),('PRS（第6章简称 PR）','被动响应策略'),('SPD','预警后一次求解的主动调度策略'),('DPD','预警后滚动重优化的主动调度策略'),('DC-OPF','直流最优潮流'),('CoC','冷却循环水浓缩倍率'),('γ（第6章）','系统缺供分配到居民负荷的情景参数，不表示备用容量'),('Tloss（第6章）','被打断活动时长（人·h）'),('Hint（第6章）','居家用电活动被打断的人数估计'),('D（第6章）','人均被打断活动时长（min/人）')]
+    items=[('ENS','未供电量（MWh）'),('AAT','可用调整时间：预计到达可用水边界前的时间'),('PRS','被动响应策略'),('SPD','预警后一次求解的主动调度策略'),('DPD','预警后滚动重优化的主动调度策略'),('DC-OPF','直流最优潮流'),('CoC','冷却循环水浓缩倍率'),('γ（第6章）','系统缺供分配到居民负荷的情景参数，不表示备用容量'),('Tloss（第6章）','被打断活动时长（人·h）'),('Hint（第6章）','居家用电活动被打断的人数估计'),('D（第6章）','人均被打断活动时长（min/人）')]
     for term,meaning in items:
         p=doc.add_paragraph();p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_after=Pt(4)
         typography(p.add_run(term+'　'),'宋体',12,True);typography(p.add_run(meaning),'宋体',12)
-    doc.add_paragraph('各章专用变量及其单位以公式附近的定义为准；第6章详细符号见附表A-10。')
+    doc.add_paragraph('各章专用变量及其单位以公式附近的定义为准；第6章详细符号见附表3-10。')
 
 
 def populate_toc(doc):
@@ -458,8 +462,8 @@ def build():
         pack=Document(path)
         if i in numeric:convert(pack,i)
         for x in pack.element.body.xpath('.//w:pPr/w:sectPr'):x.getparent().remove(x)
-        normalize(pack);comp.append(pack)
-    for label,txt in [('致谢','〔由作者据实撰写。〕'),('作者简历及攻读学位期间发表的学术论文与其他相关学术成果','〔由作者据实填写；正式提交前核对。〕')]:
+        normalize(pack,appendix=True);comp.append(pack)
+    for label,txt in [('致　谢','〔由作者据实撰写。〕'),('作者简历及攻读学位期间发表的学术论文与其他相关学术成果','〔由作者据实填写；正式提交前核对。〕')]:
         section(doc,label,'decimal',odd=True);p=doc.add_heading(label,1);p.alignment=A.CENTER;doc.add_paragraph(txt)
     doc.core_properties.title=TITLE;doc.core_properties.author='';doc.core_properties.subject='博士学位论文整合审阅稿'
     populate_toc(doc)
