@@ -9,39 +9,66 @@ from matplotlib import pyplot as plt, font_manager
 from matplotlib.patches import FancyBboxPatch
 import numpy as np
 R=Path(__file__).resolve().parents[1]; O=R/'图片/拟定正文图'; O.mkdir(exist_ok=True)
-font=os.environ.get('THESIS_CJK_FONT')
-if font:
-    font_manager.fontManager.addfont(font)
-    mpl.rcParams['font.family']=font_manager.FontProperties(fname=font).get_name()
-else:
-    mpl.rcParams['font.family']=['Noto Sans CJK SC','SimSun','DejaVu Sans']
-mpl.rcParams.update({'font.size':10,'axes.unicode_minus':False,'axes.spines.top':False,'axes.spines.right':False})
-blue,green,red,orange,ink='#23598b','#147865','#aa353a','#96581c','#17283e'
+import sys
+sys.path.insert(0,str(R.parent/'chapter7'/'工具'))
+import 绘图规范 as plot_spec
+PLOT_FONT=plot_spec.apply()
+blue,green,red,orange=plot_spec.BLUE,plot_spec.GREEN,plot_spec.RED,plot_spec.ORANGE
+GRAY,LIGHT=plot_spec.GRAY,plot_spec.LIGHT
+ink='#1A202C'
 with lzma.open(R/'结果/IEEE30_DCOPF/ieee30_selected_run.json.xz','rt') as f: main=json.load(f)
 active=main['active']; alarm=active['alarm']; start=alarm/60
 lat=json.loads((R/'结果/预警执行延迟敏感性.json').read_text())['cases']['IEEE30']; rows=lat['results']; solved=[x for x in rows if x['status']=='solved']; missed=[x for x in rows if x['status']!='solved']
 assert len(solved)==5 and len(missed)==2
 
 def save(fig,n,title):
-    fig.savefig(O/f'图4-{n}_{title}.png',dpi=360,facecolor='white',bbox_inches='tight',pad_inches=.12);plt.close(fig)
+    plot_spec.save(fig,O/f'图4-{n}_{title}.png');plt.close(fig)
 
 def card(ax,x,y,text,color,w=.26,h=.18):
-    ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle='round,pad=0.012',facecolor=color+'12',edgecolor=color,linewidth=1.1));ax.text(x,y,text,ha='center',va='center',color=ink)
+    ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle='round,pad=0.012',facecolor=color+'12',edgecolor=color,linewidth=1.1));ax.text(x,y,text,ha='center',va='center',color=ink,fontsize=8,linespacing=1.5)
 
 def arrow(ax,a,b,color=blue,ls='-'):
     ax.annotate('',xy=b,xytext=a,arrowprops=dict(arrowstyle='-|>',color=color,linestyle=ls,lw=1.35,shrinkA=0,shrinkB=0))
 
-# In this checkout the raw chapter-3 backplate is absent. Reuse the device strip embedded in Fig. 3-2.
-source=Document(next((R.parent/'chapter3/手稿').glob('第3章*.docx')))
-shape=source.inline_shapes[1]; part=source.part.related_parts[shape._inline.graphic.graphicData.pic.blipFill.blip.embed]
-im=Image.open(io.BytesIO(part.blob)); assert im.size==(3600,2600)
-fig=plt.figure(figsize=(7.1,5.35)); gs=fig.add_gridspec(2,1,height_ratios=[1,1.25],hspace=.12)
-a=fig.add_subplot(gs[0]);a.imshow(im.crop((120,940,3480,1785)));a.axis('off');a.set_title('（a）冷却水回路与机组—电网设备基底',loc='left',color=ink)
-a=fig.add_subplot(gs[1]);a.set(xlim=(0,1),ylim=(0,1));a.axis('off');a.set_title('（b）冷端—网端信息交互（工程概念）',loc='left',color=ink)
-card(a,.16,.70,'冷端观测\n水位等状态量',blue,w=.25);card(a,.50,.70,'厂侧预警计算\n库存触发与余量估计',blue);card(a,.84,.70,'网侧调度\n网络和机组约束',green,w=.25)
-arrow(a,(.296,.70),(.358,.70));arrow(a,(.642,.70),(.704,.70),green,'--');a.text(.67,.90,'预警状态、AAT、水量预算',ha='center',color=ink)
-card(a,.84,.24,'机组负荷控制\n接收有功设定值',green,w=.25);arrow(a,(.84,.595),(.84,.345),green,'--');a.text(.81,.47,'调度指令',ha='right',color=ink)
-card(a,.16,.24,'本地独立保护\n按本地判据动作',red,w=.25);a.text(.50,.04,'虚线：概念性厂网链路，不模拟通信网络',ha='center',color=ink)
+def node(ax,x,y,text,color,w=.19,h=.145,fs=None):
+    ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle='round,pad=0.008',facecolor='white',edgecolor=color,linewidth=1.1,zorder=2))
+    ax.text(x,y,text,ha='center',va='center',color=ink,zorder=3,linespacing=1.5,fontsize=fs or plt.rcParams['font.size']-0.5)
+
+def link(ax,a,b,color=blue,ls='-',label=None,lx=.5,ly=.5,va='bottom'):
+    ax.annotate('',xy=b,xytext=a,arrowprops=dict(arrowstyle='-|>',color=color,linestyle=ls,lw=1.2,shrinkA=0,shrinkB=0),zorder=2)
+    if label: ax.text(a[0]+(b[0]-a[0])*lx,a[1]+(b[1]-a[1])*ly,label,ha='center',va=va,color=ink,fontsize=plt.rcParams['font.size']-1)
+
+fig=plt.figure(figsize=(7.1,5.4)); gs=fig.add_gridspec(2,1,height_ratios=[1.12,1],hspace=.16)
+a=fig.add_subplot(gs[0]);a.set(xlim=(0,11.8),ylim=(-1.15,4.85));a.axis('off')
+a.set_title('（a）冷却水回路与机组—电网设备基底',loc='left',color=ink,pad=6)
+FB=plt.rcParams['font.size']-1.0
+node(a,1.6,1.5,'冷却塔\n蒸发、飘滴损失',blue,w=3.0,h=1.05,fs=8)
+node(a,4.6,1.5,'循环水泵\n厂用电负荷',blue,w=2.5,h=1.05,fs=8)
+node(a,7.6,1.5,'凝汽器\n背压约束',blue,w=2.5,h=1.05,fs=8)
+node(a,7.6,3.9,'汽轮发电机组\n有功 $P_g$',green,w=3.0,h=0.95,fs=8)
+node(a,10.55,3.9,'电网\n负荷与备用',green,w=2.2,h=0.95,fs=8)
+node(a,1.6,3.9,'补充水源\n补水流量',orange,w=2.8,h=0.95,fs=8)
+link(a,(3.10,1.5),(3.35,1.5),blue)
+link(a,(5.85,1.5),(6.35,1.5),blue)
+a.text(4.6,2.35,'冷却水供水：冷却塔 → 循环水泵 → 凝汽器',ha='center',va='bottom',color=GRAY,fontsize=7.5)
+link(a,(7.6,3.42),(7.6,2.05),green,'--');a.text(7.75,2.72,'排汽',ha='left',va='center',color=ink,fontsize=FB)
+link(a,(9.12,3.9),(9.44,3.9),green);a.text(9.28,4.42,'有功',ha='center',color=ink,fontsize=FB)
+link(a,(1.6,3.42),(1.6,2.05),orange,':');a.text(1.75,2.72,'补水',ha='left',va='center',color=ink,fontsize=FB)
+a.plot([7.6,7.6],[1.0,0.55],color=blue,lw=1.2)
+a.plot([1.6,7.6],[0.55,0.55],color=blue,lw=1.2)
+a.annotate('',xy=(1.6,1.0),xytext=(1.6,0.55),arrowprops=dict(arrowstyle='-|>',color=blue,lw=1.2,shrinkA=0,shrinkB=0))
+a.text(4.6,0.15,'冷却水回水（温升受限）',ha='center',va='top',color=ink,fontsize=FB-0.5)
+a.text(1.6,-0.45,'状态量：池水位 h、可用水量 V',ha='left',va='top',color=GRAY,fontsize=FB-0.5)
+a.text(7.0,-0.45,'虚线：状态量与指令通道',ha='left',va='top',color=GRAY,fontsize=FB-0.5)
+
+a=fig.add_subplot(gs[1]);a.set(xlim=(0,1),ylim=(0,1));a.axis('off')
+a.set_title('（b）冷端—网端信息交互（工程概念）',loc='left',color=ink,pad=6)
+card(a,.16,.70,'冷端观测\n水位等状态量',blue,w=.26)
+card(a,.50,.70,'厂侧预警计算\n库存触发与余量估计',blue,w=.30)
+card(a,.85,.70,'网侧调度\n网络和机组约束',green,w=.26)
+arrow(a,(.293,.70),(.347,.70));arrow(a,(.653,.70),(.717,.70),green,'--');a.text(.685,.88,'预警状态、AAT、水量预算',ha='center',color=ink,fontsize=plt.rcParams['font.size']-1)
+card(a,.85,.24,'机组负荷控制\n接收有功设定值',green,w=.26);arrow(a,(.85,.60),(.85,.345),green,'--');a.text(.82,.47,'调度指令',ha='right',color=ink,fontsize=plt.rcParams['font.size']-1)
+card(a,.16,.24,'本地独立保护\n按本地判据动作',red,w=.26);a.text(.50,.03,'虚线：概念性厂网链路，不模拟通信网络',ha='center',color=GRAY,fontsize=plt.rcParams['font.size']-1)
 save(fig,1,'冷端与网端的信息交互架构')
 
 fig=plt.figure(figsize=(7.2,6.15));gs=fig.add_gridspec(2,1,height_ratios=[1.13,1],hspace=.28)
@@ -68,7 +95,8 @@ fig,ax=plt.subplots(3,1,figsize=(7.05,5.5),sharex=True,gridspec_kw={'height_rati
 ax[0].plot(xs,[r['AET_at_start_s']/60 for r in solved],'o-',color=blue);ax[0].set_ylabel('启动时估计的 AAT / min')
 for key,label,c,marker,ls in [('static','SPD',blue,'o','-'),('dynamic','DPD',green,'s','--')]:ax[1].plot(xs,[r[key]['ens'] for r in solved],marker=marker,ls=ls,color=c,label=label)
 ax[1].axhline(lat['passive']['ens_mwh'],ls=':',color=red,label='PRS 基准');ax[1].set_ylabel('未供电量 / MWh');ax[1].legend(ncol=3,loc='best')
-ax[2].scatter([r['delay_s']/60 for r in missed],[0]*len(missed),marker='x',color=red,zorder=4);ax[2].set(yticks=[0],yticklabels=['无有水启动窗口'],ylim=(-.35,.35),xlabel='首次预警至启动的延迟 / min');ax[2].spines['left'].set_visible(False);ax[2].tick_params(axis='y',length=0)
+ax[2].scatter([r['delay_s']/60 for r in missed],[0]*len(missed),marker='x',color=red,zorder=4);ax[2].set(yticks=[0],yticklabels=[''],ylim=(-.35,.35),xlabel='首次预警至启动的延迟 / min');ax[2].spines['left'].set_visible(False);ax[2].tick_params(axis='y',length=0)
+ax[2].text(-.008,.5,'无可用启动窗口',transform=ax[2].transAxes,ha='right',va='center',color=ink)
 for a in ax[:2]:a.grid(alpha=.18)
 save(fig,4,'首次执行延迟对调整窗口与ENS的影响')
 
@@ -77,4 +105,5 @@ for a,rows,xkey,ykey,xlabel,ylabel in [(ax[0],p['alpha_candidates'],'aet_s','mea
     for r in rows:
         x=r[xkey]/(60 if xkey=='aet_s' else 1);a.scatter(x,r[ykey],color=orange if r['selected'] else blue,s=80 if r['selected'] else 23,marker='*' if r['selected'] else 'o',zorder=3 if r['selected'] else 2)
     a.set(xlabel=xlabel,ylabel=ylabel);a.grid(alpha=.18)
-ax[0].set_title('（a）预警比例候选集');ax[1].set_title('（b）成本权重候选集');fig.suptitle(f'星标：选定 α = {p["selected_alpha"]:.2f}，ρ = {p["selected_rho"]:.2f}',color=ink);save(fig,5,'有限网格参数选择')
+ax[0].set_title('（a）预警比例候选集');ax[1].set_title('（b）成本权重候选集')
+for a in ax: a.text(.03,.94,'★ 选定点　● 候选点',transform=a.transAxes,ha='left',va='top',color=GRAY,fontsize=7.5);fig.suptitle(f'星标：选定 α = {p["selected_alpha"]:.2f}，ρ = {p["selected_rho"]:.2f}',color=ink);save(fig,5,'有限网格参数选择')
