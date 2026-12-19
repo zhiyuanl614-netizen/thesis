@@ -134,24 +134,30 @@ for a, b, t, i in tabs:
 print('\n## 图目录 / 表目录 一致性')
 def norm(s):
     return re.sub(r'[\s　]+', '', s).replace('—', '').strip()
-toc_fign = [norm(x.rsplit('\t', 1)[0]) for x in toc_fig]
-cap_fign = [norm(t) for _, _, t, _ in figs]
-print(f'  图目录 {len(toc_fig)} 条 / 图题 {len(figs)} 条')
-for x in toc_fign:
-    if x and x not in cap_fign:
-        print('   !! 图目录条目无对应图题：', x[:60])
-for x in cap_fign:
-    if x not in toc_fign:
-        print('   !! 图题未进图目录：', x[:60])
-toc_tabn = [norm(x.rsplit('\t', 1)[0]) for x in toc_tab]
-cap_tabn = [norm(t) for _, _, t, _ in tabs]
-print(f'  表目录 {len(toc_tab)} 条 / 表题 {len(tabs)} 条')
-for x in toc_tabn:
-    if x and x not in cap_tabn:
-        print('   !! 表目录条目无对应表题：', x[:70])
-for x in cap_tabn:
-    if x not in toc_tabn:
-        print('   !! 表题未进表目录：', x[:70])
+cap_app_f = [norm(x.text.strip()) for x in ps if x.style.name == 'Caption' and re.match(r'^附图', x.text.strip())]
+cap_app_t = [norm(x.text.strip()) for x in ps if x.style.name == 'Caption' and re.match(r'^附表', x.text.strip())]
+toc_all_f = [norm(x.rsplit('\t', 1)[0]) for x in toc_fig]
+toc_all_t = [norm(x.rsplit('\t', 1)[0]) for x in toc_tab]
+toc_body_f = [x for x in toc_all_f if re.match(r'^图\d', x)]
+toc_app_f = [x for x in toc_all_f if x.startswith('附图')]
+toc_body_t = [x for x in toc_all_t if re.match(r'^表\d', x)]
+toc_app_t = [x for x in toc_all_t if x.startswith('附表')]
+cap_body_f = [norm(t) for _, _, t, _ in figs]
+cap_body_t = [norm(t) for _, _, t, _ in tabs]
+print(f'  图目录 {len(toc_all_f)} 条（正文 {len(toc_body_f)} + 附录 {len(toc_app_f)}）'
+      f' / 图题 {len(cap_body_f)} + 附录 {len(cap_app_f)}')
+print(f'  表目录 {len(toc_all_t)} 条（正文 {len(toc_body_t)} + 附录 {len(toc_app_t)}）'
+      f' / 表题 {len(cap_body_t)} + 附录 {len(cap_app_t)}')
+bad_tof = 0
+for a, b, tag in ((toc_body_f, cap_body_f, '图'), (toc_body_t, cap_body_t, '表'),
+                  (toc_app_f, cap_app_f, '附图'), (toc_app_t, cap_app_t, '附表')):
+    for x in a:
+        if x and x not in b:
+            print(f'   !! {tag}目录条目无对应题注：', x[:60]); bad_tof += 1
+    for x in b:
+        if x not in a:
+            print(f'   !! {tag}题注未进目录：', x[:60]); bad_tof += 1
+print('  一致性：' + ('OK' if bad_tof == 0 else f'{bad_tof} 处不一致'))
 
 print('\n## 总目录 vs 标题')
 ht = [norm(t) for _, t in heads]

@@ -205,6 +205,44 @@ add('结论章结构', '研究结论与展望包括主要结论、论文创新�
     f'第7章小节 {len(h2)} 个：' + '；'.join(h2) if h2 else '未找到第7章小节',
     'OK' if all(has.values()) else '不符')
 
+
+# 16b 致谢标题（规范：二字间空一个汉字符位）
+zy = [p.text.strip() for p in ps if p.style.name == 'Heading 1' and p.text.strip().startswith('致')]
+add('致谢标题', '标题黑体四号加粗居中，「致谢」二字间空一个汉字符位',
+    f'实际：{zy[0]!r}' if zy else '未找到致谢标题',
+    'OK' if zy and zy[0] == '致　谢' else '不符')
+
+# 16c 封面字段（规范：宋体四号加粗）
+cov = [p for p in ps[:40] if re.match(r'^(作者姓名|指导教师|学位类别|学科专业|培养单位|提交年月)', p.text.strip())]
+nbold = sum(1 for p in cov if p.runs and p.runs[0].font.bold)
+add('封面字段', '作者姓名/指导教师/学位类别/学科专业/培养单位/完成日期：宋体四号加粗',
+    f'{len(cov)} 行字段，加粗 {nbold} 行', 'OK' if cov and nbold == len(cov) else '不符')
+
+# 16d 页码字体（规范：Times New Roman 小五）
+bad_pg = []
+for s_ in doc.sections[1:]:
+    for foot in (s_.footer, s_.even_page_footer):
+        for p_ in foot.paragraphs:
+            if 'PAGE' not in p_._p.xml:
+                continue
+            for r_ in p_.runs:
+                if 'PAGE' in r_._r.xml or True:
+                    if (r_.font.name or '') != 'Times New Roman' or (r_.font.size and r_.font.size.pt != 9):
+                        bad_pg.append((r_.font.name, r_.font.size.pt if r_.font.size else None))
+add('页码字体', '页码 Times New Roman 体小五号',
+    f'页脚 run 中非 TNR/9pt 的 {len(set(bad_pg))} 类' + (f'：{sorted(set(bad_pg))[:3]}' if bad_pg else ''),
+    'OK' if not bad_pg else '不符')
+
+# 16e 图表目录覆盖范围（模板示例含「附表1-1」）
+toc_all = [p.text.strip() for p in ps if p.style.name.startswith('toc') or p.style.name.lower().startswith('table of fig')]
+ntoc_f = sum(1 for t in toc_all if re.match(r'^(图|附图)', t))
+ntoc_t = sum(1 for t in toc_all if re.match(r'^(表|附表)', t))
+napp_f = sum(1 for p in ps if p.style.name == 'Caption' and re.match(r'^附图', p.text.strip()))
+napp_t = sum(1 for p in ps if p.style.name == 'Caption' and re.match(r'^附表', p.text.strip()))
+add('图表目录覆盖', '图表目录应含正文与附录的图、表（模板示例：附表1-1 ×××…………87）',
+    f'图目录 {ntoc_f} 条、表目录 {ntoc_t} 条；附录题注 附图 {napp_f}、附表 {napp_t}',
+    'OK' if napp_f and napp_t and ntoc_f >= napp_f + 30 and ntoc_t >= napp_t + 30 else '不符')
+
 # 14 字数
 han = sum(len(re.findall(r'[\u4e00-\u9fff]', ''.join(x.text or '' for x in p.iter(qn('w:t')))))
           for p in doc.element.body.iter(qn('w:p')))
