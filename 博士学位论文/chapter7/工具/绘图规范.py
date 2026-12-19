@@ -126,6 +126,8 @@ def reference(ax, x=None, y=None, label=None, color=GRAY, ls='--', lw=0.9):
 def save(fig, path, also_pdf: bool = True):
     """按规范导出：PNG 600 dpi；另存同名 PDF 供矢量留档。"""
     path = pathlib.Path(path)
+    plt.rcParams['pdf.fonttype'] = 42          # 嵌入 TrueType，避免 PDF 端回退缺字
+    plt.rcParams['ps.fonttype'] = 42
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=600, bbox_inches='tight', pad_inches=0.02)
     if also_pdf:
