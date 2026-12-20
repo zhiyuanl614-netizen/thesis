@@ -1,98 +1,109 @@
 # -*- coding: utf-8 -*-
-"""重绘 图2-4 水—电级联知识图谱跨文献共识核心网类别聚类拓扑（doc_lb ≥ 2，不含 SRC）
+"""重绘 图2-4 理论与方法知识谱系核心拓扑网络与高频节点（THY + MTH）
 
-原图 14.6×9.6 cm、3386×2227 px，1 743 个节点与 4 249 条边叠在一起且图内字号约 4 pt。
-本版按终稿尺寸 5.75 in 宽重画：节点按 9 类领域分簇（簇半径随该类节点数开方缩放），
-边以低透明度灰线铺底，簇心只标"类名＋节点数"，字号 8—9 pt；配色按语义三层。
-数据口径与原图一致：doc_lb ≥ 2 的共识核心 1 743 节点 / 4 249 边（现场断言）。
+原图 12.2×5.75 in、字号 5.75—6.9 pt，插入正文 14.6 cm 后等效约 2.8—3.3 pt。
+本版：画布取终稿实际尺寸 5.75 in 宽，字号 7.5—9 pt；拓扑单独占一行，两张统计面板下移并截断到可读类别数。
+数据与判据与原脚本一致：THY+MTH、doc_lb ≥ 2、取最大连通块（断言 112 节点 / 124 对）。
+输出：chapter2/03_图件/图2-4_理论与方法知识谱系核心拓扑网络.png（600 dpi + PDF）
 """
-import csv
-import math
-import pathlib
 import sys
+import pathlib
+from collections import Counter
 
-import matplotlib
-
-matplotlib.use('Agg')
 import numpy as np
 from matplotlib import pyplot as plt
+from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 
-R = pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(R.parent / 'chapter7' / '工具'))
-import 绘图规范 as plot_spec  # noqa: E402
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import 重绘_网络图_公共 as K  # noqa: E402
 
-plot_spec.apply()
-BLUE, GREEN, ORANGE, RED, GRAY = plot_spec.BLUE, plot_spec.GREEN, plot_spec.ORANGE, plot_spec.RED, plot_spec.GRAY
-INK = '#1A202C'
-FS = plot_spec.SIZE_BASE
-OUT = R / '03_图件'
+nodes, edges = K.load_graph()
+ZH_NODE = K.zh_dict('make_fig2_05_topo.py', 'ZH_NODE')
+ZH_PRED = K.zh_dict('make_fig2_05_topo.py', 'ZH_PRED')
 
-nodes = {r['l2_clean_id']: r for r in
-         csv.DictReader(open(R / '01_数据表/05_清洗归一图_L2_clean/nodes_l2_clean.csv', encoding='utf-8-sig'))
-         if r['type'] != 'SRC'}
-edges = [e for e in csv.DictReader(open(R / '01_数据表/05_清洗归一图_L2_clean/edges_l2_clean.csv',
-                                        encoding='utf-8-sig'))
-         if e['source_clean'] in nodes and e['target_clean'] in nodes]
-core = {k for k, r in nodes.items() if int(r['doc_count_lb']) >= 2}
-core_e = [e for e in edges if e['source_clean'] in core and e['target_clean'] in core]
-assert len(core) == 1743 and len(core_e) == 4249, (len(core), len(core_e))
+full_deg = Counter()
+for e in edges:
+    full_deg[e['source_clean']] += 1
+    full_deg[e['target_clean']] += 1
 
-ORDER = ['FAC', 'SYS', 'MTH', 'DIS', 'IND', 'CAS', 'THY', 'STR', 'IMP']
-ZH = {'FAC': '设施设备', 'SYS': '系统', 'MTH': '方法模型', 'DIS': '故障扰动', 'IND': '评价指标',
-      'CAS': '研究案例', 'THY': '基础理论', 'STR': '优化策略', 'IMP': '影响评价'}
-TIER = {'FAC': BLUE, 'SYS': BLUE, 'DIS': BLUE, 'IMP': BLUE,
-        'MTH': GREEN, 'IND': GREEN, 'THY': GREEN, 'STR': GREEN, 'CAS': ORANGE}
-SHADE = {'FAC': '#2B6CB0', 'SYS': '#4299E1', 'DIS': '#63B3ED', 'IMP': '#90CDF4',
-         'MTH': '#2F855A', 'IND': '#48A06B', 'THY': '#68B884', 'STR': '#8FCDA1', 'CAS': '#B7791F'}
+core = {k for k, r in nodes.items() if r['type'] in ('THY', 'MTH')}
+ind_e = [e for e in edges if e['source_clean'] in core and e['target_clean'] in core]
+d2 = {k for k in core if int(nodes[k]['doc_count_lb']) >= 2}
+d2_e = [e for e in ind_e if e['source_clean'] in d2 and e['target_clean'] in d2]
 
-rng = np.random.default_rng(7)
-buckets = {t: [k for k in core if nodes[k]['type'] == t] for t in ORDER}
-nmax = max(len(v) for v in buckets.values())
+G = K.lcc_subgraph(d2_e, d2)
+assert G.number_of_nodes() == 112 and G.number_of_edges() == 124, (G.number_of_nodes(), G.number_of_edges())
+deg = dict(G.degree())
+P = K.positions(G, seed=42, k=0.46, iters=180)
 
-# 3×3 网格布局：每类占一格，簇半径随 sqrt(n) 缩放，避免相互压叠
-CELL = 1.0
-CENT = {t: (0.5 + (i % 3) * CELL, 2.5 - (i // 3) * CELL) for i, t in enumerate(ORDER)}
-pos = {}
-for t in ORDER:
-    cx, cy = CENT[t]
-    ids = buckets[t]
-    rad = 0.34 * math.sqrt(len(ids) / nmax)
-    rr = rad * np.sqrt(rng.random(len(ids)))
-    th = rng.random(len(ids)) * 2 * np.pi
-    for k, r_, a_ in zip(ids, rr, th):
-        pos[k] = (cx + r_ * math.cos(a_), cy + r_ * math.sin(a_) - 0.05)
+fig = plt.figure(figsize=(5.75, 5.55))
+gs = fig.add_gridspec(2, 2, height_ratios=[1.62, 1.0], hspace=0.30, wspace=0.42)
 
-fig = plt.figure(figsize=(5.75, 5.05))
-ax = fig.add_axes([0.01, 0.10, 0.98, 0.85])
-ax.set(xlim=(-0.05, 3.05), ylim=(-0.05, 3.22))
-ax.set_aspect('equal')
-ax.axis('off')
+# ---------------- (a) 拓扑 ----------------
+ax = fig.add_subplot(gs[0, :])
+K.draw_topology(ax, G, P, deg, K.GREEN, node_scale=0.85)
+label_ids = sorted(G.nodes(), key=lambda u: (-deg[u], -int(nodes[u]['doc_count_lb'])))[:9]
+K.label_hubs(ax, P, deg, label_ids, {u: ZH_NODE[nodes[u]['canon_name']] for u in label_ids},
+             fs=7.5, edge_color=K.GREEN)
+K.panel_title(ax, '（a）')
+ax.legend(handles=[Line2D([], [], marker='o', ls='', markerfacecolor=K.GREEN, markeredgecolor='white',
+                          markersize=6, label=f'理论与方法节点（{G.number_of_nodes()} 个，大小随连通度）'),
+                   Line2D([], [], color=K.EDGE_C, lw=1.2, label=f'关联连边（{G.number_of_edges()} 对）')],
+          loc='lower center', bbox_to_anchor=(0.5, -0.04), ncol=2, fontsize=7.5, handletextpad=0.5,
+          columnspacing=1.4)
 
-for e in core_e:
-    a, b = pos[e['source_clean']], pos[e['target_clean']]
-    ax.plot([a[0], b[0]], [a[1], b[1]], color='#A0AEC0', lw=0.14, alpha=0.30, zorder=1)
+# ---------------- (b) 高频节点 ----------------
+ax = fig.add_subplot(gs[1, 0])
 
-for t in ORDER:
-    xs = [pos[k][0] for k in buckets[t]]
-    ys = [pos[k][1] for k in buckets[t]]
-    ax.scatter(xs, ys, s=3.0, c=SHADE[t], linewidths=0, zorder=3, alpha=0.95)
 
-# 簇心标注
-for t in ORDER:
-    cx, cy = CENT[t]
-    ax.text(cx, cy + 0.40, f'{ZH[t]}（{len(buckets[t])}）', ha='center', va='center', fontsize=7.5,
-            color=INK, zorder=4, bbox=dict(boxstyle='round,pad=0.18', fc='white', ec=SHADE[t], lw=0.7))
+def zh_bar_label(node_id):
+    r = nodes[node_id]
+    nm = r['canon_name']
+    if nm == 'fragility curve':
+        return '脆弱性曲线（理论）' if r['type'] == 'THY' else '脆弱性曲线（方法）'
+    return ZH_NODE[nm]
 
-ax.text(1.5, 3.02, f'共识核心（doc_lb ≥ 2）：{len(core)} 节点 ／ {len(core_e)} 边', ha='center', va='bottom',
-        fontsize=8, color=GRAY)
 
-fig.legend(handles=[Line2D([], [], marker='o', ls='', markerfacecolor=BLUE, markersize=5, label='物理与对象层（SYS/FAC/DIS/IMP）'),
-                   Line2D([], [], marker='o', ls='', markerfacecolor=GREEN, markersize=5, label='方法与决策层（THY/MTH/STR/IND）'),
-                   Line2D([], [], marker='o', ls='', markerfacecolor=ORANGE, markersize=5, label='验证层（CAS）')],
-          loc='lower center', bbox_to_anchor=(0.5, 0.02), ncol=3, fontsize=7, frameon=False,
-          handletextpad=0.4, columnspacing=1.2)
+top10 = sorted(core, key=lambda x: (-full_deg[x], -int(nodes[x]['doc_count_lb'])))[:10][::-1]
+lbl = [zh_bar_label(x) for x in top10]
+val = [full_deg[x] for x in top10]
+doc = [int(nodes[x]['doc_count_lb']) for x in top10]
+y = np.arange(len(top10))
+ax.barh(y, val, height=0.62, color=K.GREEN)
+ax.set_yticks(y)
+ax.set_yticklabels(lbl, fontsize=7.5, color=K.INK)
+ax.set_xlim(0, max(val) * 1.55)
+for yi, v, d in zip(y, val, doc):
+    ax.text(v + max(val) * 0.025, yi, f'{v}（{d}）', va='center', fontsize=6.8,
+            color=(K.RED if d <= 3 else K.INK), fontweight=('bold' if d <= 3 else 'normal'))
+ax.set_xlabel('全图节点度（括号：支撑文献下界；★ ≤ 3 篇）', fontsize=7.5)
+ax.tick_params(labelsize=6.8)
+K.clean_axes(ax)
+K.panel_title(ax, '（b）')
 
-plot_spec.save(fig, OUT / '图2-4_共识核心网类别聚类拓扑.png')
+
+# ---------------- (c) 关系分布 ----------------
+ax = fig.add_subplot(gs[1, 1])
+rc_all = Counter(e['relation'] for e in ind_e)
+rc_d2 = Counter(e['relation'] for e in d2_e)
+top6 = rc_all.most_common(6)[::-1]
+rl = [ZH_PRED[k] for k, _ in top6]
+rv = [v for _, v in top6]
+rv2 = [rc_d2.get(k, 0) for k, _ in top6]
+y = np.arange(len(top6))
+ax.barh(y, rv, height=0.60, color=K.LIGHT, label='清洗全量')
+ax.barh(y, rv2, height=0.60, color=K.BLUE, label='共识核心（≥ 2 篇）')
+ax.set_yticks(y)
+ax.set_yticklabels(rl, fontsize=7.5, color=K.INK)
+ax.set_xlim(0, max(rv) * 1.40)
+for yi, v, v2 in zip(y, rv, rv2):
+    ax.text(v + max(rv) * 0.03, yi, f'{v}·{v2}', va='center', fontsize=6.8, color=K.INK)
+ax.set_xlabel(f'诱导子图边数（全量 {len(ind_e)} 条 ／ 核心 {len(d2_e)} 条）', fontsize=7.5)
+ax.tick_params(labelsize=6.8)
+K.clean_axes(ax)
+K.panel_title(ax, '（c）')
+
+K.plot_spec.save(fig, K.OUT / '图2-4_理论与方法知识谱系核心拓扑网络.png')
 plt.close(fig)
-print('已输出 图2-4：', {t: len(buckets[t]) for t in ORDER})
+print('已输出 图2-4；LCC', G.number_of_nodes(), G.number_of_edges(), '核心边', len(d2_e))

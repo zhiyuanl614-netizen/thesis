@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""重绘 图2-6、图2-8、图2-9、图2-10（第2章 网络图第二批）
+"""重绘 图2-5、图2-7、图2-8、图2-9（第2章 网络图第二批）
 
 四张图共用 `重绘_网络图_公共` 的取图、布局与标注逻辑；判据与原脚本逐条一致，并保留原断言：
-  图2-6  SYS+FAC 跨域骨干        → LCC 78 节点 / 105 对 / 129 条有向记录
-  图2-8  DIS+IMP 一度邻接        → LCC 78 / 97 / 112
-  图2-9  CAS 一度邻接（≥2 篇）   → LCC 148 / 175 / 196
-  图2-10 STR+IND+MTH（≥2 篇）    → LCC 105 / 116 / 135
+  图2-5  SYS+FAC 跨域骨干        → LCC 78 节点 / 105 对 / 129 条有向记录
+  图2-7  DIS+IMP 一度邻接        → LCC 78 / 97 / 112
+  图2-8  CAS 一度邻接（≥2 篇）   → LCC 148 / 175 / 196
+  图2-9 STR+IND+MTH（≥2 篇）    → LCC 105 / 116 / 135
 版式：拓扑独占一行（约 3.1 in 高），统计面板下移一行；字号 7—9 pt，画布宽 5.75 in。
 """
 import json
@@ -41,7 +41,7 @@ def legend_topology(ax, node_label, edge_label):
               handletextpad=0.5, columnspacing=1.4)
 
 
-# ============================ 图2-6 ============================
+# ============================ 图2-5 ============================
 def fig_2_6():
     ZH_NODE = K.zh_dict('make_fig2_06_topo.py', 'ZH_NODE')
     ZH_PRED = K.zh_dict('make_fig2_06_topo.py', 'ZH_PRED')
@@ -102,12 +102,12 @@ def fig_2_6():
     ax.tick_params(labelsize=6.8)
     K.clean_axes(ax)
     K.panel_title(ax, '（c）')
-    K.plot_spec.save(fig, K.OUT / '图2-6_级联传播实证核心子图.png')
+    K.plot_spec.save(fig, K.OUT / '图2-5_级联传播实证核心子图.png')
     plt.close(fig)
-    print('图2-6 OK', G.number_of_nodes(), G.number_of_edges())
+    print('图2-5 OK', G.number_of_nodes(), G.number_of_edges())
 
 
-# ============================ 图2-8 ============================
+# ============================ 图2-7 ============================
 def fig_2_8():
     ZH_NODE = K.zh_dict('make_fig2_08_topo.py', 'ZH_NODE')
     core = {k for k, r in nodes.items() if r['type'] in ('DIS', 'IMP')}
@@ -154,12 +154,12 @@ def fig_2_8():
     K.panel_title(ax, '（b）')
     ax.text(0.99, 0.52, '人类行为透镜在影响评价\n文献中仅占 3.9%', transform=ax.transAxes, ha='right',
             va='top', fontsize=6.8, color=K.RED, linespacing=1.5)
-    K.plot_spec.save(fig, K.OUT / '图2-8_灾害情景与影响关联子图.png')
+    K.plot_spec.save(fig, K.OUT / '图2-7_灾害情景与影响关联子图.png')
     plt.close(fig)
-    print('图2-8 OK', G.number_of_nodes(), G.number_of_edges())
+    print('图2-7 OK', G.number_of_nodes(), G.number_of_edges())
 
 
-# ============================ 图2-9 ============================
+# ============================ 图2-8 ============================
 def fig_2_9():
     ZH_NODE = K.zh_dict('make_fig2_09_topo.py', 'ZH_NODE')
     ZH_TYPE = K.zh_dict('make_fig2_09_topo.py', 'ZH_TYPE')
@@ -207,12 +207,12 @@ def fig_2_9():
     ax.tick_params(labelsize=6.8)
     K.clean_axes(ax)
     K.panel_title(ax, '（b）')
-    K.plot_spec.save(fig, K.OUT / '图2-9_研究案例邻接关系子图.png')
+    K.plot_spec.save(fig, K.OUT / '图2-8_研究案例邻接关系子图.png')
     plt.close(fig)
-    print('图2-9 OK', G.number_of_nodes(), G.number_of_edges())
+    print('图2-8 OK', G.number_of_nodes(), G.number_of_edges())
 
 
-# ============================ 图2-10 ============================
+# ============================ 图2-9 ============================
 def fig_2_10():
     ZH_NODE = K.zh_dict('make_fig2_10_topo.py', 'ZH_NODE')
     from collections import Counter
@@ -260,9 +260,9 @@ def fig_2_10():
                        Patch(facecolor=K.RED, label='指标—策略—阶段关系')],
               fontsize=6.8, loc='lower right', frameon=False)
     K.panel_title(ax, '（b）')
-    K.plot_spec.save(fig, K.OUT / '图2-10_韧性策略与优化方法子图核心拓扑.png')
+    K.plot_spec.save(fig, K.OUT / '图2-9_韧性策略与优化方法子图核心拓扑.png')
     plt.close(fig)
-    print('图2-10 OK', G.number_of_nodes(), G.number_of_edges())
+    print('图2-9 OK', G.number_of_nodes(), G.number_of_edges())
 
 
 if __name__ == '__main__':

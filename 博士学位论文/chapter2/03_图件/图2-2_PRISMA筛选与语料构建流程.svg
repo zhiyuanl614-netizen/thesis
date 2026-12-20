@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2850" viewBox="0 0 1800 2850">
+<defs>
+ <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#566477"/></marker>
+ <marker id="arrowTeal" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#247b78"/></marker>
+ <style>
+ text { font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC","WenQuanYi Micro Hei",sans-serif; fill:#202b3a; }
+ .title {font-size:38px;font-weight:700} .sub {font-size:22px;fill:#5b6572} .stage {font-size:20px;font-weight:700;fill:#315b73}
+ .body {font-size:21px} .small {font-size:18px} .tiny {font-size:16px}
+ .box {fill:#fff;stroke:#526577;stroke-width:2.2;rx:12} .blue {fill:#f3f8fc;stroke:#3a7198} .teal {fill:#eff8f6;stroke:#247b78;stroke-width:2.7} .orange {fill:#fff7f0;stroke:#c57a39} .soft {fill:#f7f8fa;stroke:#8993a0;stroke-dasharray:8 6}
+ .flow {fill:none;stroke:#566477;stroke-width:2.5;marker-end:url(#arrow)} .flowTeal {fill:none;stroke:#247b78;stroke-width:3;marker-end:url(#arrowTeal)}
+ </style>
+</defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="900.0" y="62" class="title" text-anchor="middle">
+<tspan x="900.0" dy="0">文献检索筛选与语料构建流程</tspan>
+</text>
+<text x="900.0" y="103" class="sub" text-anchor="middle">
+<tspan x="900.0" dy="0">PRISMA 2020 结构适应性改制 · 领域语料构建（非系统综述）</tspan>
+</text>
+<rect x="42" y="155" width="96" height="220" class="box soft"/>
+<text x="90" y="257.0" class="stage" text-anchor="middle">
+<tspan x="90" dy="0">识</tspan>
+<tspan x="90" dy="27">别</tspan>
+</text>
+<rect x="42" y="405" width="96" height="205" class="box soft"/>
+<text x="90" y="499.5" class="stage" text-anchor="middle">
+<tspan x="90" dy="0">去</tspan>
+<tspan x="90" dy="27">重</tspan>
+</text>
+<rect x="42" y="640" width="96" height="680" class="box soft"/>
+<text x="90" y="972.0" class="stage" text-anchor="middle">
+<tspan x="90" dy="0">筛</tspan>
+<tspan x="90" dy="27">选</tspan>
+</text>
+<rect x="42" y="1350" width="96" height="420" class="box soft"/>
+<text x="90" y="1552.0" class="stage" text-anchor="middle">
+<tspan x="90" dy="0">全</tspan>
+<tspan x="90" dy="27">文</tspan>
+<tspan x="90" dy="27">获</tspan>
+<tspan x="90" dy="27">取</tspan>
+</text>
+<rect x="42" y="1810" width="96" height="365" class="box soft"/>
+<text x="90" y="1984.5" class="stage" text-anchor="middle">
+<tspan x="90" dy="0">纳</tspan>
+<tspan x="90" dy="27">入</tspan>
+</text>
+<rect x="205" y="155" width="880" height="170" class="box blue"/>
+<text x="645.0" y="202.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">数据库检索记录 n = 32,981</tspan>
+<tspan x="645.0" dy="30">Web of Science 核心合集</tspan>
+<tspan x="645.0" dy="30">A类电力系统 27,852  ·  B类供水系统 3,539</tspan>
+<tspan x="645.0" dy="30">C类水—电相依耦合 1,590</tspan>
+</text>
+<path d="M645.0,325 L645.0,405" class="flow"/>
+<rect x="205" y="405" width="880" height="120" class="box blue"/>
+<text x="645.0" y="443.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">去重</tspan>
+<tspan x="645.0" dy="29">移除重复记录 n = 1,421</tspan>
+<tspan x="645.0" dy="29">筛选记录 n = 31,560</tspan>
+</text>
+<path d="M645.0,525 L645.0,640" class="flow"/>
+<rect x="205" y="640" width="880" height="145" class="box blue"/>
+<text x="645.0" y="687.5" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">题录初筛（标题与期刊）</tspan>
+<tspan x="645.0" dy="32">记录 n = 31,560</tspan>
+<tspan x="645.0" dy="32">保留 n = 22,008</tspan>
+</text>
+<rect x="1190" y="640" width="555" height="205" class="box orange"/>
+<text x="1467.5" y="704.5" class="small" text-anchor="middle">
+<tspan x="1467.5" dy="0">题录排除 n = 9,552</tspan>
+<tspan x="1467.5" dy="30">器件与材料 3,280 · 领域外主题 2,764</tspan>
+<tspan x="1467.5" dy="30">单一子系统本体 2,448</tspan>
+<tspan x="1467.5" dy="30">市场政策与通信 782 · 资源核算与纯水力 278</tspan>
+</text>
+<path d="M1085,742 L1190,742" class="flow"/>
+<path d="M645.0,785 L645.0,900" class="flow"/>
+<rect x="205" y="900" width="880" height="150" class="box blue"/>
+<text x="645.0" y="949.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">摘要筛选（标题与摘要）</tspan>
+<tspan x="645.0" dy="33">记录 n = 22,008</tspan>
+<tspan x="645.0" dy="33">保留 n = 10,607</tspan>
+</text>
+<rect x="1190" y="900" width="555" height="220" class="box orange"/>
+<text x="1467.5" y="969.0" class="small" text-anchor="middle">
+<tspan x="1467.5" dy="0">摘要排除 n = 11,401</tspan>
+<tspan x="1467.5" dy="32">算法精度导向 7,507 · 器件本体 2,311</tspan>
+<tspan x="1467.5" dy="32">市场政策 1,001 · 资源核算 294</tspan>
+<tspan x="1467.5" dy="32">纯水力设计 205 · 水质工艺 83</tspan>
+</text>
+<path d="M1085,975 L1190,975" class="flow"/>
+<path d="M645.0,1050 L645.0,1155" class="flow"/>
+<rect x="205" y="1155" width="880" height="140" class="box blue"/>
+<text x="645.0" y="1200.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">本地自动化规则复筛</tspan>
+<tspan x="645.0" dy="32">记录 n = 10,607</tspan>
+<tspan x="645.0" dy="32">保留期刊文献 n = 10,462</tspan>
+</text>
+<rect x="1190" y="1155" width="555" height="145" class="box orange"/>
+<text x="1467.5" y="1217.5" class="small" text-anchor="middle">
+<tspan x="1467.5" dy="0">规则排除 n = 145</tspan>
+<tspan x="1467.5" dy="34">纯电力算法 136 · 气—电耦合 9</tspan>
+</text>
+<path d="M1085,1225 L1190,1225" class="flow"/>
+<path d="M645.0,1295 L645.0,1390" class="flow"/>
+<rect x="205" y="1390" width="880" height="135" class="box teal"/>
+<text x="645.0" y="1447.5" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">定稿期刊文献 n = 10,462</tspan>
+<tspan x="645.0" dy="34">其中核心耦合目标 n = 245</tspan>
+</text>
+<path d="M645.0,1525 L645.0,1610" class="flowTeal"/>
+<rect x="205" y="1610" width="880" height="155" class="box teal"/>
+<text x="645.0" y="1660.5" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">全文获取与资格 / 解析评估</tspan>
+<tspan x="645.0" dy="34">成功获取并通过评估 n = 233</tspan>
+<tspan x="645.0" dy="34">评估排除 n = 0</tspan>
+</text>
+<rect x="1190" y="1610" width="555" height="135" class="box soft"/>
+<text x="1467.5" y="1653.5" class="small" text-anchor="middle">
+<tspan x="1467.5" dy="0">未获全文 n = 12</tspan>
+<tspan x="1467.5" dy="31">降级保留至摘要层</tspan>
+<tspan x="1467.5" dy="31">不作为语料排除</tspan>
+</text>
+<path d="M1085,1680 L1190,1680" fill="none" stroke="#788594" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M645.0,1765 L645.0,1840" class="flowTeal"/>
+<rect x="205" y="1840" width="880" height="145" class="box teal"/>
+<text x="645.0" y="1901.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">核心材料 n = 248</tspan>
+<tspan x="645.0" dy="37">期刊全文 n = 233  +  灰色文献 n = 15</tspan>
+</text>
+<path d="M645.0,1985 L645.0,2060" class="flowTeal"/>
+<rect x="205" y="2060" width="880" height="150" class="box teal"/>
+<text x="645.0" y="2109.0" class="body" text-anchor="middle">
+<tspan x="645.0" dy="0">摘要语料池 n = 10,229</tspan>
+<tspan x="645.0" dy="33">原生可得摘要 n = 10,217</tspan>
+<tspan x="645.0" dy="33">未获全文降级保留 n = 12</tspan>
+</text>
+<rect x="1190" y="1860" width="555" height="175" class="box soft"/>
+<text x="1467.5" y="1908.0" class="small" text-anchor="middle">
+<tspan x="1467.5" dy="0">其他途径：灰色文献盘存</tspan>
+<tspan x="1467.5" dy="31">纳入 n = 15：标准规范 6</tspan>
+<tspan x="1467.5" dy="31">技术手册 1 · 运行 / 事故报告 8</tspan>
+<tspan x="1467.5" dy="31">候选数未单独留档；适用性排除 n = 0</tspan>
+</text>
+<path d="M1190,1945 L1085,1945" fill="none" stroke="#788594" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<rect x="115" y="2260" width="1570" height="310" class="box teal"/>
+<text x="900.0" y="2305" class="stage" text-anchor="middle">
+<tspan x="900.0" dy="0">语料口径汇总</tspan>
+</text>
+<text x="155" y="2355" class="small" text-anchor="start">
+<tspan x="155" dy="0">定稿总语料 10,477 份 = 期刊文献 10,462 篇 + 灰色文献 15 份</tspan>
+</text>
+<text x="155" y="2412" class="small" text-anchor="start">
+<tspan x="155" dy="0">核心材料 248 份 = 期刊全文 233 篇 + 灰色文献 15 份</tspan>
+</text>
+<text x="155" y="2469" class="small" text-anchor="start">
+<tspan x="155" dy="0">摘要语料池 10,229 篇 = 原生摘要 10,217 篇 + 未获全文降级保留 12 篇</tspan>
+</text>
+<text x="155" y="2526" class="tiny" text-anchor="start">
+<tspan x="155" dy="0">摘要池为独立语料层，不与定稿期刊总集相加。</tspan>
+</text>
+<text x="900.0" y="2625" class="tiny" text-anchor="middle">
+<tspan x="900.0" dy="0">PRISMA 2020 结构适应性展示，仅报告领域语料识别、筛选与纳入过程；不据此宣称完成系统综述。</tspan>
+</text>
+<text x="900.0" y="2663" class="tiny" text-anchor="middle">
+<tspan x="900.0" dy="0">Web of Science 核心合集；未纳入 CNKI</tspan>
+</text>
+</svg>
