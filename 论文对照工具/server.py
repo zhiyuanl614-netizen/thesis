@@ -86,6 +86,15 @@ class Handler(BaseHTTPRequestHandler):
             return self.file(ROOT / "论文对照工具" / "style.css", "text/css; charset=utf-8")
         if parsed.path == "/api/docs":
             return self.json({k: {"name": v.name, "exists": v.exists(), "mtime": v.stat().st_mtime_ns if v.exists() else None} for k,v in DOCS.items()})
+        if parsed.path == "/api/figure-candidates":
+            # Newly rendered candidates are discovered automatically from the shared figure folder.
+            candidates=[]
+            for path in sorted(FIG_DIR.iterdir(), key=lambda p:p.stat().st_mtime_ns, reverse=True):
+                if not path.is_file() or path.suffix.lower() not in {".svg", ".png", ".jpg", ".jpeg", ".webp"}: continue
+                if "候选" not in path.stem: continue
+                if path.name.startswith(("已替换_", "已取消_", "已弃用_")): continue
+                candidates.append({"name": path.name, "mtime": path.stat().st_mtime_ns})
+            return self.json(candidates)
         if parsed.path == "/api/document":
             doc_id = urllib.parse.parse_qs(parsed.query).get("id", ["chapter2"])[0]
             if doc_id not in DOCS: return self.send_error(404)
