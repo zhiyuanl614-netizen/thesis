@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""按绘图规范重绘 图2-11、图2-12（第2章 图表重绘 · 第1批）
+"""按绘图规范重绘 图2-10、图2-11（第2章 图表重绘 · 第1批）
 
 问题：原图按 12.0/12.2 in 宽绘制、图内字号 6.0—8.0 pt，插入正文后宽度仅 14.6 cm（5.75 in），
      等效字号被压缩到 3—4 pt，肉眼难辨。
 做法：按**终稿实际尺寸 5.75 in 宽**重绘，字号直接取 8—9 pt；面板由横排三栏改为两行，
      内容密度下降、字号回到可读区间。
-输出：chapter2/03_图件/图2-11_韧性策略类目与领域分布空白.png / 图2-12_召回基线与误差分解.png
+输出：chapter2/03_图件/图2-10_韧性策略类目与领域分布空白.png / 图2-11_召回基线与误差分解.png
       （PNG 600 dpi + 同名 PDF 留档）
 """
 import json
@@ -35,7 +35,7 @@ OUT.mkdir(exist_ok=True)
 FS = plot_spec.SIZE_BASE          # 9 pt 基准
 FT = FS - 1                       # 8 pt 刻度/图例
 
-# ============================ 图2-11 ============================
+# ============================ 图2-10 ============================
 GAP = json.loads((R / '01_数据表/03_缺口与级联判定/v85_gap_aggregates.json').read_text(encoding='utf-8-sig'))
 g1 = GAP['gap1']
 DOMS = ['water_power', 'multi_energy', 'power', 'water', 'gas_power']
@@ -131,10 +131,10 @@ ax2.grid(axis='x')
 ax2.set_axisbelow(True)
 ax2.legend(loc='lower right', fontsize=FT - 1, ncol=1)
 ax2.set_title('（b）', loc='left', fontsize=FS + 0.5, fontweight='bold', pad=6)
-plot_spec.save(fig, OUT / '图2-11_韧性策略类目与领域分布空白.png')
+plot_spec.save(fig, OUT / '图2-10_韧性策略类目与领域分布空白.png')
 plt.close(fig)
 
-# ============================ 图2-12 ============================
+# ============================ 图2-11 ============================
 def se(k, n):
     p = k / n
     return math.sqrt(p * (1 - p) / n) * 100
@@ -222,6 +222,6 @@ ax.legend(handles=h, loc='upper center', bbox_to_anchor=(0.5, -0.30), fontsize=F
           columnspacing=1.0, handlelength=1.4)
 ax.set_title('（c）', loc='left', fontsize=FS + 0.5, fontweight='bold', pad=6)
 
-plot_spec.save(fig, OUT / '图2-12_召回基线与误差分解.png')
+plot_spec.save(fig, OUT / '图2-11_召回基线与误差分解.png')
 plt.close(fig)
 print('已输出：', [p.name for p in sorted(OUT.glob('图2-1[12]*.png'))])

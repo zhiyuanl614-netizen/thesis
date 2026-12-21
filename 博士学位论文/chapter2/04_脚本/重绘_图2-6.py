@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""重绘 图2-7 冷却水回路（CHAIN-1）信息—物理耦合简化闭环网络拓扑
+"""重绘 图2-6 冷却水回路（CHAIN-1）信息—物理耦合简化闭环网络拓扑
 
 原图由 PyVis 生成（3480×2220 px），节点/边标签为网页端字号，插入 14.6 cm 后偏小且带阴影。
 本版按 2.3.3 节正文口径**逐边重建**（正文已写明：9 节点 / 17 边；物理可判边 7 条实线，
@@ -8,7 +8,7 @@
   · 排热路径按热力学修正为 凝汽器→冷却塔；
   · 量测链路折叠为 电网→EMS、汽轮发电机→EMS 两条虚线。
 节点/边定义取自 `01_数据表/04_本体与受控词表/chain_spec_ch5.json` 并逐条断言。
-输出：chapter2/03_图件/图2-7_冷却水回路简化闭环拓扑.png（600 dpi + PDF）
+输出：chapter2/03_图件/图2-6_冷却水回路简化闭环拓扑.png（600 dpi + PDF）
 """
 import json
 import pathlib
@@ -119,6 +119,6 @@ ax.legend(handles=[Line2D([], [], color=BLUE, lw=1.3, label='物理可判边（7
                    Line2D([], [], color=GRAY, lw=1.0, ls=(0, (4, 2)), label='信息控制先验边（10 条：DCS 7 ／ EMS 3）')],
           loc='lower center', bbox_to_anchor=(0.5, -0.03), ncol=2, fontsize=7.5, frameon=False,
           handletextpad=0.6, columnspacing=1.6)
-plot_spec.save(fig, OUT / '图2-7_冷却水回路简化闭环拓扑.png')
+plot_spec.save(fig, OUT / '图2-6_冷却水回路简化闭环拓扑.png')
 plt.close(fig)
-print('已输出 图2-7：9 节点 / 17 边（物理 7 ＋ 信息 10）')
+print('已输出 图2-6：9 节点 / 17 边（物理 7 ＋ 信息 10）')

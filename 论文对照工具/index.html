@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>论文 Word 与图片对照</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><strong>论文对照台</strong><span>Word 正文 · 内嵌图 · 原图文件</span></div>
+  <div class="controls">
+    <label for="docSelect">文档</label>
+    <select id="docSelect">
+      <option value="chapter2">第2章当前独立稿</option>
+      <option value="full">全卷终稿（定位第2章）</option>
+      <option value="chapter2-old">第2章历史稿</option>
+    </select>
+    <button id="refreshBtn" type="button">立即刷新</button>
+    <span id="liveStatus" class="status">连接中…</span>
+  </div>
+</header>
+<div class="toolbar">
+  <input id="searchBox" type="search" placeholder="搜索正文、图题或表格…">
+  <span id="countInfo">准备载入…</span>
+  <label class="toggle"><input id="showOriginals" type="checkbox" checked> 显示独立原图对照</label>
+</div>
+<main class="workspace">
+  <section class="document-pane">
+    <div class="pane-head"><h1 id="docTitle">第2章</h1><span>文档视图（以 Word 内容顺序呈现）</span></div>
+    <div id="docContent" class="doc-content"><div class="loading">正在读取 DOCX…</div></div>
+  </section>
+  <aside class="fig-pane">
+    <div class="pane-head"><h2>第2章图片文件</h2><span>点击图片放大；文档中图片同步显示</span></div>
+    <div id="figures" class="figure-list"></div>
+  </aside>
+</main>
+<div id="lightbox" class="lightbox" hidden><button id="closeLightbox" aria-label="关闭">×</button><img id="largeImage" alt="图片预览"><div id="largeCaption"></div></div>
+<script src="/app.js"></script>
+</body>
+</html>
