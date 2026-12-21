@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape
 import csv, hashlib, math
 
 ROOT=Path(__file__).resolve().parents[1]; DATA=ROOT/'01_数据表'/'05_清洗归一图_L2_clean'
-OUT=ROOT/'03_图件'/'图2-3_共识核心网类别聚类拓扑.svg'; W,H=1800,1320
+OUT=ROOT/'03_图件'/'图2-3_类别布局脚本重绘候选.svg'; W,H=1800,1320
 ORDER=['FAC','SYS','DIS','IMP','CAS','IND','MTH','STR','THY']
 NAME={'FAC':'设施设备','SYS':'系统','DIS':'故障扰动','IMP':'影响评价','CAS':'研究案例','IND':'评价指标','MTH':'方法模型','STR':'优化策略','THY':'基础理论'}
 COLOR={'FAC':'#1757B7','SYS':'#0B929D','DIS':'#E11A1D','IMP':'#E9781B','CAS':'#566579','IND':'#6B50B4','MTH':'#078650','STR':'#0D8EBA','THY':'#8A5A23'}

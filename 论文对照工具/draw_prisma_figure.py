@@ -3,7 +3,7 @@
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-OUT = Path(__file__).resolve().parents[1] / "博士学位论文" / "chapter2" / "03_图件" / "图2-2_PRISMA2020_纵向流程图.svg"
+OUT = Path(__file__).resolve().parents[1] / "博士学位论文" / "chapter2" / "03_图件" / "图2-2_PRISMA筛选与语料构建流程.svg"
 W, H = 1800, 2850
 parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs>
